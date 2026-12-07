@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-009",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Transition-preserving maps between discrete-time dynamical systems' hold under the model's stated assumptions.",
-    "summary": "abstract deterministic dynamics, finite trajectories and invariant pullback",
+    "statement": "If a map between the states of two discrete-time systems commutes with their transition functions, it carries every trajectory of the first system onto the trajectory of the second system from the image state. Any property that the second system's transition preserves then holds along the image of every trajectory of the first system that starts with it.",
+    "summary": "The standard notion of a morphism between dynamical systems. The model-transfer results in this facet are built on it.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Transfer.trajectory_transport",
@@ -14,8 +14,9 @@
       "path": "OpenLivingInquiry/Transfer/Deterministic.lean"
     },
     "scope": "scientific_model_transfer",
+    "supersedes": "PSR-009.1",
     "status": "formally_proved",
-    "ref": "PSR-009.1",
+    "ref": "PSR-009.2",
     "needs_review": false,
     "facets": [
       "persistence-selection-renewal"
@@ -37,8 +38,31 @@
         "path": "OpenLivingInquiry/Transfer/Deterministic.lean"
       },
       "scope": "scientific_model_transfer",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-009.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-009",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "If a map between the states of two discrete-time systems commutes with their transition functions, it carries every trajectory of the first system onto the trajectory of the second system from the image state. Any property that the second system's transition preserves then holds along the image of every trajectory of the first system that starts with it.",
+      "summary": "The standard notion of a morphism between dynamical systems. The model-transfer results in this facet are built on it.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.trajectory_transport",
+          "OpenLivingInquiry.Transfer.invariant_pullback",
+          "OpenLivingInquiry.Transfer.doubling_transport"
+        ],
+        "path": "OpenLivingInquiry/Transfer/Deterministic.lean"
+      },
+      "scope": "scientific_model_transfer",
+      "supersedes": "PSR-009.1",
+      "status": "formally_proved",
+      "ref": "PSR-009.2",
       "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
@@ -49,11 +73,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-009.html",
-    "identifier": "PSR-009.1",
-    "name": "PSR-009 v1",
-    "text": "The Lean theorems of the model 'Transition-preserving maps between discrete-time dynamical systems' hold under the model's stated assumptions.",
-    "abstract": "abstract deterministic dynamics, finite trajectories and invariant pullback",
-    "version": "1",
+    "identifier": "PSR-009.2",
+    "name": "PSR-009 v2",
+    "text": "If a map between the states of two discrete-time systems commutes with their transition functions, it carries every trajectory of the first system onto the trajectory of the second system from the image state. Any property that the second system's transition preserves then holds along the image of every trajectory of the first system that starts with it.",
+    "abstract": "The standard notion of a morphism between dynamical systems. The model-transfer results in this facet are built on it.",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

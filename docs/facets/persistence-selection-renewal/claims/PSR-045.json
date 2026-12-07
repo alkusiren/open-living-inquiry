@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-045",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Joint repeated feasibility of independently specified generative responses' hold under the model's stated assumptions.",
-    "summary": "A greatest-fixed-point integration of bounded safe response, per-capability viability and joint viability; exact reduction and finite checks, not a universal fitted law or derivation of moral affirmation.",
+    "statement": "Given several kinds of request, each with its own monotone rule for which states can answer it, there is a largest region inside F from which every request can be answered by a response that ends in the same region. It lies inside the region that would serve each request alone, can be found by repeated checking as a greatest fixed point, and for a single kind of request is the ordinary viability kernel of PSR-037.",
+    "summary": "A thin layer over the Knaster–Tarski fixed-point theorem in Mathlib, joining several viability requirements into one.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_iff",
@@ -20,8 +20,19 @@
       "path": "OpenLivingInquiry/Dynamics/GenerativeRenewal.lean"
     },
     "scope": "joint_generative_renewal",
+    "sources": [
+      {
+        "title": "Tarski, A. (1955). A lattice-theoretical fixpoint theorem and its applications. Pacific Journal of Mathematics 5, 285–309",
+        "doi": "10.2140/pjm.1955.5.285"
+      },
+      {
+        "title": "Aubin, J.-P., Bayen, A. M. and Saint-Pierre, P. (2011). Viability Theory: New Directions. Springer",
+        "doi": "10.1007/978-3-642-16684-6"
+      }
+    ],
+    "supersedes": "PSR-045.1",
     "status": "formally_proved",
-    "ref": "PSR-045.1",
+    "ref": "PSR-045.2",
     "needs_review": false,
     "facets": [
       "persistence-selection-renewal"
@@ -49,8 +60,47 @@
         "path": "OpenLivingInquiry/Dynamics/GenerativeRenewal.lean"
       },
       "scope": "joint_generative_renewal",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-045.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-045",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Given several kinds of request, each with its own monotone rule for which states can answer it, there is a largest region inside F from which every request can be answered by a response that ends in the same region. It lies inside the region that would serve each request alone, can be found by repeated checking as a greatest fixed point, and for a single kind of request is the ordinary viability kernel of PSR-037.",
+      "summary": "A thin layer over the Knaster–Tarski fixed-point theorem in Mathlib, joining several viability requirements into one.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_iff",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_greatest",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_subset_form",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.single_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_subset_single",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.recheck_eq",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.within_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.keep_eq_kernel"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/GenerativeRenewal.lean"
+      },
+      "scope": "joint_generative_renewal",
+      "sources": [
+        {
+          "title": "Tarski, A. (1955). A lattice-theoretical fixpoint theorem and its applications. Pacific Journal of Mathematics 5, 285–309",
+          "doi": "10.2140/pjm.1955.5.285"
+        },
+        {
+          "title": "Aubin, J.-P., Bayen, A. M. and Saint-Pierre, P. (2011). Viability Theory: New Directions. Springer",
+          "doi": "10.1007/978-3-642-16684-6"
+        }
+      ],
+      "supersedes": "PSR-045.1",
+      "status": "formally_proved",
+      "ref": "PSR-045.2",
       "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
@@ -61,11 +111,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-045.html",
-    "identifier": "PSR-045.1",
-    "name": "PSR-045 v1",
-    "text": "The Lean theorems of the model 'Joint repeated feasibility of independently specified generative responses' hold under the model's stated assumptions.",
-    "abstract": "A greatest-fixed-point integration of bounded safe response, per-capability viability and joint viability; exact reduction and finite checks, not a universal fitted law or derivation of moral affirmation.",
-    "version": "1",
+    "identifier": "PSR-045.2",
+    "name": "PSR-045 v2",
+    "text": "Given several kinds of request, each with its own monotone rule for which states can answer it, there is a largest region inside F from which every request can be answered by a response that ends in the same region. It lies inside the region that would serve each request alone, can be found by repeated checking as a greatest fixed point, and for a single kind of request is the ordinary viability kernel of PSR-037.",
+    "abstract": "A thin layer over the Knaster–Tarski fixed-point theorem in Mathlib, joining several viability requirements into one.",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

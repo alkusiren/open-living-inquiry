@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-023",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Compositional distribution transport for two verified Markov model morphisms' hold under the model's stated assumptions.",
-    "summary": "Mathematical finite-time compositionality of exact stochastic distribution transports",
+    "statement": "If one map carries a first finite Markov chain onto a second in the sense of PSR-019, and another map carries the second onto a third, the composite map carries the first chain onto the third, for every starting distribution and every number of steps, with no new proof about the dynamics.",
+    "summary": "Base case. Reductions compose, so a chain of verified reductions needs no fresh proof.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Transfer.finite_stochastic_composed_transport",
@@ -14,8 +14,14 @@
       "path": "OpenLivingInquiry/Transfer/StochasticComposition.lean"
     },
     "scope": "finite_stochastic_model_transfer",
+    "sources": [
+      {
+        "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
+      }
+    ],
+    "supersedes": "PSR-023.1",
     "status": "formally_proved",
-    "ref": "PSR-023.1",
+    "ref": "PSR-023.2",
     "needs_review": false,
     "facets": [
       "persistence-selection-renewal"
@@ -37,8 +43,36 @@
         "path": "OpenLivingInquiry/Transfer/StochasticComposition.lean"
       },
       "scope": "finite_stochastic_model_transfer",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-023.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-023",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "If one map carries a first finite Markov chain onto a second in the sense of PSR-019, and another map carries the second onto a third, the composite map carries the first chain onto the third, for every starting distribution and every number of steps, with no new proof about the dynamics.",
+      "summary": "Base case. Reductions compose, so a chain of verified reductions needs no fresh proof.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.finite_stochastic_composed_transport",
+          "OpenLivingInquiry.Transfer.row_stochastic_composed_transport",
+          "OpenLivingInquiry.Transfer.pushforward_comp"
+        ],
+        "path": "OpenLivingInquiry/Transfer/StochasticComposition.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "sources": [
+        {
+          "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
+        }
+      ],
+      "supersedes": "PSR-023.1",
+      "status": "formally_proved",
+      "ref": "PSR-023.2",
       "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
@@ -49,11 +83,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-023.html",
-    "identifier": "PSR-023.1",
-    "name": "PSR-023 v1",
-    "text": "The Lean theorems of the model 'Compositional distribution transport for two verified Markov model morphisms' hold under the model's stated assumptions.",
-    "abstract": "Mathematical finite-time compositionality of exact stochastic distribution transports",
-    "version": "1",
+    "identifier": "PSR-023.2",
+    "name": "PSR-023 v2",
+    "text": "If one map carries a first finite Markov chain onto a second in the sense of PSR-019, and another map carries the second onto a third, the composite map carries the first chain onto the third, for every starting distribution and every number of steps, with no new proof about the dynamics.",
+    "abstract": "Base case. Reductions compose, so a chain of verified reductions needs no fresh proof.",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

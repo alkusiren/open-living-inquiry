@@ -1,7 +1,7 @@
 {
-  "id": "PSR-041.1",
+  "id": "PSR-041.2",
   "type": "article",
-  "title": "PSR-041 v1: The Lean theorems of the model 'Safe bounded recurrence and the separation of current readiness from renewable readiness' hold under the model's stated assumptions.",
+  "title": "PSR-041 v2: Require a controlled system to stay in a set F and to visit a readiness set G at least once every L steps. The states from which this can be guaranteed lie inside the ordinary viability kernel of F, the set grows with L and with better information, and on every guaranteed path each window of L steps contains a visit to G. A region the system cannot leave and that misses G rules renewal out entirely. In a two-mode example, a state can be in G and stay safe forever, yet never return to G: being ready now is not the same as being able to become ready again.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [

@@ -1,303 +1,303 @@
 # Models of persistence, selection and renewal
 
-> Machine-verified models of persistence, selection and renewal, and their scientific interpretation.
+> Small mathematical models of when a system persists, recovers after loss, or is selected, with proofs checked in Lean. Several results restate known mathematics, such as viability kernels and lumpable Markov chains, in a form a machine can check. What the models mean outside mathematics is not yet claimed.
 
-Version 2026-12-07. Part of Open Living Inquiry: open research whose claims, evidence and status stay public, versioned and citable while the inquiry continues.
+Version 2026-12-07. Part of Open Living Inquiry: a research programme published one claim at a time, each with its status and its evidence.
 
 ## How to use this
 
 - Licence: https://creativecommons.org/licenses/by/4.0/. Reuse, quote and build on it with attribution.
-- Cite a claim by its versioned id, e.g. `SAM-001.1`, and the programme DOI. Each claim page links BibTeX and CSL-JSON.
-- Status meanings: formally_proved = Lean proof checked at build time; superseded = a newer version exists; needs_review = something it depends on was refuted.
+- Cite a claim by its versioned id, e.g. `SAM-001.1`, and the DOI of the release that contains it. Each claim page links BibTeX and CSL-JSON.
+- Status meanings: formally_proved = Lean proof checked at build time; superseded = a newer version exists; needs_review = something it depends on was refuted; withdrawn = taken back after release, with the reason in withdrawn_reason.
 - Machine-readable registry: /claims.json. One JSON per claim: /claims/<ID>.json.
-- Open problems: claims with class open_problem state an unsolved question, what is known, why it matters and what would count as a solution (fields known, significance, resolution_test). Solutions are claims that name the problem in `resolves`. You are invited to solve and cite them. Human-readable list: /problems.html.
+- Open problems: claims with class open_problem state an unsolved question, what is known, why it matters and what would count as a solution (fields known, significance, resolution_test). Solutions are claims that name the problem in `resolves`. Human-readable list: /problems.html.
 - Method: abductive inquiry with AI assistance. /inquiry.json logs each surprising observation, the candidate explanations (human, AI or joint), which were pursued or rejected and why. /METHOD.md states the AI contribution.
 
 ## Claims
 
-### PSR-001 v1 (formally_proved)
+### PSR-001 v2 (formally_proved)
 
-The Lean theorems of the model 'Constant per-capita net growth' hold under the model's stated assumptions.
+In a population of size N that changes each step by (b − d)·N, with a constant birth rate b and loss rate d, the population cannot grow when b ≤ d and strictly shrinks when b < d and N > 0. The change scales in proportion to N.
 
-elementary mathematical illustration
+Base case. An elementary fact, kept as the simplest of the persistence models. The model has no density dependence, migration or spatial structure.
 
-### PSR-002 v1 (open_question)
+### PSR-002 v1 (withdrawn)
 
 The model 'Constant per-capita net growth' is an adequate description of its target domain (ecology).
 
 Depends on: PSR-001.1
 
-### PSR-003 v1 (formally_proved)
+### PSR-003 v2 (formally_proved)
 
-The Lean theorems of the model 'Neutral Wright–Fisher, two gene copies' hold under the model's stated assumptions.
+In the neutral Wright–Fisher model with two gene copies and no mutation, a population with one copy of an allele moves to zero, one or two copies with probabilities 1/4, 1/2 and 1/4. The expected count stays at one, with variance 1/2. The only fixation probability from one copy that is consistent with the dynamics is 1/2, and the probability of still having one copy halves every generation.
 
-finite-state illustrative genetic drift model
+Base case. Textbook population genetics, checked in exact rational arithmetic.
 
-### PSR-004 v1 (open_question)
+### PSR-004 v1 (withdrawn)
 
 The model 'Neutral Wright–Fisher, two gene copies' is an adequate description of its target domain (population_genetics).
 
 Depends on: PSR-003.1
 
-### PSR-005 v1 (formally_proved)
+### PSR-005 v2 (formally_proved)
 
-The Lean theorems of the model 'Finite-time evolution of the two-copy model' hold under the model's stated assumptions.
+In the same two-copy model, started with one copy, the probability of still having one copy after n generations is (1/2)^n. Loss and fixation are equally likely, each with probability (1 − (1/2)^n)/2, and the probabilities always sum to one.
 
-finite-time probability distributions, not a generic fixation theorem
+Base case. Exact distributions at every finite time. The limit (eventual fixation with probability 1/2) is not part of this claim.
 
-### PSR-006 v1 (open_question)
+### PSR-006 v1 (withdrawn)
 
 The model 'Finite-time evolution of the two-copy model' is an adequate description of its target domain (population_genetics).
 
 Depends on: PSR-005.1
 
-### PSR-007 v1 (formally_proved)
+### PSR-007 v2 (formally_proved)
 
-The Lean theorems of the model 'Fixed weighted evaluation and conflicting objectives' hold under the model's stated assumptions.
+For a fixed probability distribution over finitely many states, the expected value of the sum of two rewards is the sum of their expected values. This does not carry over to choice: in a two-action example with opposed objectives, the best attainable total is 1, while choosing the best action for each objective separately and adding gives 2.
 
-mathematical evaluation and incompatibility example only
+Base case. Linearity of expectation, with the smallest example of why optimizing each objective apart overstates what one action can achieve.
 
-### PSR-008 v1 (open_question)
+### PSR-008 v1 (withdrawn)
 
 The model 'Fixed weighted evaluation and conflicting objectives' is an adequate description of its target domain (multiobjective_decision).
 
 Depends on: PSR-007.1
 
-### PSR-009 v1 (formally_proved)
+### PSR-009 v2 (formally_proved)
 
-The Lean theorems of the model 'Transition-preserving maps between discrete-time dynamical systems' hold under the model's stated assumptions.
+If a map between the states of two discrete-time systems commutes with their transition functions, it carries every trajectory of the first system onto the trajectory of the second system from the image state. Any property that the second system's transition preserves then holds along the image of every trajectory of the first system that starts with it.
 
-abstract deterministic dynamics, finite trajectories and invariant pullback
+The standard notion of a morphism between dynamical systems. The model-transfer results in this facet are built on it.
 
-### PSR-010 v1 (open_question)
+### PSR-010 v1 (withdrawn)
 
 The model 'Transition-preserving maps between discrete-time dynamical systems' is an adequate description of its target domain (scientific_model_transfer).
 
 Depends on: PSR-009.1
 
-### PSR-011 v1 (formally_proved)
+### PSR-011 v2 (formally_proved)
 
-The Lean theorems of the model 'Exact Jensen gap for symmetric two-point quadratic payoffs' hold under the model's stated assumptions.
+For a distribution putting weight 1/2 on m + δ and 1/2 on m − δ, the Jensen gap of the payoff a·x², the mean payoff minus the payoff at the mean, is exactly a·δ². It is positive when a > 0 and δ ≠ 0, negative when a < 0 and δ ≠ 0, and zero when δ = 0.
 
-exact finite-distribution algebraic Jensen gap and sign
+Base case. The simplest exact instance of Jensen's inequality, used again in PSR-039.
 
-### PSR-012 v1 (open_question)
+### PSR-012 v1 (withdrawn)
 
 The model 'Exact Jensen gap for symmetric two-point quadratic payoffs' is an adequate description of its target domain (expectation_convexity).
 
 Depends on: PSR-011.1
 
-### PSR-013 v1 (formally_proved)
+### PSR-013 v2 (formally_proved)
 
-The Lean theorems of the model 'Stylized nonmonotone dose response and absorbing ruin' hold under the model's stated assumptions.
+For the dose response x(2 − x), every dose strictly between 0 and 2 helps, every dose above 2 harms, and no dose gives more than 1. A system can therefore survive a dose, such as 3, and come out weaker. When capacity is multiplied by a factor each period, capacity zero stays zero whatever the factor: ruin cannot be undone.
 
-algebraic counterexample to universal survival-implies-strengthening claim
+A deliberately simple counterexample to the idea that any stress one survives makes one stronger. The response curve is chosen, not fitted to data.
 
-### PSR-014 v1 (open_question)
+### PSR-014 v1 (withdrawn)
 
 The model 'Stylized nonmonotone dose response and absorbing ruin' is an adequate description of its target domain (adaptive_risk).
 
 Depends on: PSR-013.1
 
-### PSR-015 v1 (formally_proved)
+### PSR-015 v2 (formally_proved)
 
-The Lean theorems of the model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' hold under the model's stated assumptions.
+In the linear system (x, y) ↦ (a·x + b·y, b·x + a·y), the sum x + y evolves on its own with gain a + b, and the difference x − y with gain a − b, for any number of steps. With a = 3/4 and b = 1/2, the sum grows by a factor of 5/4 each step while the difference shrinks by a factor of 1/4.
 
-algebraic semiconjugacy and finite-time modal transfer, not proof of a scientific generator
+Base case. Two coupled units split into a common mode and a difference mode, written as morphisms of the kind in PSR-009.
 
-### PSR-016 v1 (open_question)
+### PSR-016 v1 (withdrawn)
 
 The model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' is an adequate description of its target domain (model_transfer_and_linear_modes).
 
 Depends on: PSR-015.1
 
-### PSR-017 v1 (formally_proved)
+### PSR-017 v2 (formally_proved)
 
-The Lean theorems of the model 'Exact additive-model refutation using a two-factor institutional contrast' hold under the model's stated assumptions.
+For the four outcomes of a two-by-two design, the interaction contrast p11 − p10 − p01 + p00 is zero whenever the two factors act additively. A nonzero contrast therefore rules out every additive model, and each p11 splits exactly into p00, the two single-factor differences and the contrast.
 
-standard exact rational interaction contrast only; no economic causal claim
+Base case. The standard difference-in-differences identity, with a synthetic example where the contrast is 2/5. It says nothing about which real factors interact.
 
-### PSR-018 v1 (open_question)
+### PSR-018 v1 (withdrawn)
 
 The model 'Exact additive-model refutation using a two-factor institutional contrast' is an adequate description of its target domain (institutional_complementarity).
 
 Depends on: PSR-017.1
 
-### PSR-019 v1 (formally_proved)
+### PSR-019 v2 (formally_proved)
 
-The Lean theorems of the model 'Finite Markov-kernel lumpability and exact rational distribution transport' hold under the model's stated assumptions.
+Let a map send the states of one finite Markov chain onto the states of another. Suppose that, for every state x and every target state b, the probability of moving from x into the states mapped to b equals the second chain's probability of moving from the image of x to b. Then the image of the first chain's distribution at any time equals the second chain's distribution at that time, started from the image.
 
-Exact rational finite-state distribution transport conditional on strict row-wise lumpability
+Lumpability of Markov chains in the sense of Kemeny and Snell, in exact rational arithmetic. The tool used to check that a smaller model reproduces a larger one exactly.
 
-### PSR-020 v1 (open_question)
+### PSR-020 v1 (withdrawn)
 
 The model 'Finite Markov-kernel lumpability and exact rational distribution transport' is an adequate description of its target domain (finite_stochastic_model_transfer).
 
 Depends on: PSR-019.1
 
-### PSR-021 v1 (formally_proved)
+### PSR-021 v2 (formally_proved)
 
-The Lean theorems of the model 'Generated 4-state to 2-state Markov lumpability certificate and invalid comparator' hold under the model's stated assumptions.
+For a specific four-state Markov chain, merging its states into two gives a lumpable reduction: the two-state chain reproduces the merged distribution of the four-state chain at every time. A second, wrongly specified two-state chain fails the condition, and Lean names the entry where it fails.
 
-A tiny generated finite Lean certificate, not a general empirical result
+A certificate generated by a script from the registry. It shows the method end to end, including the rejection of a wrong reduction.
 
-### PSR-022 v1 (open_question)
+### PSR-022 v1 (withdrawn)
 
 The model 'Generated 4-state to 2-state Markov lumpability certificate and invalid comparator' is an adequate description of its target domain (finite_stochastic_model_transfer).
 
 Depends on: PSR-021.1
 
-### PSR-023 v1 (formally_proved)
+### PSR-023 v2 (formally_proved)
 
-The Lean theorems of the model 'Compositional distribution transport for two verified Markov model morphisms' hold under the model's stated assumptions.
+If one map carries a first finite Markov chain onto a second in the sense of PSR-019, and another map carries the second onto a third, the composite map carries the first chain onto the third, for every starting distribution and every number of steps, with no new proof about the dynamics.
 
-Mathematical finite-time compositionality of exact stochastic distribution transports
+Base case. Reductions compose, so a chain of verified reductions needs no fresh proof.
 
-### PSR-024 v1 (open_question)
+### PSR-024 v1 (withdrawn)
 
 The model 'Compositional distribution transport for two verified Markov model morphisms' is an adequate description of its target domain (finite_stochastic_model_transfer).
 
 Depends on: PSR-023.1
 
-### PSR-025 v1 (formally_proved)
+### PSR-025 v2 (formally_proved)
 
-The Lean theorems of the model 'Generated rational Markov certificates including the nontrivial eight-to-two quotient' hold under the model's stated assumptions.
+Of seven generated cases of finite Markov chains with rational weights, five reductions are lumpable and reproduce the reduced dynamics exactly at every time, including a reduction from eight states to four and one from eight states to two. The two wrongly specified reductions are rejected.
 
-Multi-case registry-to-kernel proof compilation for rational finite Markov systems
+The registry-to-proof pipeline of PSR-021 run on several cases. The Lean file is generated; Lean, not the generating script, decides each case.
 
-### PSR-026 v1 (open_question)
+### PSR-026 v1 (withdrawn)
 
 The model 'Generated rational Markov certificates including the nontrivial eight-to-two quotient' is an adequate description of its target domain (finite_stochastic_model_transfer).
 
 Depends on: PSR-025.1
 
-### PSR-027 v1 (formally_proved)
+### PSR-027 v2 (formally_proved)
 
-The Lean theorems of the model 'Certified nontrivial 8→4→2 Markov model transfer and independent direct check' hold under the model's stated assumptions.
+For an eight-state Markov chain made of two separate copies of a four-state chain, reducing directly to two states and reducing first to four and then to two give the same map and the same distributions at every time. Each route is proved separately, and the two are shown to agree.
 
-A synthetic nontrivial exact finite-state Markov quotient comparison and two independent mathematical proof paths
+Two independent proofs of one reduction, as a check that the composition result PSR-023 and the direct certificate PSR-025 do not disagree.
 
-### PSR-028 v1 (open_question)
+### PSR-028 v1 (withdrawn)
 
 The model 'Certified nontrivial 8→4→2 Markov model transfer and independent direct check' is an adequate description of its target domain (finite_stochastic_model_transfer).
 
 Depends on: PSR-027.1
 
-### PSR-029 v1 (formally_proved)
+### PSR-029 v2 (formally_proved)
 
-The Lean theorems of the model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' hold under the model's stated assumptions.
+The exact rational Markov chains of this facet coincide with the row-stochastic matrices, probability mass functions and Markov kernels of Lean's mathematics library (Mathlib). The translations lose nothing, evolution is vector-matrix multiplication and preserves total probability, and the lumpability condition of PSR-019 is equivalent to its statements in those three languages. The eight-to-four, four-to-two and eight-to-two reductions hold there too, and the wrong reduction fails.
 
-Mathematical interoperability and exact positive/negative regression certificates; not a new stochastic-kernel theory.
+Interoperability, not new mathematics. It lets the certificates above be read in Mathlib's standard probability language.
 
-### PSR-030 v1 (open_question)
+### PSR-030 v1 (withdrawn)
 
 The model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' is an adequate description of its target domain (finite_stochastic_model_transfer).
 
 Depends on: PSR-029.1
 
-### PSR-031 v1 (formally_proved)
+### PSR-031 v2 (formally_proved)
 
-The Lean theorems of the model 'Conservative cached derivations can strictly enlarge bounded reachability' hold under the model's stated assumptions.
+Adding a stored shortcut from u to v to a set of rules, where v was already derivable from u, does not change what can eventually be reached. Under a fixed limit on the number of rule applications it can only enlarge what is reachable, and sometimes strictly: in the chain 0 → 1 → 2 → …, a shortcut from 0 to k (k ≥ 2) makes k + 1 reachable in two steps, while without it two steps reach only 0, 1 and 2.
 
-A conservative extension theorem for unbounded reachability and a general monotonicity theorem with an infinite family of strict budget-two witnesses for a unary inference chain. No novelty or universal performance claim.
+Caching a derived result is familiar from computing. This states it as an exact theorem about reachability: conservative without a budget, strictly useful with one. PSR-033 and PSR-035 use it.
 
-### PSR-032 v1 (open_question)
+### PSR-032 v1 (withdrawn)
 
 The model 'Conservative cached derivations can strictly enlarge bounded reachability' is an adequate description of its target domain (resource_bounded_derivability).
 
 Depends on: PSR-031.1
 
-### PSR-033 v1 (formally_proved)
+### PSR-033 v2 (formally_proved)
 
-The Lean theorems of the model 'Sharp deadline identification and minimax regret of extending unresolved projects' hold under the model's stated assumptions.
+Suppose a share a of projects has succeeded by a deadline and the rest are unresolved. The eventual success rate is then known only to lie between a and 1, and the same early record is consistent with extension being a loss or a gain. If extending an unresolved project costs c, with success worth 1, then extending each with probability 1 − c minimizes the worst-case regret, which is c(1 − c)(1 − a). No other extension rate does better against every possible late outcome.
 
-Exact stylized identification, minimax-regret and resource-normalized ranking inequalities, plus application of verified generative memory. No empirical, universal policy, or novelty claim.
+Minimax regret applied to a stylized deadline decision, solved exactly. Stored derivations (PSR-031) can change which projects get credit before the deadline.
 
-### PSR-034 v1 (open_question)
+### PSR-034 v1 (withdrawn)
 
 The model 'Sharp deadline identification and minimax regret of extending unresolved projects' is an adequate description of its target domain (temporal_selection_under_partial_identification).
 
 Depends on: PSR-033.1
 
-### PSR-035 v1 (formally_proved)
+### PSR-035 v2 (formally_proved)
 
-The Lean theorems of the model 'Organizational ruin as irreversible loss of target recoverability' hold under the model's stated assumptions.
+For any transition relation and any independently specified target set F, the states from which no finite admissible path reaches F form the largest forward-invariant set disjoint from F. Enlarging F or the relation can only shrink this set of irreversible loss. Adding a shortcut that the relation already implies leaves it unchanged when time is unbounded, but can strictly shrink it under a deadline.
 
 Exact model-relative reachable-target complement, absorption and greatest invariant subset, monotonicity and a resource-bounded conservative-memory witness; synthetic token/type distinction. Not a proof of Spinoza's ontology, general biological death criterion, or empirical claim.
 
-### PSR-036 v1 (open_question)
+### PSR-036 v1 (withdrawn)
 
 The model 'Organizational ruin as irreversible loss of target recoverability' is an adequate description of its target domain (organizational_identity_and_ruin).
 
 Depends on: PSR-035.1
 
-### PSR-037 v1 (formally_proved)
+### PSR-037 v2 (formally_proved)
 
-The Lean theorems of the model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' hold under the model's stated assumptions.
+In a controlled system where a disturbance acts after each decision and the controller sees some signal of it, the set of states that can be kept in a target set F forever, and the set from which a return to F can be guaranteed, both grow when the signal becomes more informative, although the physically possible transitions do not change. The first is contained in F, F in the second, and the second in the set from which F can be reached at all. In a four-state example, seeing the disturbance turns an empty set of keepable states into a nonempty one.
 
-Model-relative possibility vs controlled invariant viability and return, monotonicity under observation refinement, and strict finite countermodel. No new physical laws, no empirical equivalence, no claim of mathematical priority.
+Viability kernels and capture basins under partial observation, built on Mathlib's fixed points. The result separates what is physically possible from what can be guaranteed with the information at hand.
 
-### PSR-038 v1 (open_question)
+### PSR-038 v1 (withdrawn)
 
 The model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' is an adequate description of its target domain (information_dependent_robust_viability).
 
 Depends on: PSR-037.1
 
-### PSR-039 v1 (formally_proved)
+### PSR-039 v2 (formally_proved)
 
-The Lean theorems of the model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' hold under the model's stated assumptions.
+Let capacity keep a fraction r each period and gain b·x² from a dose x. Spreading the dose symmetrically around its mean raises next capacity by b·δ², as Jensen's inequality predicts. Yet alternating rest with a double dose leaves a low point above the steady level only when r > 1/3. In a finite example with shocks, two periodic schedules with the same total dose both keep the system safe, while constant dosing and no dosing both end in ruin. If the order of rest and dose within each two-period block is random, exactly n + 1 of the 2^n block orders survive n blocks.
 
-Exact conditional algebra and synthetic controlled-invariance and finite survival-count bounds. Temporal clustering can overturn the favorable Jensen comparison while scheduled block costs and average dose frequencies match. No universal stress prescription or novelty claim. Also gives exact surviving-word count n+1 among 2^n scheduled blocks from the common initial state under disturbance five.
+The gain from varied stress predicted by convexity does not settle whether a system persists. Timing and order decide it. Extends PSR-011 and PSR-013.
 
-### PSR-040 v1 (open_question)
+### PSR-040 v1 (withdrawn)
 
 The model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' is an adequate description of its target domain (resource_bounded_adaptive_capacity).
 
 Depends on: PSR-039.1
 
-### PSR-041 v1 (formally_proved)
+### PSR-041 v2 (formally_proved)
 
-The Lean theorems of the model 'Safe bounded recurrence and the separation of current readiness from renewable readiness' hold under the model's stated assumptions.
+Require a controlled system to stay in a set F and to visit a readiness set G at least once every L steps. The states from which this can be guaranteed lie inside the ordinary viability kernel of F, the set grows with L and with better information, and on every guaranteed path each window of L steps contains a visit to G. A region the system cannot leave and that misses G rules renewal out entirely. In a two-mode example, a state can be in G and stay safe forever, yet never return to G: being ready now is not the same as being able to become ready again.
 
-A clock reduction of bounded recurrence to robust safety; projection, gap monotonicity, observation refinement, window guarantee, trap exclusion, and two exact examples. Not a complete theory of self-renewing organization or a new mathematical priority claim.
+Bounded recurrence reduced to safety by adding a clock, with the gap between current and renewable readiness shown by example. Builds on PSR-037.
 
-### PSR-042 v1 (open_question)
+### PSR-042 v1 (withdrawn)
 
 The model 'Safe bounded recurrence and the separation of current readiness from renewable readiness' is an adequate description of its target domain (bounded_recurrent_viability).
 
 Depends on: PSR-041.1
 
-### PSR-043 v1 (formally_proved)
+### PSR-043 v2 (formally_proved)
 
-The Lean theorems of the model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' hold under the model's stated assumptions.
+In a finite production model whose recipes add a missing mechanism once all of the recipe's inputs are present and consume nothing, full restoration from an availability state is possible exactly when no blocked set lies wholly among the missing mechanisms, where a blocked set is a nonempty set every recipe for whose members needs a member of the set. Every loss of at most k mechanisms is repairable within L serial steps exactly when L is at least min(k, |M|) and every blocked set has more than k members, and the pairwise dependency graph does not determine this.
 
 Exact full-restoration criterion in a finite nonconsuming production model, target-relative ruin equivalence, exact serial-step count and robust fault-budget criterion, with a counterexample to pairwise graph sufficiency. Not full Petri-net, RAF, endogenous rule evolution, or empirical self-renewal theory.
 
-### PSR-044 v1 (open_question)
+### PSR-044 v1 (withdrawn)
 
 The model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' is an adequate description of its target domain (mechanism_regeneration_and_blocking_sets).
 
 Depends on: PSR-043.1
 
-### PSR-045 v1 (formally_proved)
+### PSR-045 v2 (formally_proved)
 
-The Lean theorems of the model 'Joint repeated feasibility of independently specified generative responses' hold under the model's stated assumptions.
+Given several kinds of request, each with its own monotone rule for which states can answer it, there is a largest region inside F from which every request can be answered by a response that ends in the same region. It lies inside the region that would serve each request alone, can be found by repeated checking as a greatest fixed point, and for a single kind of request is the ordinary viability kernel of PSR-037.
 
-A greatest-fixed-point integration of bounded safe response, per-capability viability and joint viability; exact reduction and finite checks, not a universal fitted law or derivation of moral affirmation.
+A thin layer over the Knaster–Tarski fixed-point theorem in Mathlib, joining several viability requirements into one.
 
-### PSR-046 v1 (open_question)
+### PSR-046 v1 (withdrawn)
 
 The model 'Joint repeated feasibility of independently specified generative responses' is an adequate description of its target domain (joint_generative_renewal).
 
 Depends on: PSR-045.1
 
-### PSR-047 v1 (formally_proved)
+### PSR-047 v2 (formally_proved)
 
-The Lean theorems of the model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' hold under the model's stated assumptions.
+Treat a fixed sequence of resource-using steps, with natural-number stocks as in a Petri net, as one macro with a minimal input and a net output. Composing macros is associative and exact: the composite runs from a stock exactly when the steps run in sequence. For a set of macros that must all stay repeatable forever, the stocks that allow it are exactly those that cover every macro's input when no macro uses more of any resource than it returns, and there are none if some macro does.
 
-Exact Petri-style resource composition and closed-form common renewal kernel for mandatory fixed macros. The yeast screen tests an observational affine proxy, not the resource mechanism; no empirical validation or new general Petri-net theory.
+Resource semantics for fixed firing sequences, with a closed form for when several of them can all be renewed. Not a general Petri-net library.
 
-### PSR-048 v1 (open_question)
+### PSR-048 v1 (withdrawn)
 
 The model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' is an adequate description of its target domain (consumptive_resource_renewal).
 

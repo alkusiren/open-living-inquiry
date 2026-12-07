@@ -1,16 +1,16 @@
 # Open Living Inquiry
 
-> Open research whose claims, evidence and status stay public, versioned and citable while the inquiry continues.
+> A research programme published one claim at a time, each with its status and its evidence.
 
-Open Living Inquiry is one research programme. Its facets are lines of inquiry that grow from it; each has its own releases, and a claim may belong to several of them.
+Open Living Inquiry is a single research programme. Its lines of work are called facets. Each facet has its own releases, and a claim can belong to more than one.
 
-The unit of publication is the claim: a single statement with an epistemic status. A Lean proof, a model interpretation, an empirical finding and a speculative transfer are kept apart, so a proof never lends its certainty to an analogy.
+What gets published is the claim: one statement, with a status that says how far it has been established. A proof checked by machine, a reading of what a model means, an empirical finding and an analogy carried from one field to another are kept as separate claims. Each carries its own status.
 
-Research stays continuous. A release pins the state of a facet at a moment in time and gets a DOI. Refutations are published as readily as proofs.
+The work goes on between releases. A release records a facet as it stood on a given day and gives it a DOI. A claim shown to be wrong stays on the site, marked as refuted.
 
 ## Facets
 
-- [Models of persistence, selection and renewal](https://inquiry.alkusiren.com/facets/persistence-selection-renewal/index.html): 48 claims. Full text: https://inquiry.alkusiren.com/facets/persistence-selection-renewal/llms-full.txt
+- [Models of persistence, selection and renewal](https://inquiry.alkusiren.com/facets/persistence-selection-renewal/index.html): 24 claims. Full text: https://inquiry.alkusiren.com/facets/persistence-selection-renewal/llms-full.txt
 
 ## Entry points
 

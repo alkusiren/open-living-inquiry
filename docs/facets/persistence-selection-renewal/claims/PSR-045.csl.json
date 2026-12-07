@@ -1,7 +1,7 @@
 {
-  "id": "PSR-045.1",
+  "id": "PSR-045.2",
   "type": "article",
-  "title": "PSR-045 v1: The Lean theorems of the model 'Joint repeated feasibility of independently specified generative responses' hold under the model's stated assumptions.",
+  "title": "PSR-045 v2: Given several kinds of request, each with its own monotone rule for which states can answer it, there is a largest region inside F from which every request can be answered by a response that ends in the same region. It lies inside the region that would serve each request alone, can be found by repeated checking as a greatest fixed point, and for a single kind of request is the ordinary viability kernel of PSR-037.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [

@@ -1,7 +1,7 @@
 {
-  "id": "PSR-021.1",
+  "id": "PSR-021.2",
   "type": "article",
-  "title": "PSR-021 v1: The Lean theorems of the model 'Generated 4-state to 2-state Markov lumpability certificate and invalid comparator' hold under the model's stated assumptions.",
+  "title": "PSR-021 v2: For a specific four-state Markov chain, merging its states into two gives a lumpable reduction: the two-state chain reproduces the merged distribution of the four-state chain at every time. A second, wrongly specified two-state chain fails the condition, and Lean names the entry where it fails.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [

@@ -1,7 +1,7 @@
 {
-  "id": "PSR-017.1",
+  "id": "PSR-017.2",
   "type": "article",
-  "title": "PSR-017 v1: The Lean theorems of the model 'Exact additive-model refutation using a two-factor institutional contrast' hold under the model's stated assumptions.",
+  "title": "PSR-017 v2: For the four outcomes of a two-by-two design, the interaction contrast p11 − p10 − p01 + p00 is zero whenever the two factors act additively. A nonzero contrast therefore rules out every additive model, and each p11 splits exactly into p00, the two single-factor differences and the contrast.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [

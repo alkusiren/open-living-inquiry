@@ -4,7 +4,7 @@
     "version": 1,
     "class": "model_interpretation",
     "statement": "The model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' is an adequate description of its target domain (mechanism_regeneration_and_blocking_sets).",
-    "status": "open_question",
+    "status": "withdrawn",
     "assumptions": [],
     "depends_on": [
       "PSR-043.1"
@@ -19,10 +19,11 @@
         "doi": "10.1186/s13322-014-0006-2"
       },
       {
-        "title": "Deadlock analysis and control based on Petri nets: A siphon approach review",
+        "title": "Hou, Y. and Barkaoui, K. (2017). Deadlock analysis and control based on Petri nets: a siphon approach review. Advances in Mechanical Engineering 9",
         "doi": "10.1177/1687814017693542"
       }
     ],
+    "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
     "ref": "PSR-044.1",
     "needs_review": false,
     "facets": [
@@ -35,7 +36,7 @@
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' is an adequate description of its target domain (mechanism_regeneration_and_blocking_sets).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-043.1"
@@ -50,10 +51,11 @@
           "doi": "10.1186/s13322-014-0006-2"
         },
         {
-          "title": "Deadlock analysis and control based on Petri nets: A siphon approach review",
+          "title": "Hou, Y. and Barkaoui, K. (2017). Deadlock analysis and control based on Petri nets: a siphon approach review. Advances in Mechanical Engineering 9",
           "doi": "10.1177/1687814017693542"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-044.1",
       "needs_review": false,
       "facets": [
@@ -69,7 +71,7 @@
     "name": "PSR-044 v1",
     "text": "The model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' is an adequate description of its target domain (mechanism_regeneration_and_blocking_sets).",
     "version": "1",
-    "creativeWorkStatus": "open_question",
+    "creativeWorkStatus": "withdrawn",
     "isPartOf": {
       "@type": "CreativeWorkSeries",
       "name": "Models of persistence, selection and renewal",

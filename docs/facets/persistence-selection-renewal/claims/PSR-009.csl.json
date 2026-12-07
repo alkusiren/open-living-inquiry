@@ -1,7 +1,7 @@
 {
-  "id": "PSR-009.1",
+  "id": "PSR-009.2",
   "type": "article",
-  "title": "PSR-009 v1: The Lean theorems of the model 'Transition-preserving maps between discrete-time dynamical systems' hold under the model's stated assumptions.",
+  "title": "PSR-009 v2: If a map between the states of two discrete-time systems commutes with their transition functions, it carries every trajectory of the first system onto the trajectory of the second system from the image state. Any property that the second system's transition preserves then holds along the image of every trajectory of the first system that starts with it.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [

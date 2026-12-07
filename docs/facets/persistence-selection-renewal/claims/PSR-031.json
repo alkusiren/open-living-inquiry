@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-031",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Conservative cached derivations can strictly enlarge bounded reachability' hold under the model's stated assumptions.",
-    "summary": "A conservative extension theorem for unbounded reachability and a general monotonicity theorem with an infinite family of strict budget-two witnesses for a unary inference chain. No novelty or universal performance claim.",
+    "statement": "Adding a stored shortcut from u to v to a set of rules, where v was already derivable from u, does not change what can eventually be reached. Under a fixed limit on the number of rule applications it can only enlarge what is reachable, and sometimes strictly: in the chain 0 → 1 → 2 → …, a shortcut from 0 to k (k ≥ 2) makes k + 1 reachable in two steps, while without it two steps reach only 0, 1 and 2.",
+    "summary": "Caching a derived result is familiar from computing. This states it as an exact theorem about reachability: conservative without a budget, strictly useful with one. PSR-033 and PSR-035 use it.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Dynamics.GenerativeMemory.clock_forget",
@@ -27,8 +27,9 @@
       "path": "OpenLivingInquiry/Dynamics/GenerativeMemory.lean"
     },
     "scope": "resource_bounded_derivability",
+    "supersedes": "PSR-031.1",
     "status": "formally_proved",
-    "ref": "PSR-031.1",
+    "ref": "PSR-031.2",
     "needs_review": false,
     "facets": [
       "persistence-selection-renewal"
@@ -63,8 +64,44 @@
         "path": "OpenLivingInquiry/Dynamics/GenerativeMemory.lean"
       },
       "scope": "resource_bounded_derivability",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-031.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-031",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Adding a stored shortcut from u to v to a set of rules, where v was already derivable from u, does not change what can eventually be reached. Under a fixed limit on the number of rule applications it can only enlarge what is reachable, and sometimes strictly: in the chain 0 → 1 → 2 → …, a shortcut from 0 to k (k ≥ 2) makes k + 1 reachable in two steps, while without it two steps reach only 0, 1 and 2.",
+      "summary": "Caching a derived result is familiar from computing. This states it as an exact theorem about reachability: conservative without a budget, strictly useful with one. PSR-033 and PSR-035 use it.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.clock_forget",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.clock_exists",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.unbounded_iff_some_budget",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.budget_rule_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.budget_amount_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.cached_extends",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.cached_conservative",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.cached_budget_subset",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.clock_potential_bound",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.budget_potential_bound",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.chain_clock",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.chain_derived",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.chain_budget_iff",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.cached_downstream_two",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.strict_budget_expansion",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.generative_memory_witness"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/GenerativeMemory.lean"
+      },
+      "scope": "resource_bounded_derivability",
+      "supersedes": "PSR-031.1",
+      "status": "formally_proved",
+      "ref": "PSR-031.2",
       "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
@@ -75,11 +112,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-031.html",
-    "identifier": "PSR-031.1",
-    "name": "PSR-031 v1",
-    "text": "The Lean theorems of the model 'Conservative cached derivations can strictly enlarge bounded reachability' hold under the model's stated assumptions.",
-    "abstract": "A conservative extension theorem for unbounded reachability and a general monotonicity theorem with an infinite family of strict budget-two witnesses for a unary inference chain. No novelty or universal performance claim.",
-    "version": "1",
+    "identifier": "PSR-031.2",
+    "name": "PSR-031 v2",
+    "text": "Adding a stored shortcut from u to v to a set of rules, where v was already derivable from u, does not change what can eventually be reached. Under a fixed limit on the number of rule applications it can only enlarge what is reachable, and sometimes strictly: in the chain 0 → 1 → 2 → …, a shortcut from 0 to k (k ≥ 2) makes k + 1 reachable in two steps, while without it two steps reach only 0, 1 and 2.",
+    "abstract": "Caching a derived result is familiar from computing. This states it as an exact theorem about reachability: conservative without a budget, strictly useful with one. PSR-033 and PSR-035 use it.",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",
