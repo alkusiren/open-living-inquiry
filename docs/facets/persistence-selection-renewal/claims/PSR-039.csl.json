@@ -1,0 +1,21 @@
+{
+  "id": "PSR-039.1",
+  "type": "article",
+  "title": "PSR-039 v1: The Lean theorems of the model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' hold under the model's stated assumptions.",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-039.html",
+  "note": "Status: formally_proved"
+}

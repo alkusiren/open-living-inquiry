@@ -1,0 +1,80 @@
+{
+  "latest": {
+    "id": "PSR-008",
+    "version": 1,
+    "class": "model_interpretation",
+    "statement": "The model 'Fixed weighted evaluation and conflicting objectives' is an adequate description of its target domain (multiobjective_decision).",
+    "status": "open_question",
+    "assumptions": [],
+    "depends_on": [
+      "PSR-007.1"
+    ],
+    "sources": [
+      {
+        "title": "Dulberg et al. (2023), PNAS",
+        "doi": "10.1073/pnas.2221180120"
+      }
+    ],
+    "ref": "PSR-008.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-008",
+      "version": 1,
+      "class": "model_interpretation",
+      "statement": "The model 'Fixed weighted evaluation and conflicting objectives' is an adequate description of its target domain (multiobjective_decision).",
+      "status": "open_question",
+      "assumptions": [],
+      "depends_on": [
+        "PSR-007.1"
+      ],
+      "sources": [
+        {
+          "title": "Dulberg et al. (2023), PNAS",
+          "doi": "10.1073/pnas.2221180120"
+        }
+      ],
+      "ref": "PSR-008.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-008.html",
+    "identifier": "PSR-008.1",
+    "name": "PSR-008 v1",
+    "text": "The model 'Fixed weighted evaluation and conflicting objectives' is an adequate description of its target domain (multiobjective_decision).",
+    "version": "1",
+    "creativeWorkStatus": "open_question",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": [
+      "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-007.html"
+    ]
+  }
+}

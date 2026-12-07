@@ -1,0 +1,21 @@
+{
+  "id": "PSR-031.1",
+  "type": "article",
+  "title": "PSR-031 v1: The Lean theorems of the model 'Conservative cached derivations can strictly enlarge bounded reachability' hold under the model's stated assumptions.",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-031.html",
+  "note": "Status: formally_proved"
+}

@@ -1,0 +1,96 @@
+{
+  "latest": {
+    "id": "PSR-044",
+    "version": 1,
+    "class": "model_interpretation",
+    "statement": "The model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' is an adequate description of its target domain (mechanism_regeneration_and_blocking_sets).",
+    "status": "open_question",
+    "assumptions": [],
+    "depends_on": [
+      "PSR-043.1"
+    ],
+    "sources": [
+      {
+        "title": "Montévil and Mossio (2015), Biological organisation as closure of constraints",
+        "doi": "10.1016/j.jtbi.2015.02.029"
+      },
+      {
+        "title": "Hordijk and Steel (2015), Autocatalytic sets and boundaries",
+        "doi": "10.1186/s13322-014-0006-2"
+      },
+      {
+        "title": "Deadlock analysis and control based on Petri nets: A siphon approach review",
+        "doi": "10.1177/1687814017693542"
+      }
+    ],
+    "ref": "PSR-044.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-044",
+      "version": 1,
+      "class": "model_interpretation",
+      "statement": "The model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' is an adequate description of its target domain (mechanism_regeneration_and_blocking_sets).",
+      "status": "open_question",
+      "assumptions": [],
+      "depends_on": [
+        "PSR-043.1"
+      ],
+      "sources": [
+        {
+          "title": "Montévil and Mossio (2015), Biological organisation as closure of constraints",
+          "doi": "10.1016/j.jtbi.2015.02.029"
+        },
+        {
+          "title": "Hordijk and Steel (2015), Autocatalytic sets and boundaries",
+          "doi": "10.1186/s13322-014-0006-2"
+        },
+        {
+          "title": "Deadlock analysis and control based on Petri nets: A siphon approach review",
+          "doi": "10.1177/1687814017693542"
+        }
+      ],
+      "ref": "PSR-044.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-044.html",
+    "identifier": "PSR-044.1",
+    "name": "PSR-044 v1",
+    "text": "The model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' is an adequate description of its target domain (mechanism_regeneration_and_blocking_sets).",
+    "version": "1",
+    "creativeWorkStatus": "open_question",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": [
+      "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-043.html"
+    ]
+  }
+}

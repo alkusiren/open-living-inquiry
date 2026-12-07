@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://inquiry.alkusiren.com/facets/persistence-selection-renewal/sitemap.xml

@@ -1,0 +1,70 @@
+{
+  "latest": {
+    "id": "PSR-024",
+    "version": 1,
+    "class": "model_interpretation",
+    "statement": "The model 'Compositional distribution transport for two verified Markov model morphisms' is an adequate description of its target domain (finite_stochastic_model_transfer).",
+    "status": "open_question",
+    "assumptions": [],
+    "depends_on": [
+      "PSR-023.1"
+    ],
+    "sources": [],
+    "ref": "PSR-024.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-024",
+      "version": 1,
+      "class": "model_interpretation",
+      "statement": "The model 'Compositional distribution transport for two verified Markov model morphisms' is an adequate description of its target domain (finite_stochastic_model_transfer).",
+      "status": "open_question",
+      "assumptions": [],
+      "depends_on": [
+        "PSR-023.1"
+      ],
+      "sources": [],
+      "ref": "PSR-024.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-024.html",
+    "identifier": "PSR-024.1",
+    "name": "PSR-024 v1",
+    "text": "The model 'Compositional distribution transport for two verified Markov model morphisms' is an adequate description of its target domain (finite_stochastic_model_transfer).",
+    "version": "1",
+    "creativeWorkStatus": "open_question",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": [
+      "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-023.html"
+    ]
+  }
+}

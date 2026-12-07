@@ -1,0 +1,21 @@
+{
+  "id": "PSR-037.1",
+  "type": "article",
+  "title": "PSR-037 v1: The Lean theorems of the model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' hold under the model's stated assumptions.",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-037.html",
+  "note": "Status: formally_proved"
+}

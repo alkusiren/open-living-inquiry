@@ -1,0 +1,110 @@
+{
+  "latest": {
+    "id": "PSR-043",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' hold under the model's stated assumptions.",
+    "summary": "Exact full-restoration criterion in a finite nonconsuming production model, target-relative ruin equivalence, exact serial-step count and robust fault-budget criterion, with a counterexample to pairwise graph sufficiency. Not full Petri-net, RAF, endogenous rule evolution, or empirical self-renewal theory.",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.blocked_invariant",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.blocked_no_path",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.next_production",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.full_recovery_of_no_blocked",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.full_recovery_iff",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.ruin_iff_blocked",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.production_card",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.repair_clock_card",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.repair_budget_iff",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.complement_complement",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.complement_card",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.robust_iff",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.same_pairwise_dependencies",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.or_blocked_iff",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.or_robust_two",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.and_two_blocked",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.and_robust_one",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.and_not_robust_two",
+        "OpenLivingInquiry.Dynamics.MechanismRegeneration.graph_does_not_determine_regeneration"
+      ],
+      "path": "OpenLivingInquiry/Dynamics/MechanismRegeneration.lean"
+    },
+    "scope": "mechanism_regeneration_and_blocking_sets",
+    "status": "formally_proved",
+    "ref": "PSR-043.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-043",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' hold under the model's stated assumptions.",
+      "summary": "Exact full-restoration criterion in a finite nonconsuming production model, target-relative ruin equivalence, exact serial-step count and robust fault-budget criterion, with a counterexample to pairwise graph sufficiency. Not full Petri-net, RAF, endogenous rule evolution, or empirical self-renewal theory.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.blocked_invariant",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.blocked_no_path",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.next_production",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.full_recovery_of_no_blocked",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.full_recovery_iff",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.ruin_iff_blocked",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.production_card",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.repair_clock_card",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.repair_budget_iff",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.complement_complement",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.complement_card",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.robust_iff",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.same_pairwise_dependencies",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.or_blocked_iff",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.or_robust_two",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.and_two_blocked",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.and_robust_one",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.and_not_robust_two",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.graph_does_not_determine_regeneration"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/MechanismRegeneration.lean"
+      },
+      "scope": "mechanism_regeneration_and_blocking_sets",
+      "status": "formally_proved",
+      "ref": "PSR-043.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-043.html",
+    "identifier": "PSR-043.1",
+    "name": "PSR-043 v1",
+    "text": "The Lean theorems of the model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' hold under the model's stated assumptions.",
+    "abstract": "Exact full-restoration criterion in a finite nonconsuming production model, target-relative ruin equivalence, exact serial-step count and robust fault-budget criterion, with a counterexample to pairwise graph sufficiency. Not full Petri-net, RAF, endogenous rule evolution, or empirical self-renewal theory.",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

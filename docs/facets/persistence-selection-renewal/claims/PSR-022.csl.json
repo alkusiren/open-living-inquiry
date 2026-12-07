@@ -1,0 +1,21 @@
+{
+  "id": "PSR-022.1",
+  "type": "article",
+  "title": "PSR-022 v1: The model 'Generated 4-state to 2-state Markov lumpability certificate and invalid comparator' is an adequate description of its target domain (finite_stochastic_model_transfer).",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-022.html",
+  "note": "Status: open_question"
+}

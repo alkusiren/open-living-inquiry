@@ -1,0 +1,90 @@
+{
+  "latest": {
+    "id": "PSR-045",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Joint repeated feasibility of independently specified generative responses' hold under the model's stated assumptions.",
+    "summary": "A greatest-fixed-point integration of bounded safe response, per-capability viability and joint viability; exact reduction and finite checks, not a universal fitted law or derivation of moral affirmation.",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_iff",
+        "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_greatest",
+        "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_subset_form",
+        "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_mono",
+        "OpenLivingInquiry.Dynamics.GenerativeRenewal.single_mono",
+        "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_subset_single",
+        "OpenLivingInquiry.Dynamics.GenerativeRenewal.recheck_eq",
+        "OpenLivingInquiry.Dynamics.GenerativeRenewal.within_mono",
+        "OpenLivingInquiry.Dynamics.GenerativeRenewal.keep_eq_kernel"
+      ],
+      "path": "OpenLivingInquiry/Dynamics/GenerativeRenewal.lean"
+    },
+    "scope": "joint_generative_renewal",
+    "status": "formally_proved",
+    "ref": "PSR-045.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-045",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Joint repeated feasibility of independently specified generative responses' hold under the model's stated assumptions.",
+      "summary": "A greatest-fixed-point integration of bounded safe response, per-capability viability and joint viability; exact reduction and finite checks, not a universal fitted law or derivation of moral affirmation.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_iff",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_greatest",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_subset_form",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.single_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_subset_single",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.recheck_eq",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.within_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.keep_eq_kernel"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/GenerativeRenewal.lean"
+      },
+      "scope": "joint_generative_renewal",
+      "status": "formally_proved",
+      "ref": "PSR-045.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-045.html",
+    "identifier": "PSR-045.1",
+    "name": "PSR-045 v1",
+    "text": "The Lean theorems of the model 'Joint repeated feasibility of independently specified generative responses' hold under the model's stated assumptions.",
+    "abstract": "A greatest-fixed-point integration of bounded safe response, per-capability viability and joint viability; exact reduction and finite checks, not a universal fitted law or derivation of moral affirmation.",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

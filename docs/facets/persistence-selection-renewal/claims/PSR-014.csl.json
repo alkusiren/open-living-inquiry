@@ -1,0 +1,21 @@
+{
+  "id": "PSR-014.1",
+  "type": "article",
+  "title": "PSR-014 v1: The model 'Stylized nonmonotone dose response and absorbing ruin' is an adequate description of its target domain (adaptive_risk).",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-014.html",
+  "note": "Status: open_question"
+}

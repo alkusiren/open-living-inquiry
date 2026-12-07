@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "nodes": [
+    {
+      "id": "PSR-001",
+      "ref": "PSR-001.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-002",
+      "ref": "PSR-002.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-003",
+      "ref": "PSR-003.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-004",
+      "ref": "PSR-004.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-005",
+      "ref": "PSR-005.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-006",
+      "ref": "PSR-006.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-007",
+      "ref": "PSR-007.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-008",
+      "ref": "PSR-008.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-009",
+      "ref": "PSR-009.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-010",
+      "ref": "PSR-010.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-011",
+      "ref": "PSR-011.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-012",
+      "ref": "PSR-012.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-013",
+      "ref": "PSR-013.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-014",
+      "ref": "PSR-014.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-015",
+      "ref": "PSR-015.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-016",
+      "ref": "PSR-016.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-017",
+      "ref": "PSR-017.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-018",
+      "ref": "PSR-018.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-019",
+      "ref": "PSR-019.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-020",
+      "ref": "PSR-020.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-021",
+      "ref": "PSR-021.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-022",
+      "ref": "PSR-022.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-023",
+      "ref": "PSR-023.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-024",
+      "ref": "PSR-024.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-025",
+      "ref": "PSR-025.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-026",
+      "ref": "PSR-026.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-027",
+      "ref": "PSR-027.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-028",
+      "ref": "PSR-028.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-029",
+      "ref": "PSR-029.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-030",
+      "ref": "PSR-030.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-031",
+      "ref": "PSR-031.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-032",
+      "ref": "PSR-032.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-033",
+      "ref": "PSR-033.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-034",
+      "ref": "PSR-034.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-035",
+      "ref": "PSR-035.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-036",
+      "ref": "PSR-036.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-037",
+      "ref": "PSR-037.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-038",
+      "ref": "PSR-038.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-039",
+      "ref": "PSR-039.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-040",
+      "ref": "PSR-040.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-041",
+      "ref": "PSR-041.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-042",
+      "ref": "PSR-042.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-043",
+      "ref": "PSR-043.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-044",
+      "ref": "PSR-044.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-045",
+      "ref": "PSR-045.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-046",
+      "ref": "PSR-046.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    },
+    {
+      "id": "PSR-047",
+      "ref": "PSR-047.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "formal_theorem"
+    },
+    {
+      "id": "PSR-048",
+      "ref": "PSR-048.1",
+      "facets": [
+        "persistence-selection-renewal"
+      ],
+      "class": "model_interpretation"
+    }
+  ],
+  "edges": [
+    {
+      "from": "PSR-002",
+      "to": "PSR-001",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-004",
+      "to": "PSR-003",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-006",
+      "to": "PSR-005",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-008",
+      "to": "PSR-007",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-010",
+      "to": "PSR-009",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-012",
+      "to": "PSR-011",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-014",
+      "to": "PSR-013",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-016",
+      "to": "PSR-015",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-018",
+      "to": "PSR-017",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-020",
+      "to": "PSR-019",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-022",
+      "to": "PSR-021",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-024",
+      "to": "PSR-023",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-026",
+      "to": "PSR-025",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-028",
+      "to": "PSR-027",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-030",
+      "to": "PSR-029",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-032",
+      "to": "PSR-031",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-034",
+      "to": "PSR-033",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-036",
+      "to": "PSR-035",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-038",
+      "to": "PSR-037",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-040",
+      "to": "PSR-039",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-042",
+      "to": "PSR-041",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-044",
+      "to": "PSR-043",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-046",
+      "to": "PSR-045",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    },
+    {
+      "from": "PSR-048",
+      "to": "PSR-047",
+      "type": "depends_on",
+      "cross_facet": false,
+      "external": false
+    }
+  ]
+}

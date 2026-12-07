@@ -1,0 +1,21 @@
+{
+  "id": "PSR-003.1",
+  "type": "article",
+  "title": "PSR-003 v1: The Lean theorems of the model 'Neutral Wright–Fisher, two gene copies' hold under the model's stated assumptions.",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-003.html",
+  "note": "Status: formally_proved"
+}

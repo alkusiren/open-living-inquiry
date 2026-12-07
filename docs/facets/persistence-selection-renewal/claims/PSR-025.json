@@ -1,0 +1,86 @@
+{
+  "latest": {
+    "id": "PSR-025",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Generated rational Markov certificates including the nontrivial eight-to-two quotient' hold under the model's stated assumptions.",
+    "summary": "Multi-case registry-to-kernel proof compilation for rational finite Markov systems",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Transfer.Cases.Case0.transport",
+        "OpenLivingInquiry.Transfer.Cases.Case1.counterexample",
+        "OpenLivingInquiry.Transfer.Cases.Case2.transport",
+        "OpenLivingInquiry.Transfer.Cases.Case3.transport",
+        "OpenLivingInquiry.Transfer.Cases.Case4.transport",
+        "OpenLivingInquiry.Transfer.Cases.Case5.transport",
+        "OpenLivingInquiry.Transfer.Cases.Case6.counterexample"
+      ],
+      "path": "OpenLivingInquiry/Transfer/FiniteStochasticCases.lean"
+    },
+    "scope": "finite_stochastic_model_transfer",
+    "status": "formally_proved",
+    "ref": "PSR-025.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-025",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Generated rational Markov certificates including the nontrivial eight-to-two quotient' hold under the model's stated assumptions.",
+      "summary": "Multi-case registry-to-kernel proof compilation for rational finite Markov systems",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.Cases.Case0.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case1.counterexample",
+          "OpenLivingInquiry.Transfer.Cases.Case2.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case3.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case4.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case5.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case6.counterexample"
+        ],
+        "path": "OpenLivingInquiry/Transfer/FiniteStochasticCases.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "status": "formally_proved",
+      "ref": "PSR-025.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-025.html",
+    "identifier": "PSR-025.1",
+    "name": "PSR-025 v1",
+    "text": "The Lean theorems of the model 'Generated rational Markov certificates including the nontrivial eight-to-two quotient' hold under the model's stated assumptions.",
+    "abstract": "Multi-case registry-to-kernel proof compilation for rational finite Markov systems",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

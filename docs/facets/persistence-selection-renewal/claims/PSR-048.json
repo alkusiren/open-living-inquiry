@@ -1,0 +1,96 @@
+{
+  "latest": {
+    "id": "PSR-048",
+    "version": 1,
+    "class": "model_interpretation",
+    "statement": "The model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' is an adequate description of its target domain (consumptive_resource_renewal).",
+    "status": "open_question",
+    "assumptions": [],
+    "depends_on": [
+      "PSR-047.1"
+    ],
+    "sources": [
+      {
+        "title": "Dittrich and Speroni di Fenizio (2007), Chemical organisation theory",
+        "doi": "10.1007/s11538-006-9130-8"
+      },
+      {
+        "title": "Meseguer and Montanari (1990), Petri nets are monoids",
+        "doi": "10.1016/0890-5401(90)90013-8"
+      },
+      {
+        "title": "Bakerlee et al. (2021), Dynamics and variability in the pleiotropic effects of adaptation in laboratory budding yeast populations",
+        "doi": "10.7554/eLife.70918"
+      }
+    ],
+    "ref": "PSR-048.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-048",
+      "version": 1,
+      "class": "model_interpretation",
+      "statement": "The model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' is an adequate description of its target domain (consumptive_resource_renewal).",
+      "status": "open_question",
+      "assumptions": [],
+      "depends_on": [
+        "PSR-047.1"
+      ],
+      "sources": [
+        {
+          "title": "Dittrich and Speroni di Fenizio (2007), Chemical organisation theory",
+          "doi": "10.1007/s11538-006-9130-8"
+        },
+        {
+          "title": "Meseguer and Montanari (1990), Petri nets are monoids",
+          "doi": "10.1016/0890-5401(90)90013-8"
+        },
+        {
+          "title": "Bakerlee et al. (2021), Dynamics and variability in the pleiotropic effects of adaptation in laboratory budding yeast populations",
+          "doi": "10.7554/eLife.70918"
+        }
+      ],
+      "ref": "PSR-048.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-048.html",
+    "identifier": "PSR-048.1",
+    "name": "PSR-048 v1",
+    "text": "The model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' is an adequate description of its target domain (consumptive_resource_renewal).",
+    "version": "1",
+    "creativeWorkStatus": "open_question",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": [
+      "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-047.html"
+    ]
+  }
+}

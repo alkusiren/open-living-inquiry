@@ -1,0 +1,82 @@
+{
+  "latest": {
+    "id": "PSR-027",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Certified nontrivial 8→4→2 Markov model transfer and independent direct check' hold under the model's stated assumptions.",
+    "summary": "A synthetic nontrivial exact finite-state Markov quotient comparison and two independent mathematical proof paths",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Transfer.eight_four_two_state_map",
+        "OpenLivingInquiry.Transfer.eight_four_two_pushforward_agreement",
+        "OpenLivingInquiry.Transfer.eight_four_two_composed_map",
+        "OpenLivingInquiry.Transfer.eight_four_two_transport_by_composition",
+        "OpenLivingInquiry.Transfer.eight_four_two_transport_direct"
+      ],
+      "path": "OpenLivingInquiry/Transfer/EightFourTwo.lean"
+    },
+    "scope": "finite_stochastic_model_transfer",
+    "status": "formally_proved",
+    "ref": "PSR-027.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-027",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Certified nontrivial 8→4→2 Markov model transfer and independent direct check' hold under the model's stated assumptions.",
+      "summary": "A synthetic nontrivial exact finite-state Markov quotient comparison and two independent mathematical proof paths",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.eight_four_two_state_map",
+          "OpenLivingInquiry.Transfer.eight_four_two_pushforward_agreement",
+          "OpenLivingInquiry.Transfer.eight_four_two_composed_map",
+          "OpenLivingInquiry.Transfer.eight_four_two_transport_by_composition",
+          "OpenLivingInquiry.Transfer.eight_four_two_transport_direct"
+        ],
+        "path": "OpenLivingInquiry/Transfer/EightFourTwo.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "status": "formally_proved",
+      "ref": "PSR-027.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-027.html",
+    "identifier": "PSR-027.1",
+    "name": "PSR-027 v1",
+    "text": "The Lean theorems of the model 'Certified nontrivial 8→4→2 Markov model transfer and independent direct check' hold under the model's stated assumptions.",
+    "abstract": "A synthetic nontrivial exact finite-state Markov quotient comparison and two independent mathematical proof paths",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

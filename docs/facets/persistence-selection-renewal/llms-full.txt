@@ -1,0 +1,305 @@
+# Models of persistence, selection and renewal
+
+> Machine-verified models of persistence, selection and renewal, and their scientific interpretation.
+
+Version 2026-12-07. Part of Open Living Inquiry: open research whose claims, evidence and status stay public, versioned and citable while the inquiry continues.
+
+## How to use this
+
+- Licence: https://creativecommons.org/licenses/by/4.0/. Reuse, quote and build on it with attribution.
+- Cite a claim by its versioned id, e.g. `SAM-001.1`, and the programme DOI. Each claim page links BibTeX and CSL-JSON.
+- Status meanings: formally_proved = Lean proof checked at build time; superseded = a newer version exists; needs_review = something it depends on was refuted.
+- Machine-readable registry: /claims.json. One JSON per claim: /claims/<ID>.json.
+- Open problems: claims with class open_problem state an unsolved question, what is known, why it matters and what would count as a solution (fields known, significance, resolution_test). Solutions are claims that name the problem in `resolves`. You are invited to solve and cite them. Human-readable list: /problems.html.
+- Method: abductive inquiry with AI assistance. /inquiry.json logs each surprising observation, the candidate explanations (human, AI or joint), which were pursued or rejected and why. /METHOD.md states the AI contribution.
+
+## Claims
+
+### PSR-001 v1 (formally_proved)
+
+The Lean theorems of the model 'Constant per-capita net growth' hold under the model's stated assumptions.
+
+elementary mathematical illustration
+
+### PSR-002 v1 (open_question)
+
+The model 'Constant per-capita net growth' is an adequate description of its target domain (ecology).
+
+Depends on: PSR-001.1
+
+### PSR-003 v1 (formally_proved)
+
+The Lean theorems of the model 'Neutral Wright–Fisher, two gene copies' hold under the model's stated assumptions.
+
+finite-state illustrative genetic drift model
+
+### PSR-004 v1 (open_question)
+
+The model 'Neutral Wright–Fisher, two gene copies' is an adequate description of its target domain (population_genetics).
+
+Depends on: PSR-003.1
+
+### PSR-005 v1 (formally_proved)
+
+The Lean theorems of the model 'Finite-time evolution of the two-copy model' hold under the model's stated assumptions.
+
+finite-time probability distributions, not a generic fixation theorem
+
+### PSR-006 v1 (open_question)
+
+The model 'Finite-time evolution of the two-copy model' is an adequate description of its target domain (population_genetics).
+
+Depends on: PSR-005.1
+
+### PSR-007 v1 (formally_proved)
+
+The Lean theorems of the model 'Fixed weighted evaluation and conflicting objectives' hold under the model's stated assumptions.
+
+mathematical evaluation and incompatibility example only
+
+### PSR-008 v1 (open_question)
+
+The model 'Fixed weighted evaluation and conflicting objectives' is an adequate description of its target domain (multiobjective_decision).
+
+Depends on: PSR-007.1
+
+### PSR-009 v1 (formally_proved)
+
+The Lean theorems of the model 'Transition-preserving maps between discrete-time dynamical systems' hold under the model's stated assumptions.
+
+abstract deterministic dynamics, finite trajectories and invariant pullback
+
+### PSR-010 v1 (open_question)
+
+The model 'Transition-preserving maps between discrete-time dynamical systems' is an adequate description of its target domain (scientific_model_transfer).
+
+Depends on: PSR-009.1
+
+### PSR-011 v1 (formally_proved)
+
+The Lean theorems of the model 'Exact Jensen gap for symmetric two-point quadratic payoffs' hold under the model's stated assumptions.
+
+exact finite-distribution algebraic Jensen gap and sign
+
+### PSR-012 v1 (open_question)
+
+The model 'Exact Jensen gap for symmetric two-point quadratic payoffs' is an adequate description of its target domain (expectation_convexity).
+
+Depends on: PSR-011.1
+
+### PSR-013 v1 (formally_proved)
+
+The Lean theorems of the model 'Stylized nonmonotone dose response and absorbing ruin' hold under the model's stated assumptions.
+
+algebraic counterexample to universal survival-implies-strengthening claim
+
+### PSR-014 v1 (open_question)
+
+The model 'Stylized nonmonotone dose response and absorbing ruin' is an adequate description of its target domain (adaptive_risk).
+
+Depends on: PSR-013.1
+
+### PSR-015 v1 (formally_proved)
+
+The Lean theorems of the model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' hold under the model's stated assumptions.
+
+algebraic semiconjugacy and finite-time modal transfer, not proof of a scientific generator
+
+### PSR-016 v1 (open_question)
+
+The model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' is an adequate description of its target domain (model_transfer_and_linear_modes).
+
+Depends on: PSR-015.1
+
+### PSR-017 v1 (formally_proved)
+
+The Lean theorems of the model 'Exact additive-model refutation using a two-factor institutional contrast' hold under the model's stated assumptions.
+
+standard exact rational interaction contrast only; no economic causal claim
+
+### PSR-018 v1 (open_question)
+
+The model 'Exact additive-model refutation using a two-factor institutional contrast' is an adequate description of its target domain (institutional_complementarity).
+
+Depends on: PSR-017.1
+
+### PSR-019 v1 (formally_proved)
+
+The Lean theorems of the model 'Finite Markov-kernel lumpability and exact rational distribution transport' hold under the model's stated assumptions.
+
+Exact rational finite-state distribution transport conditional on strict row-wise lumpability
+
+### PSR-020 v1 (open_question)
+
+The model 'Finite Markov-kernel lumpability and exact rational distribution transport' is an adequate description of its target domain (finite_stochastic_model_transfer).
+
+Depends on: PSR-019.1
+
+### PSR-021 v1 (formally_proved)
+
+The Lean theorems of the model 'Generated 4-state to 2-state Markov lumpability certificate and invalid comparator' hold under the model's stated assumptions.
+
+A tiny generated finite Lean certificate, not a general empirical result
+
+### PSR-022 v1 (open_question)
+
+The model 'Generated 4-state to 2-state Markov lumpability certificate and invalid comparator' is an adequate description of its target domain (finite_stochastic_model_transfer).
+
+Depends on: PSR-021.1
+
+### PSR-023 v1 (formally_proved)
+
+The Lean theorems of the model 'Compositional distribution transport for two verified Markov model morphisms' hold under the model's stated assumptions.
+
+Mathematical finite-time compositionality of exact stochastic distribution transports
+
+### PSR-024 v1 (open_question)
+
+The model 'Compositional distribution transport for two verified Markov model morphisms' is an adequate description of its target domain (finite_stochastic_model_transfer).
+
+Depends on: PSR-023.1
+
+### PSR-025 v1 (formally_proved)
+
+The Lean theorems of the model 'Generated rational Markov certificates including the nontrivial eight-to-two quotient' hold under the model's stated assumptions.
+
+Multi-case registry-to-kernel proof compilation for rational finite Markov systems
+
+### PSR-026 v1 (open_question)
+
+The model 'Generated rational Markov certificates including the nontrivial eight-to-two quotient' is an adequate description of its target domain (finite_stochastic_model_transfer).
+
+Depends on: PSR-025.1
+
+### PSR-027 v1 (formally_proved)
+
+The Lean theorems of the model 'Certified nontrivial 8→4→2 Markov model transfer and independent direct check' hold under the model's stated assumptions.
+
+A synthetic nontrivial exact finite-state Markov quotient comparison and two independent mathematical proof paths
+
+### PSR-028 v1 (open_question)
+
+The model 'Certified nontrivial 8→4→2 Markov model transfer and independent direct check' is an adequate description of its target domain (finite_stochastic_model_transfer).
+
+Depends on: PSR-027.1
+
+### PSR-029 v1 (formally_proved)
+
+The Lean theorems of the model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' hold under the model's stated assumptions.
+
+Mathematical interoperability and exact positive/negative regression certificates; not a new stochastic-kernel theory.
+
+### PSR-030 v1 (open_question)
+
+The model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' is an adequate description of its target domain (finite_stochastic_model_transfer).
+
+Depends on: PSR-029.1
+
+### PSR-031 v1 (formally_proved)
+
+The Lean theorems of the model 'Conservative cached derivations can strictly enlarge bounded reachability' hold under the model's stated assumptions.
+
+A conservative extension theorem for unbounded reachability and a general monotonicity theorem with an infinite family of strict budget-two witnesses for a unary inference chain. No novelty or universal performance claim.
+
+### PSR-032 v1 (open_question)
+
+The model 'Conservative cached derivations can strictly enlarge bounded reachability' is an adequate description of its target domain (resource_bounded_derivability).
+
+Depends on: PSR-031.1
+
+### PSR-033 v1 (formally_proved)
+
+The Lean theorems of the model 'Sharp deadline identification and minimax regret of extending unresolved projects' hold under the model's stated assumptions.
+
+Exact stylized identification, minimax-regret and resource-normalized ranking inequalities, plus application of verified generative memory. No empirical, universal policy, or novelty claim.
+
+### PSR-034 v1 (open_question)
+
+The model 'Sharp deadline identification and minimax regret of extending unresolved projects' is an adequate description of its target domain (temporal_selection_under_partial_identification).
+
+Depends on: PSR-033.1
+
+### PSR-035 v1 (formally_proved)
+
+The Lean theorems of the model 'Organizational ruin as irreversible loss of target recoverability' hold under the model's stated assumptions.
+
+Exact model-relative reachable-target complement, absorption and greatest invariant subset, monotonicity and a resource-bounded conservative-memory witness; synthetic token/type distinction. Not a proof of Spinoza's ontology, general biological death criterion, or empirical claim.
+
+### PSR-036 v1 (open_question)
+
+The model 'Organizational ruin as irreversible loss of target recoverability' is an adequate description of its target domain (organizational_identity_and_ruin).
+
+Depends on: PSR-035.1
+
+### PSR-037 v1 (formally_proved)
+
+The Lean theorems of the model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' hold under the model's stated assumptions.
+
+Model-relative possibility vs controlled invariant viability and return, monotonicity under observation refinement, and strict finite countermodel. No new physical laws, no empirical equivalence, no claim of mathematical priority.
+
+### PSR-038 v1 (open_question)
+
+The model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' is an adequate description of its target domain (information_dependent_robust_viability).
+
+Depends on: PSR-037.1
+
+### PSR-039 v1 (formally_proved)
+
+The Lean theorems of the model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' hold under the model's stated assumptions.
+
+Exact conditional algebra and synthetic controlled-invariance and finite survival-count bounds. Temporal clustering can overturn the favorable Jensen comparison while scheduled block costs and average dose frequencies match. No universal stress prescription or novelty claim. Also gives exact surviving-word count n+1 among 2^n scheduled blocks from the common initial state under disturbance five.
+
+### PSR-040 v1 (open_question)
+
+The model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' is an adequate description of its target domain (resource_bounded_adaptive_capacity).
+
+Depends on: PSR-039.1
+
+### PSR-041 v1 (formally_proved)
+
+The Lean theorems of the model 'Safe bounded recurrence and the separation of current readiness from renewable readiness' hold under the model's stated assumptions.
+
+A clock reduction of bounded recurrence to robust safety; projection, gap monotonicity, observation refinement, window guarantee, trap exclusion, and two exact examples. Not a complete theory of self-renewing organization or a new mathematical priority claim.
+
+### PSR-042 v1 (open_question)
+
+The model 'Safe bounded recurrence and the separation of current readiness from renewable readiness' is an adequate description of its target domain (bounded_recurrent_viability).
+
+Depends on: PSR-041.1
+
+### PSR-043 v1 (formally_proved)
+
+The Lean theorems of the model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' hold under the model's stated assumptions.
+
+Exact full-restoration criterion in a finite nonconsuming production model, target-relative ruin equivalence, exact serial-step count and robust fault-budget criterion, with a counterexample to pairwise graph sufficiency. Not full Petri-net, RAF, endogenous rule evolution, or empirical self-renewal theory.
+
+### PSR-044 v1 (open_question)
+
+The model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' is an adequate description of its target domain (mechanism_regeneration_and_blocking_sets).
+
+Depends on: PSR-043.1
+
+### PSR-045 v1 (formally_proved)
+
+The Lean theorems of the model 'Joint repeated feasibility of independently specified generative responses' hold under the model's stated assumptions.
+
+A greatest-fixed-point integration of bounded safe response, per-capability viability and joint viability; exact reduction and finite checks, not a universal fitted law or derivation of moral affirmation.
+
+### PSR-046 v1 (open_question)
+
+The model 'Joint repeated feasibility of independently specified generative responses' is an adequate description of its target domain (joint_generative_renewal).
+
+Depends on: PSR-045.1
+
+### PSR-047 v1 (formally_proved)
+
+The Lean theorems of the model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' hold under the model's stated assumptions.
+
+Exact Petri-style resource composition and closed-form common renewal kernel for mandatory fixed macros. The yeast screen tests an observational affine proxy, not the resource mechanism; no empirical validation or new general Petri-net theory.
+
+### PSR-048 v1 (open_question)
+
+The model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' is an adequate description of its target domain (consumptive_resource_renewal).
+
+Depends on: PSR-047.1
+

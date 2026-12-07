@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "programme": "Open Living Inquiry",
+  "nodes": [
+    {
+      "id": "PSR-001",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-002",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-003",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-004",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-005",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-006",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-007",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-008",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-009",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-010",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-011",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-012",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-013",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-014",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-015",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-016",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-017",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-018",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-019",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-020",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-021",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-022",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-023",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-024",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-025",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-026",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-027",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-028",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-029",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-030",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-031",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-032",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-033",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-034",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-035",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-036",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-037",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-038",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-039",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-040",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-041",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-042",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-043",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-044",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-045",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-046",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-047",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-048",
+      "facet_home": "persistence-selection-renewal"
+    }
+  ],
+  "edges": [
+    {
+      "from": "PSR-002",
+      "to": "PSR-001",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-004",
+      "to": "PSR-003",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-006",
+      "to": "PSR-005",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-008",
+      "to": "PSR-007",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-010",
+      "to": "PSR-009",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-012",
+      "to": "PSR-011",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-014",
+      "to": "PSR-013",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-016",
+      "to": "PSR-015",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-018",
+      "to": "PSR-017",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-020",
+      "to": "PSR-019",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-022",
+      "to": "PSR-021",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-024",
+      "to": "PSR-023",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-026",
+      "to": "PSR-025",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-028",
+      "to": "PSR-027",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-030",
+      "to": "PSR-029",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-032",
+      "to": "PSR-031",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-034",
+      "to": "PSR-033",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-036",
+      "to": "PSR-035",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-038",
+      "to": "PSR-037",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-040",
+      "to": "PSR-039",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-042",
+      "to": "PSR-041",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-044",
+      "to": "PSR-043",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-046",
+      "to": "PSR-045",
+      "type": "depends_on"
+    },
+    {
+      "from": "PSR-048",
+      "to": "PSR-047",
+      "type": "depends_on"
+    }
+  ]
+}

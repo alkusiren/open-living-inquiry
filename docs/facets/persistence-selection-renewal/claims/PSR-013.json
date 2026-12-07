@@ -1,0 +1,84 @@
+{
+  "latest": {
+    "id": "PSR-013",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Stylized nonmonotone dose response and absorbing ruin' hold under the model's stated assumptions.",
+    "summary": "algebraic counterexample to universal survival-implies-strengthening claim",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Risk.hormeticResponse_pos",
+        "OpenLivingInquiry.Risk.hormeticResponse_neg",
+        "OpenLivingInquiry.Risk.surviving_need_not_strengthen",
+        "OpenLivingInquiry.Risk.hormeticResponse_le_one",
+        "OpenLivingInquiry.Risk.ruin_absorbing",
+        "OpenLivingInquiry.Risk.positive_factor_no_recovery"
+      ],
+      "path": "OpenLivingInquiry/Risk/Adaptation.lean"
+    },
+    "scope": "adaptive_risk",
+    "status": "formally_proved",
+    "ref": "PSR-013.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-013",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Stylized nonmonotone dose response and absorbing ruin' hold under the model's stated assumptions.",
+      "summary": "algebraic counterexample to universal survival-implies-strengthening claim",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Risk.hormeticResponse_pos",
+          "OpenLivingInquiry.Risk.hormeticResponse_neg",
+          "OpenLivingInquiry.Risk.surviving_need_not_strengthen",
+          "OpenLivingInquiry.Risk.hormeticResponse_le_one",
+          "OpenLivingInquiry.Risk.ruin_absorbing",
+          "OpenLivingInquiry.Risk.positive_factor_no_recovery"
+        ],
+        "path": "OpenLivingInquiry/Risk/Adaptation.lean"
+      },
+      "scope": "adaptive_risk",
+      "status": "formally_proved",
+      "ref": "PSR-013.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-013.html",
+    "identifier": "PSR-013.1",
+    "name": "PSR-013 v1",
+    "text": "The Lean theorems of the model 'Stylized nonmonotone dose response and absorbing ruin' hold under the model's stated assumptions.",
+    "abstract": "algebraic counterexample to universal survival-implies-strengthening claim",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

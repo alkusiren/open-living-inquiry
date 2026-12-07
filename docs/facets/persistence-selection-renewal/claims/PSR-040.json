@@ -1,0 +1,96 @@
+{
+  "latest": {
+    "id": "PSR-040",
+    "version": 1,
+    "class": "model_interpretation",
+    "statement": "The model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' is an adequate description of its target domain (resource_bounded_adaptive_capacity).",
+    "status": "open_question",
+    "assumptions": [],
+    "depends_on": [
+      "PSR-039.1"
+    ],
+    "sources": [
+      {
+        "title": "Taleb and Douady (2013), Mathematical definition, mapping, and detection of (anti)fragility",
+        "doi": "10.1080/14697688.2013.800219"
+      },
+      {
+        "title": "Sontag (2024), A concept of antifragility for dynamical systems",
+        "url": "https://arxiv.org/abs/2410.17953"
+      },
+      {
+        "title": "Aubin, Bayen and Saint-Pierre (2011), Viability Theory",
+        "doi": "10.1007/978-3-642-16684-6"
+      }
+    ],
+    "ref": "PSR-040.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-040",
+      "version": 1,
+      "class": "model_interpretation",
+      "statement": "The model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' is an adequate description of its target domain (resource_bounded_adaptive_capacity).",
+      "status": "open_question",
+      "assumptions": [],
+      "depends_on": [
+        "PSR-039.1"
+      ],
+      "sources": [
+        {
+          "title": "Taleb and Douady (2013), Mathematical definition, mapping, and detection of (anti)fragility",
+          "doi": "10.1080/14697688.2013.800219"
+        },
+        {
+          "title": "Sontag (2024), A concept of antifragility for dynamical systems",
+          "url": "https://arxiv.org/abs/2410.17953"
+        },
+        {
+          "title": "Aubin, Bayen and Saint-Pierre (2011), Viability Theory",
+          "doi": "10.1007/978-3-642-16684-6"
+        }
+      ],
+      "ref": "PSR-040.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-040.html",
+    "identifier": "PSR-040.1",
+    "name": "PSR-040 v1",
+    "text": "The model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' is an adequate description of its target domain (resource_bounded_adaptive_capacity).",
+    "version": "1",
+    "creativeWorkStatus": "open_question",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": [
+      "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-039.html"
+    ]
+  }
+}

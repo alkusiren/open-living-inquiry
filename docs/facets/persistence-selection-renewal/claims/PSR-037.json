@@ -1,0 +1,124 @@
+{
+  "latest": {
+    "id": "PSR-037",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' hold under the model's stated assumptions.",
+    "summary": "Model-relative possibility vs controlled invariant viability and return, monotonicity under observation refinement, and strict finite countermodel. No new physical laws, no empirical equivalence, no claim of mathematical priority.",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Dynamics.InformedViability.policyPre_mono",
+        "OpenLivingInquiry.Dynamics.InformedViability.policyPre_iff_classes",
+        "OpenLivingInquiry.Dynamics.InformedViability.pre_refinement",
+        "OpenLivingInquiry.Dynamics.InformedViability.return_iff",
+        "OpenLivingInquiry.Dynamics.InformedViability.keep_iff",
+        "OpenLivingInquiry.Dynamics.InformedViability.form_subset_return",
+        "OpenLivingInquiry.Dynamics.InformedViability.keep_subset_form",
+        "OpenLivingInquiry.Dynamics.InformedViability.keep_greatest",
+        "OpenLivingInquiry.Dynamics.InformedViability.kernel_feedback",
+        "OpenLivingInquiry.Dynamics.InformedViability.return_subset_possible",
+        "OpenLivingInquiry.Dynamics.InformedViability.persistence_sandwich",
+        "OpenLivingInquiry.Dynamics.InformedViability.outside_return_avoidance",
+        "OpenLivingInquiry.Dynamics.InformedViability.return_refinement",
+        "OpenLivingInquiry.Dynamics.InformedViability.keep_refinement",
+        "OpenLivingInquiry.Dynamics.InformedViability.return_target_mono",
+        "OpenLivingInquiry.Dynamics.InformedViability.persistent_recovery_subset",
+        "OpenLivingInquiry.Dynamics.InformedViability.hidden_can_fail",
+        "OpenLivingInquiry.Dynamics.InformedViability.hidden_return_exact",
+        "OpenLivingInquiry.Dynamics.InformedViability.hidden_keep_empty",
+        "OpenLivingInquiry.Dynamics.InformedViability.visible_keep_exact",
+        "OpenLivingInquiry.Dynamics.InformedViability.impaired_possible",
+        "OpenLivingInquiry.Dynamics.InformedViability.impaired_hidden_not_guaranteed",
+        "OpenLivingInquiry.Dynamics.InformedViability.impaired_visible_persistent_recovery",
+        "OpenLivingInquiry.Dynamics.InformedViability.failed_strict_ruin",
+        "OpenLivingInquiry.Dynamics.InformedViability.terminal_current_form_but_next_ruin",
+        "OpenLivingInquiry.Dynamics.InformedViability.information_changes_persistence"
+      ],
+      "path": "OpenLivingInquiry/Dynamics/InformedViability.lean"
+    },
+    "scope": "information_dependent_robust_viability",
+    "status": "formally_proved",
+    "ref": "PSR-037.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-037",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' hold under the model's stated assumptions.",
+      "summary": "Model-relative possibility vs controlled invariant viability and return, monotonicity under observation refinement, and strict finite countermodel. No new physical laws, no empirical equivalence, no claim of mathematical priority.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.InformedViability.policyPre_mono",
+          "OpenLivingInquiry.Dynamics.InformedViability.policyPre_iff_classes",
+          "OpenLivingInquiry.Dynamics.InformedViability.pre_refinement",
+          "OpenLivingInquiry.Dynamics.InformedViability.return_iff",
+          "OpenLivingInquiry.Dynamics.InformedViability.keep_iff",
+          "OpenLivingInquiry.Dynamics.InformedViability.form_subset_return",
+          "OpenLivingInquiry.Dynamics.InformedViability.keep_subset_form",
+          "OpenLivingInquiry.Dynamics.InformedViability.keep_greatest",
+          "OpenLivingInquiry.Dynamics.InformedViability.kernel_feedback",
+          "OpenLivingInquiry.Dynamics.InformedViability.return_subset_possible",
+          "OpenLivingInquiry.Dynamics.InformedViability.persistence_sandwich",
+          "OpenLivingInquiry.Dynamics.InformedViability.outside_return_avoidance",
+          "OpenLivingInquiry.Dynamics.InformedViability.return_refinement",
+          "OpenLivingInquiry.Dynamics.InformedViability.keep_refinement",
+          "OpenLivingInquiry.Dynamics.InformedViability.return_target_mono",
+          "OpenLivingInquiry.Dynamics.InformedViability.persistent_recovery_subset",
+          "OpenLivingInquiry.Dynamics.InformedViability.hidden_can_fail",
+          "OpenLivingInquiry.Dynamics.InformedViability.hidden_return_exact",
+          "OpenLivingInquiry.Dynamics.InformedViability.hidden_keep_empty",
+          "OpenLivingInquiry.Dynamics.InformedViability.visible_keep_exact",
+          "OpenLivingInquiry.Dynamics.InformedViability.impaired_possible",
+          "OpenLivingInquiry.Dynamics.InformedViability.impaired_hidden_not_guaranteed",
+          "OpenLivingInquiry.Dynamics.InformedViability.impaired_visible_persistent_recovery",
+          "OpenLivingInquiry.Dynamics.InformedViability.failed_strict_ruin",
+          "OpenLivingInquiry.Dynamics.InformedViability.terminal_current_form_but_next_ruin",
+          "OpenLivingInquiry.Dynamics.InformedViability.information_changes_persistence"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/InformedViability.lean"
+      },
+      "scope": "information_dependent_robust_viability",
+      "status": "formally_proved",
+      "ref": "PSR-037.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-037.html",
+    "identifier": "PSR-037.1",
+    "name": "PSR-037 v1",
+    "text": "The Lean theorems of the model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' hold under the model's stated assumptions.",
+    "abstract": "Model-relative possibility vs controlled invariant viability and return, monotonicity under observation refinement, and strict finite countermodel. No new physical laws, no empirical equivalence, no claim of mathematical priority.",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

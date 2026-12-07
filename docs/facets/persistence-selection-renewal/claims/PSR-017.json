@@ -1,0 +1,80 @@
+{
+  "latest": {
+    "id": "PSR-017",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Exact additive-model refutation using a two-factor institutional contrast' hold under the model's stated assumptions.",
+    "summary": "standard exact rational interaction contrast only; no economic causal claim",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Institutions.zero_contrast_of_additive",
+        "OpenLivingInquiry.Institutions.nonzero_contrast_rules_out_additive",
+        "OpenLivingInquiry.Institutions.full_value_decomposition",
+        "OpenLivingInquiry.Institutions.synthetic_positive_contrast"
+      ],
+      "path": "OpenLivingInquiry/Institutions/Complementarity.lean"
+    },
+    "scope": "institutional_complementarity",
+    "status": "formally_proved",
+    "ref": "PSR-017.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-017",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Exact additive-model refutation using a two-factor institutional contrast' hold under the model's stated assumptions.",
+      "summary": "standard exact rational interaction contrast only; no economic causal claim",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Institutions.zero_contrast_of_additive",
+          "OpenLivingInquiry.Institutions.nonzero_contrast_rules_out_additive",
+          "OpenLivingInquiry.Institutions.full_value_decomposition",
+          "OpenLivingInquiry.Institutions.synthetic_positive_contrast"
+        ],
+        "path": "OpenLivingInquiry/Institutions/Complementarity.lean"
+      },
+      "scope": "institutional_complementarity",
+      "status": "formally_proved",
+      "ref": "PSR-017.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-017.html",
+    "identifier": "PSR-017.1",
+    "name": "PSR-017 v1",
+    "text": "The Lean theorems of the model 'Exact additive-model refutation using a two-factor institutional contrast' hold under the model's stated assumptions.",
+    "abstract": "standard exact rational interaction contrast only; no economic causal claim",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

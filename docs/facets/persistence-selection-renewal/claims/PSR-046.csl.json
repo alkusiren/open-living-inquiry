@@ -1,0 +1,21 @@
+{
+  "id": "PSR-046.1",
+  "type": "article",
+  "title": "PSR-046 v1: The model 'Joint repeated feasibility of independently specified generative responses' is an adequate description of its target domain (joint_generative_renewal).",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-046.html",
+  "note": "Status: open_question"
+}

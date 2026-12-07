@@ -1,0 +1,78 @@
+{
+  "latest": {
+    "id": "PSR-023",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Compositional distribution transport for two verified Markov model morphisms' hold under the model's stated assumptions.",
+    "summary": "Mathematical finite-time compositionality of exact stochastic distribution transports",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Transfer.finite_stochastic_composed_transport",
+        "OpenLivingInquiry.Transfer.row_stochastic_composed_transport",
+        "OpenLivingInquiry.Transfer.pushforward_comp"
+      ],
+      "path": "OpenLivingInquiry/Transfer/StochasticComposition.lean"
+    },
+    "scope": "finite_stochastic_model_transfer",
+    "status": "formally_proved",
+    "ref": "PSR-023.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-023",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Compositional distribution transport for two verified Markov model morphisms' hold under the model's stated assumptions.",
+      "summary": "Mathematical finite-time compositionality of exact stochastic distribution transports",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.finite_stochastic_composed_transport",
+          "OpenLivingInquiry.Transfer.row_stochastic_composed_transport",
+          "OpenLivingInquiry.Transfer.pushforward_comp"
+        ],
+        "path": "OpenLivingInquiry/Transfer/StochasticComposition.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "status": "formally_proved",
+      "ref": "PSR-023.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-023.html",
+    "identifier": "PSR-023.1",
+    "name": "PSR-023 v1",
+    "text": "The Lean theorems of the model 'Compositional distribution transport for two verified Markov model morphisms' hold under the model's stated assumptions.",
+    "abstract": "Mathematical finite-time compositionality of exact stochastic distribution transports",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

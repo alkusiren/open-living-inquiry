@@ -1,0 +1,82 @@
+{
+  "latest": {
+    "id": "PSR-011",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Exact Jensen gap for symmetric two-point quadratic payoffs' hold under the model's stated assumptions.",
+    "summary": "exact finite-distribution algebraic Jensen gap and sign",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Transfer.twoPointGap_formula",
+        "OpenLivingInquiry.Transfer.twoPointGap_nonneg",
+        "OpenLivingInquiry.Transfer.twoPointGap_nonpos",
+        "OpenLivingInquiry.Transfer.twoPointGap_pos",
+        "OpenLivingInquiry.Transfer.twoPointGap_zero"
+      ],
+      "path": "OpenLivingInquiry/Transfer/FiniteJensen.lean"
+    },
+    "scope": "expectation_convexity",
+    "status": "formally_proved",
+    "ref": "PSR-011.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-011",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Exact Jensen gap for symmetric two-point quadratic payoffs' hold under the model's stated assumptions.",
+      "summary": "exact finite-distribution algebraic Jensen gap and sign",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.twoPointGap_formula",
+          "OpenLivingInquiry.Transfer.twoPointGap_nonneg",
+          "OpenLivingInquiry.Transfer.twoPointGap_nonpos",
+          "OpenLivingInquiry.Transfer.twoPointGap_pos",
+          "OpenLivingInquiry.Transfer.twoPointGap_zero"
+        ],
+        "path": "OpenLivingInquiry/Transfer/FiniteJensen.lean"
+      },
+      "scope": "expectation_convexity",
+      "status": "formally_proved",
+      "ref": "PSR-011.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-011.html",
+    "identifier": "PSR-011.1",
+    "name": "PSR-011 v1",
+    "text": "The Lean theorems of the model 'Exact Jensen gap for symmetric two-point quadratic payoffs' hold under the model's stated assumptions.",
+    "abstract": "exact finite-distribution algebraic Jensen gap and sign",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

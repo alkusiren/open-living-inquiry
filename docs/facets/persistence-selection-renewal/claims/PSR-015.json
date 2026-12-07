@@ -1,0 +1,80 @@
+{
+  "latest": {
+    "id": "PSR-015",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' hold under the model's stated assumptions.",
+    "summary": "algebraic semiconjugacy and finite-time modal transfer, not proof of a scientific generator",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Transfer.symmetric_mode_trajectory",
+        "OpenLivingInquiry.Transfer.antisymmetric_mode_trajectory",
+        "OpenLivingInquiry.Transfer.candidate_symmetric_gain",
+        "OpenLivingInquiry.Transfer.candidate_antisymmetric_gain"
+      ],
+      "path": "OpenLivingInquiry/Transfer/ModeDecomposition.lean"
+    },
+    "scope": "model_transfer_and_linear_modes",
+    "status": "formally_proved",
+    "ref": "PSR-015.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-015",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' hold under the model's stated assumptions.",
+      "summary": "algebraic semiconjugacy and finite-time modal transfer, not proof of a scientific generator",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.symmetric_mode_trajectory",
+          "OpenLivingInquiry.Transfer.antisymmetric_mode_trajectory",
+          "OpenLivingInquiry.Transfer.candidate_symmetric_gain",
+          "OpenLivingInquiry.Transfer.candidate_antisymmetric_gain"
+        ],
+        "path": "OpenLivingInquiry/Transfer/ModeDecomposition.lean"
+      },
+      "scope": "model_transfer_and_linear_modes",
+      "status": "formally_proved",
+      "ref": "PSR-015.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-015.html",
+    "identifier": "PSR-015.1",
+    "name": "PSR-015 v1",
+    "text": "The Lean theorems of the model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' hold under the model's stated assumptions.",
+    "abstract": "algebraic semiconjugacy and finite-time modal transfer, not proof of a scientific generator",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

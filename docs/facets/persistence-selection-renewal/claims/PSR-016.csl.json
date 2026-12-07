@@ -1,0 +1,21 @@
+{
+  "id": "PSR-016.1",
+  "type": "article",
+  "title": "PSR-016 v1: The model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' is an adequate description of its target domain (model_transfer_and_linear_modes).",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-016.html",
+  "note": "Status: open_question"
+}

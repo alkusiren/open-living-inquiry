@@ -1,0 +1,96 @@
+{
+  "latest": {
+    "id": "PSR-046",
+    "version": 1,
+    "class": "model_interpretation",
+    "statement": "The model 'Joint repeated feasibility of independently specified generative responses' is an adequate description of its target domain (joint_generative_renewal).",
+    "status": "open_question",
+    "assumptions": [],
+    "depends_on": [
+      "PSR-045.1"
+    ],
+    "sources": [
+      {
+        "title": "Mathlib.Order.FixedPoints",
+        "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/FixedPoints.html"
+      },
+      {
+        "title": "Hordijk, Steel & Kauffman (2022), Autocatalytic Sets Arising in a Combinatorial Model of Chemical Evolution",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9695903/"
+      },
+      {
+        "title": "Hordijk, Kauffman & Koppl (2023), Emergence of autocatalytic sets in a simple model of technological evolution",
+        "doi": "10.1007/s00191-023-00838-2"
+      }
+    ],
+    "ref": "PSR-046.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-046",
+      "version": 1,
+      "class": "model_interpretation",
+      "statement": "The model 'Joint repeated feasibility of independently specified generative responses' is an adequate description of its target domain (joint_generative_renewal).",
+      "status": "open_question",
+      "assumptions": [],
+      "depends_on": [
+        "PSR-045.1"
+      ],
+      "sources": [
+        {
+          "title": "Mathlib.Order.FixedPoints",
+          "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/FixedPoints.html"
+        },
+        {
+          "title": "Hordijk, Steel & Kauffman (2022), Autocatalytic Sets Arising in a Combinatorial Model of Chemical Evolution",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9695903/"
+        },
+        {
+          "title": "Hordijk, Kauffman & Koppl (2023), Emergence of autocatalytic sets in a simple model of technological evolution",
+          "doi": "10.1007/s00191-023-00838-2"
+        }
+      ],
+      "ref": "PSR-046.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-046.html",
+    "identifier": "PSR-046.1",
+    "name": "PSR-046 v1",
+    "text": "The model 'Joint repeated feasibility of independently specified generative responses' is an adequate description of its target domain (joint_generative_renewal).",
+    "version": "1",
+    "creativeWorkStatus": "open_question",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": [
+      "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-045.html"
+    ]
+  }
+}

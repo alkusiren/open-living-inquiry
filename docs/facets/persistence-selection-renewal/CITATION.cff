@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the programme DOI and the versioned claim id."
+title: "Models of persistence, selection and renewal"
+version: "2026-12-07"
+authors:
+  - name: "Sirén, Alku"
+    orcid: "https://orcid.org/0009-0002-0909-7681"
+doi: "10.5281/zenodo.24947748"
+url: "https://inquiry.alkusiren.com/facets/persistence-selection-renewal"
+license: CC-BY-4.0

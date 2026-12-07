@@ -1,0 +1,21 @@
+{
+  "id": "PSR-004.1",
+  "type": "article",
+  "title": "PSR-004 v1: The model 'Neutral Wright–Fisher, two gene copies' is an adequate description of its target domain (population_genetics).",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-004.html",
+  "note": "Status: open_question"
+}

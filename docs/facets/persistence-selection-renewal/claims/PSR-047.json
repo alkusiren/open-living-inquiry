@@ -1,0 +1,86 @@
+{
+  "latest": {
+    "id": "PSR-047",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' hold under the model's stated assumptions.",
+    "summary": "Exact Petri-style resource composition and closed-form common renewal kernel for mandatory fixed macros. The yeast screen tests an observational affine proxy, not the resource mechanism; no empirical validation or new general Petri-net theory.",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Dynamics.ResourceRenewal.fires_comp",
+        "OpenLivingInquiry.Dynamics.ResourceRenewal.fires_at_need",
+        "OpenLivingInquiry.Dynamics.ResourceRenewal.profile_ext",
+        "OpenLivingInquiry.Dynamics.ResourceRenewal.compose_assoc",
+        "OpenLivingInquiry.Dynamics.ResourceRenewal.collapse_exact",
+        "OpenLivingInquiry.Dynamics.ResourceRenewal.nondepleting_joint_kernel",
+        "OpenLivingInquiry.Dynamics.ResourceRenewal.depleting_joint_kernel"
+      ],
+      "path": "OpenLivingInquiry/Dynamics/ResourceRenewal.lean"
+    },
+    "scope": "consumptive_resource_renewal",
+    "status": "formally_proved",
+    "ref": "PSR-047.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-047",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' hold under the model's stated assumptions.",
+      "summary": "Exact Petri-style resource composition and closed-form common renewal kernel for mandatory fixed macros. The yeast screen tests an observational affine proxy, not the resource mechanism; no empirical validation or new general Petri-net theory.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.fires_comp",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.fires_at_need",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.profile_ext",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.compose_assoc",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.collapse_exact",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.nondepleting_joint_kernel",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.depleting_joint_kernel"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/ResourceRenewal.lean"
+      },
+      "scope": "consumptive_resource_renewal",
+      "status": "formally_proved",
+      "ref": "PSR-047.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-047.html",
+    "identifier": "PSR-047.1",
+    "name": "PSR-047 v1",
+    "text": "The Lean theorems of the model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' hold under the model's stated assumptions.",
+    "abstract": "Exact Petri-style resource composition and closed-form common renewal kernel for mandatory fixed macros. The yeast screen tests an observational affine proxy, not the resource mechanism; no empirical validation or new general Petri-net theory.",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

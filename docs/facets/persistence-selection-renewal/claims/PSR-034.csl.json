@@ -1,0 +1,21 @@
+{
+  "id": "PSR-034.1",
+  "type": "article",
+  "title": "PSR-034 v1: The model 'Sharp deadline identification and minimax regret of extending unresolved projects' is an adequate description of its target domain (temporal_selection_under_partial_identification).",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-034.html",
+  "note": "Status: open_question"
+}

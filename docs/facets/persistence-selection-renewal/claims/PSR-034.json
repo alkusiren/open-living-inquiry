@@ -1,0 +1,96 @@
+{
+  "latest": {
+    "id": "PSR-034",
+    "version": 1,
+    "class": "model_interpretation",
+    "statement": "The model 'Sharp deadline identification and minimax regret of extending unresolved projects' is an adequate description of its target domain (temporal_selection_under_partial_identification).",
+    "status": "open_question",
+    "assumptions": [],
+    "depends_on": [
+      "PSR-033.1"
+    ],
+    "sources": [
+      {
+        "title": "Otto et al. (2024), Finding Creativity in Predictability",
+        "doi": "10.1287/orsc.2020.14743"
+      },
+      {
+        "title": "Manski (2007), Minimax-regret treatment choice with missing outcome data",
+        "doi": "10.1016/j.jeconom.2006.06.006"
+      },
+      {
+        "title": "Lakkaraju et al. (2017), The Selective Labels Problem",
+        "doi": "10.1145/3097983.3098066"
+      }
+    ],
+    "ref": "PSR-034.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-034",
+      "version": 1,
+      "class": "model_interpretation",
+      "statement": "The model 'Sharp deadline identification and minimax regret of extending unresolved projects' is an adequate description of its target domain (temporal_selection_under_partial_identification).",
+      "status": "open_question",
+      "assumptions": [],
+      "depends_on": [
+        "PSR-033.1"
+      ],
+      "sources": [
+        {
+          "title": "Otto et al. (2024), Finding Creativity in Predictability",
+          "doi": "10.1287/orsc.2020.14743"
+        },
+        {
+          "title": "Manski (2007), Minimax-regret treatment choice with missing outcome data",
+          "doi": "10.1016/j.jeconom.2006.06.006"
+        },
+        {
+          "title": "Lakkaraju et al. (2017), The Selective Labels Problem",
+          "doi": "10.1145/3097983.3098066"
+        }
+      ],
+      "ref": "PSR-034.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-034.html",
+    "identifier": "PSR-034.1",
+    "name": "PSR-034 v1",
+    "text": "The model 'Sharp deadline identification and minimax regret of extending unresolved projects' is an adequate description of its target domain (temporal_selection_under_partial_identification).",
+    "version": "1",
+    "creativeWorkStatus": "open_question",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": [
+      "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-033.html"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "PSR-019.1",
+  "type": "article",
+  "title": "PSR-019 v1: The Lean theorems of the model 'Finite Markov-kernel lumpability and exact rational distribution transport' hold under the model's stated assumptions.",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24947748",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-019.html",
+  "note": "Status: formally_proved"
+}

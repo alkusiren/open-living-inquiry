@@ -1,0 +1,94 @@
+{
+  "latest": {
+    "id": "PSR-003",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Neutral Wright–Fisher, two gene copies' hold under the model's stated assumptions.",
+    "summary": "finite-state illustrative genetic drift model",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Genetics.step_zero",
+        "OpenLivingInquiry.Genetics.step_two",
+        "OpenLivingInquiry.Genetics.atOne_probability_zero",
+        "OpenLivingInquiry.Genetics.atOne_probability_one",
+        "OpenLivingInquiry.Genetics.atOne_probability_two",
+        "OpenLivingInquiry.Genetics.atOne_one",
+        "OpenLivingInquiry.Genetics.allele_count_martingale_one",
+        "OpenLivingInquiry.Genetics.allele_count_variance_one",
+        "OpenLivingInquiry.Genetics.harmonic_fixation_value",
+        "OpenLivingInquiry.Genetics.survival_initial",
+        "OpenLivingInquiry.Genetics.survival_successor"
+      ],
+      "path": "OpenLivingInquiry/Genetics/WrightFisherTwo.lean"
+    },
+    "scope": "population_genetics",
+    "status": "formally_proved",
+    "ref": "PSR-003.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-003",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Neutral Wright–Fisher, two gene copies' hold under the model's stated assumptions.",
+      "summary": "finite-state illustrative genetic drift model",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Genetics.step_zero",
+          "OpenLivingInquiry.Genetics.step_two",
+          "OpenLivingInquiry.Genetics.atOne_probability_zero",
+          "OpenLivingInquiry.Genetics.atOne_probability_one",
+          "OpenLivingInquiry.Genetics.atOne_probability_two",
+          "OpenLivingInquiry.Genetics.atOne_one",
+          "OpenLivingInquiry.Genetics.allele_count_martingale_one",
+          "OpenLivingInquiry.Genetics.allele_count_variance_one",
+          "OpenLivingInquiry.Genetics.harmonic_fixation_value",
+          "OpenLivingInquiry.Genetics.survival_initial",
+          "OpenLivingInquiry.Genetics.survival_successor"
+        ],
+        "path": "OpenLivingInquiry/Genetics/WrightFisherTwo.lean"
+      },
+      "scope": "population_genetics",
+      "status": "formally_proved",
+      "ref": "PSR-003.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-003.html",
+    "identifier": "PSR-003.1",
+    "name": "PSR-003 v1",
+    "text": "The Lean theorems of the model 'Neutral Wright–Fisher, two gene copies' hold under the model's stated assumptions.",
+    "abstract": "finite-state illustrative genetic drift model",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

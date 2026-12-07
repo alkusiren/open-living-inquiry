@@ -1,0 +1,82 @@
+{
+  "latest": {
+    "id": "PSR-005",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "The Lean theorems of the model 'Finite-time evolution of the two-copy model' hold under the model's stated assumptions.",
+    "summary": "finite-time probability distributions, not a generic fixation theorem",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Genetics.forward_total",
+        "OpenLivingInquiry.Genetics.after_total",
+        "OpenLivingInquiry.Genetics.after_polymorphic",
+        "OpenLivingInquiry.Genetics.after_symmetric",
+        "OpenLivingInquiry.Genetics.after_fixed"
+      ],
+      "path": "OpenLivingInquiry/Genetics/WrightFisherEvolution.lean"
+    },
+    "scope": "population_genetics",
+    "status": "formally_proved",
+    "ref": "PSR-005.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-005",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "The Lean theorems of the model 'Finite-time evolution of the two-copy model' hold under the model's stated assumptions.",
+      "summary": "finite-time probability distributions, not a generic fixation theorem",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Genetics.forward_total",
+          "OpenLivingInquiry.Genetics.after_total",
+          "OpenLivingInquiry.Genetics.after_polymorphic",
+          "OpenLivingInquiry.Genetics.after_symmetric",
+          "OpenLivingInquiry.Genetics.after_fixed"
+        ],
+        "path": "OpenLivingInquiry/Genetics/WrightFisherEvolution.lean"
+      },
+      "scope": "population_genetics",
+      "status": "formally_proved",
+      "ref": "PSR-005.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-005.html",
+    "identifier": "PSR-005.1",
+    "name": "PSR-005 v1",
+    "text": "The Lean theorems of the model 'Finite-time evolution of the two-copy model' hold under the model's stated assumptions.",
+    "abstract": "finite-time probability distributions, not a generic fixation theorem",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

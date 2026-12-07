@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "programme": "Open Living Inquiry",
+  "facets": [
+    {
+      "id": "persistence-selection-renewal",
+      "title": "Persistence, selection and renewal",
+      "description": "Machine-verified models of persistence, selection and renewal, and their scientific interpretation."
+    }
+  ]
+}
