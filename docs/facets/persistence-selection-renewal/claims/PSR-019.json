@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-019",
-    "version": 2,
+    "version": 1,
     "class": "formal_theorem",
-    "statement": "Let a map send the states of one finite Markov chain onto the states of another. Suppose that, for every state x and every target state b, the probability of moving from x into the states mapped to b equals the second chain's probability of moving from the image of x to b. Then the image of the first chain's distribution at any time equals the second chain's distribution at that time, started from the image.",
-    "summary": "Lumpability of Markov chains in the sense of Kemeny and Snell, in exact rational arithmetic. The tool used to check that a smaller model reproduces a larger one exactly.",
+    "statement": "The Lean theorems of the model 'Finite Markov-kernel lumpability and exact rational distribution transport' hold under the model's stated assumptions.",
+    "summary": "Exact rational finite-state distribution transport conditional on strict row-wise lumpability",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Transfer.row_stochastic_trajectory_transport",
@@ -15,15 +15,12 @@
       "path": "OpenLivingInquiry/Transfer/FiniteStochastic.lean"
     },
     "scope": "finite_stochastic_model_transfer",
-    "sources": [
-      {
-        "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
-      }
-    ],
-    "supersedes": "PSR-019.1",
     "status": "formally_proved",
-    "ref": "PSR-019.2",
+    "ref": "PSR-019.1",
     "needs_review": false,
+    "used_by": [
+      "PSR-020.1"
+    ],
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -45,38 +42,12 @@
         "path": "OpenLivingInquiry/Transfer/FiniteStochastic.lean"
       },
       "scope": "finite_stochastic_model_transfer",
-      "status": "superseded",
+      "status": "formally_proved",
       "ref": "PSR-019.1",
       "needs_review": false,
-      "facets": [
-        "persistence-selection-renewal"
-      ]
-    },
-    {
-      "id": "PSR-019",
-      "version": 2,
-      "class": "formal_theorem",
-      "statement": "Let a map send the states of one finite Markov chain onto the states of another. Suppose that, for every state x and every target state b, the probability of moving from x into the states mapped to b equals the second chain's probability of moving from the image of x to b. Then the image of the first chain's distribution at any time equals the second chain's distribution at that time, started from the image.",
-      "summary": "Lumpability of Markov chains in the sense of Kemeny and Snell, in exact rational arithmetic. The tool used to check that a smaller model reproduces a larger one exactly.",
-      "evidence": {
-        "theorems": [
-          "OpenLivingInquiry.Transfer.row_stochastic_trajectory_transport",
-          "OpenLivingInquiry.Transfer.finite_stochastic_trajectory_transport",
-          "OpenLivingInquiry.Transfer.pushforward_id",
-          "OpenLivingInquiry.Transfer.finite_stochastic_identity_transport"
-        ],
-        "path": "OpenLivingInquiry/Transfer/FiniteStochastic.lean"
-      },
-      "scope": "finite_stochastic_model_transfer",
-      "sources": [
-        {
-          "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
-        }
+      "used_by": [
+        "PSR-020.1"
       ],
-      "supersedes": "PSR-019.1",
-      "status": "formally_proved",
-      "ref": "PSR-019.2",
-      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -86,11 +57,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-019.html",
-    "identifier": "PSR-019.2",
-    "name": "PSR-019 v2",
-    "text": "Let a map send the states of one finite Markov chain onto the states of another. Suppose that, for every state x and every target state b, the probability of moving from x into the states mapped to b equals the second chain's probability of moving from the image of x to b. Then the image of the first chain's distribution at any time equals the second chain's distribution at that time, started from the image.",
-    "abstract": "Lumpability of Markov chains in the sense of Kemeny and Snell, in exact rational arithmetic. The tool used to check that a smaller model reproduces a larger one exactly.",
-    "version": "2",
+    "identifier": "PSR-019.1",
+    "name": "PSR-019 v1",
+    "text": "The Lean theorems of the model 'Finite Markov-kernel lumpability and exact rational distribution transport' hold under the model's stated assumptions.",
+    "abstract": "Exact rational finite-state distribution transport conditional on strict row-wise lumpability",
+    "version": "1",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

@@ -2,377 +2,256 @@
   "schema_version": 1,
   "programme": "persistence-selection-renewal",
   "title": "Models of persistence, selection and renewal",
-  "version": "2026-12-07",
-  "date": "2026-12-07",
-  "source_commit": "79bd2fb047482d18744a4ec76c9165f05fae62ce",
-  "formal_report_commit": "79bd2fb047482d18744a4ec76c9165f05fae62ce",
+  "version": "2026-12-08",
+  "date": "2026-12-08",
+  "source_commit": "825d524c0cea12a949ae485f277f324372a809b1",
+  "formal_report_commit": "825d524c0cea12a949ae485f277f324372a809b1",
   "claims": [
     {
       "ref": "PSR-001.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-001.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-002.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-003.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-003.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-004.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-005.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-005.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-006.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-007.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-007.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-008.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-009.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-009.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-010.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-011.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-011.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-012.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-013.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-013.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-014.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-015.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-015.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-016.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-017.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-017.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-018.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-019.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-019.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-020.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-021.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-021.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-022.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-023.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-023.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-024.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-025.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-025.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-026.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-027.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-027.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-028.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-029.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-029.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-030.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-031.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-031.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-032.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-033.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-033.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-034.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-035.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-035.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-036.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-037.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-037.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-038.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-039.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-039.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-040.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-041.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-041.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-042.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-043.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-043.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-044.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-045.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-045.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-046.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     },
     {
       "ref": "PSR-047.1",
-      "status": "superseded",
-      "needs_review": false
-    },
-    {
-      "ref": "PSR-047.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-048.1",
-      "status": "withdrawn",
+      "status": "open_question",
       "needs_review": false
     }
   ],
   "files": {
     "METHOD.md": "5e2644808948a712d1a9fe8e9b69b6cb870d3433a3816c2190726cfa194450a2",
-    "claims.json": "efbb9957f1700176d055320d2531bbe55728a97548720f5a9c765def75b11b9c",
-    "facets.json": "7bd2b1d844e08e7e7373301e60fa9f6e93dbe3c8829865fa1d43f3061a8070aa",
-    "files/CHECKING.md": "152b828d2073be939c4108b4f5a6449589377d8ac42a79e3f19a9b4c80a0a784",
+    "claims.json": "d8308828d0734833e94aa83b068bc33a2062f9dee58f045955ff462eab0f8d8a",
+    "facets.json": "e2a07e424daf343f4a1bf14798551c16b35beb5283404bc92b100bba822eed77",
     "files/LICENSE-CODE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "files/LICENSES.md": "b279f34b862c22c69115b181ce3c407036e7eb34497c0840c7a7f0a3a8f43f8e",
     "files/OpenLivingInquiry/Agency/MultipleObjectives.lean": "c582c2ff4974b882b6120b2ea6dd46360b29d3ddbddcf2fc76e213e7cebb1a6f",
@@ -414,11 +293,9 @@
     "files/research/mechanism-regeneration.md": "165bcbc78c7cf6f576e42de821762258bbafe633f99672e2d13066296454d43e",
     "files/research/organizational-ruin.md": "035c29a96dfcd14a9bbd516eb5fa64c8f06b0ca7383277d30b553639b029aa92",
     "files/research/protected-adaptation.md": "4eeaec45b798c797f8674821f03dd200fb8e0e5a971f20287d92e07864396b98",
-    "files/research/recoverability-novelty.md": "e7b78bbb42c507be27c85ca3283d327a97a59299763c4016375267567cc1e28d",
     "files/research/renewal-viability.md": "4b3c3b33c58d00947f4bf3b93cbc66998ea54d5ea26a47c8bd161a45169ea439",
     "files/research/temporal-selection.md": "f03e27dfe900f5e027671c752217acf3f494398f96d388024ae5dba555f29574",
-    "files/text/what-persists.md": "d3c649a746d4c59658cdb66a185a311bd0d12581333b8534fa9c50463a2dbd3b",
-    "graph.json": "9e0d5b3ba775ee99b6b9cfade64fff78f85e75684c774f418cd336540ac4a38c",
-    "inquiry.json": "cc3ca653773f7e595b019b7ba5274ab575502c71137a5d626dec896ead83b527"
+    "graph.json": "6b65817a5c769dfd2e412ec875c81877a5249b00a2f342cd36b15d33ab7e5219",
+    "inquiry.json": "099189492406db41b7066aab89541efc7acbcca6a88522a961af6c714d5f4c6a"
   }
 }

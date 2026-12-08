@@ -4,13 +4,12 @@
     "version": 1,
     "class": "model_interpretation",
     "statement": "The model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' is an adequate description of its target domain (finite_stochastic_model_transfer).",
-    "status": "withdrawn",
+    "status": "open_question",
     "assumptions": [],
     "depends_on": [
       "PSR-029.1"
     ],
     "sources": [],
-    "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
     "ref": "PSR-030.1",
     "needs_review": false,
     "facets": [
@@ -23,13 +22,12 @@
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' is an adequate description of its target domain (finite_stochastic_model_transfer).",
-      "status": "withdrawn",
+      "status": "open_question",
       "assumptions": [],
       "depends_on": [
         "PSR-029.1"
       ],
       "sources": [],
-      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-030.1",
       "needs_review": false,
       "facets": [
@@ -45,7 +43,7 @@
     "name": "PSR-030 v1",
     "text": "The model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' is an adequate description of its target domain (finite_stochastic_model_transfer).",
     "version": "1",
-    "creativeWorkStatus": "withdrawn",
+    "creativeWorkStatus": "open_question",
     "isPartOf": {
       "@type": "CreativeWorkSeries",
       "name": "Models of persistence, selection and renewal",

@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-013",
-    "version": 2,
+    "version": 1,
     "class": "formal_theorem",
-    "statement": "For the dose response x(2 − x), every dose strictly between 0 and 2 helps, every dose above 2 harms, and no dose gives more than 1. A system can therefore survive a dose, such as 3, and come out weaker. When capacity is multiplied by a factor each period, capacity zero stays zero whatever the factor: ruin cannot be undone.",
-    "summary": "A deliberately simple counterexample to the idea that any stress one survives makes one stronger. The response curve is chosen, not fitted to data.",
+    "statement": "The Lean theorems of the model 'Stylized nonmonotone dose response and absorbing ruin' hold under the model's stated assumptions.",
+    "summary": "algebraic counterexample to universal survival-implies-strengthening claim",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Risk.hormeticResponse_pos",
@@ -17,16 +17,12 @@
       "path": "OpenLivingInquiry/Risk/Adaptation.lean"
     },
     "scope": "adaptive_risk",
-    "sources": [
-      {
-        "title": "Calabrese, E. J. and Baldwin, L. A. (2003). Hormesis: the dose-response revolution. Annual Review of Pharmacology and Toxicology 43, 175–197",
-        "doi": "10.1146/annurev.pharmtox.43.100901.140223"
-      }
-    ],
-    "supersedes": "PSR-013.1",
     "status": "formally_proved",
-    "ref": "PSR-013.2",
+    "ref": "PSR-013.1",
     "needs_review": false,
+    "used_by": [
+      "PSR-014.1"
+    ],
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -50,41 +46,12 @@
         "path": "OpenLivingInquiry/Risk/Adaptation.lean"
       },
       "scope": "adaptive_risk",
-      "status": "superseded",
+      "status": "formally_proved",
       "ref": "PSR-013.1",
       "needs_review": false,
-      "facets": [
-        "persistence-selection-renewal"
-      ]
-    },
-    {
-      "id": "PSR-013",
-      "version": 2,
-      "class": "formal_theorem",
-      "statement": "For the dose response x(2 − x), every dose strictly between 0 and 2 helps, every dose above 2 harms, and no dose gives more than 1. A system can therefore survive a dose, such as 3, and come out weaker. When capacity is multiplied by a factor each period, capacity zero stays zero whatever the factor: ruin cannot be undone.",
-      "summary": "A deliberately simple counterexample to the idea that any stress one survives makes one stronger. The response curve is chosen, not fitted to data.",
-      "evidence": {
-        "theorems": [
-          "OpenLivingInquiry.Risk.hormeticResponse_pos",
-          "OpenLivingInquiry.Risk.hormeticResponse_neg",
-          "OpenLivingInquiry.Risk.surviving_need_not_strengthen",
-          "OpenLivingInquiry.Risk.hormeticResponse_le_one",
-          "OpenLivingInquiry.Risk.ruin_absorbing",
-          "OpenLivingInquiry.Risk.positive_factor_no_recovery"
-        ],
-        "path": "OpenLivingInquiry/Risk/Adaptation.lean"
-      },
-      "scope": "adaptive_risk",
-      "sources": [
-        {
-          "title": "Calabrese, E. J. and Baldwin, L. A. (2003). Hormesis: the dose-response revolution. Annual Review of Pharmacology and Toxicology 43, 175–197",
-          "doi": "10.1146/annurev.pharmtox.43.100901.140223"
-        }
+      "used_by": [
+        "PSR-014.1"
       ],
-      "supersedes": "PSR-013.1",
-      "status": "formally_proved",
-      "ref": "PSR-013.2",
-      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -94,11 +61,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-013.html",
-    "identifier": "PSR-013.2",
-    "name": "PSR-013 v2",
-    "text": "For the dose response x(2 − x), every dose strictly between 0 and 2 helps, every dose above 2 harms, and no dose gives more than 1. A system can therefore survive a dose, such as 3, and come out weaker. When capacity is multiplied by a factor each period, capacity zero stays zero whatever the factor: ruin cannot be undone.",
-    "abstract": "A deliberately simple counterexample to the idea that any stress one survives makes one stronger. The response curve is chosen, not fitted to data.",
-    "version": "2",
+    "identifier": "PSR-013.1",
+    "name": "PSR-013 v1",
+    "text": "The Lean theorems of the model 'Stylized nonmonotone dose response and absorbing ruin' hold under the model's stated assumptions.",
+    "abstract": "algebraic counterexample to universal survival-implies-strengthening claim",
+    "version": "1",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

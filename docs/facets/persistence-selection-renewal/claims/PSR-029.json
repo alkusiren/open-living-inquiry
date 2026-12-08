@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-029",
-    "version": 2,
+    "version": 1,
     "class": "formal_theorem",
-    "statement": "The exact rational Markov chains of this facet coincide with the row-stochastic matrices, probability mass functions and Markov kernels of Lean's mathematics library (Mathlib). The translations lose nothing, evolution is vector-matrix multiplication and preserves total probability, and the lumpability condition of PSR-019 is equivalent to its statements in those three languages. The eight-to-four, four-to-two and eight-to-two reductions hold there too, and the wrong reduction fails.",
-    "summary": "Interoperability, not new mathematics. It lets the certificates above be read in Mathlib's standard probability language.",
+    "statement": "The Lean theorems of the model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' hold under the model's stated assumptions.",
+    "summary": "Mathematical interoperability and exact positive/negative regression certificates; not a new stochastic-kernel theory.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Transfer.MathlibBridge.from_to_rowMatrix",
@@ -34,15 +34,12 @@
       "path": "OpenLivingInquiry/Transfer/MathlibStochastic.lean"
     },
     "scope": "finite_stochastic_model_transfer",
-    "sources": [
-      {
-        "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
-      }
-    ],
-    "supersedes": "PSR-029.1",
     "status": "formally_proved",
-    "ref": "PSR-029.2",
+    "ref": "PSR-029.1",
     "needs_review": false,
+    "used_by": [
+      "PSR-030.1"
+    ],
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -83,57 +80,12 @@
         "path": "OpenLivingInquiry/Transfer/MathlibStochastic.lean"
       },
       "scope": "finite_stochastic_model_transfer",
-      "status": "superseded",
+      "status": "formally_proved",
       "ref": "PSR-029.1",
       "needs_review": false,
-      "facets": [
-        "persistence-selection-renewal"
-      ]
-    },
-    {
-      "id": "PSR-029",
-      "version": 2,
-      "class": "formal_theorem",
-      "statement": "The exact rational Markov chains of this facet coincide with the row-stochastic matrices, probability mass functions and Markov kernels of Lean's mathematics library (Mathlib). The translations lose nothing, evolution is vector-matrix multiplication and preserves total probability, and the lumpability condition of PSR-019 is equivalent to its statements in those three languages. The eight-to-four, four-to-two and eight-to-two reductions hold there too, and the wrong reduction fails.",
-      "summary": "Interoperability, not new mathematics. It lets the certificates above be read in Mathlib's standard probability language.",
-      "evidence": {
-        "theorems": [
-          "OpenLivingInquiry.Transfer.MathlibBridge.from_to_rowMatrix",
-          "OpenLivingInquiry.Transfer.MathlibBridge.to_from_rowMatrix",
-          "OpenLivingInquiry.Transfer.MathlibBridge.evolve_eq_vecMul",
-          "OpenLivingInquiry.Transfer.MathlibBridge.evolve_nonnegative",
-          "OpenLivingInquiry.Transfer.MathlibBridge.evolve_normalized",
-          "OpenLivingInquiry.Transfer.MathlibBridge.compose_weight",
-          "OpenLivingInquiry.Transfer.MathlibBridge.evolve_compose",
-          "OpenLivingInquiry.Transfer.MathlibBridge.embed_sum",
-          "OpenLivingInquiry.Transfer.MathlibBridge.embed_eq_iff",
-          "OpenLivingInquiry.Transfer.MathlibBridge.embed_mul",
-          "OpenLivingInquiry.Transfer.MathlibBridge.rowPMF_apply",
-          "OpenLivingInquiry.Transfer.MathlibBridge.rowPMF_map_apply",
-          "OpenLivingInquiry.Transfer.MathlibBridge.row_lumpability_iff_pmf",
-          "OpenLivingInquiry.Transfer.MathlibBridge.rowPMF_compose",
-          "OpenLivingInquiry.Transfer.MathlibBridge.kernel_singleton",
-          "OpenLivingInquiry.Transfer.MathlibBridge.row_lumpability_iff_kernel",
-          "OpenLivingInquiry.Transfer.MathlibBridge.certified_kernel_commute",
-          "OpenLivingInquiry.Transfer.MathlibBridge.kernel_compose",
-          "OpenLivingInquiry.Transfer.MathlibBridge.eight_four_pmf",
-          "OpenLivingInquiry.Transfer.MathlibBridge.four_two_pmf",
-          "OpenLivingInquiry.Transfer.MathlibBridge.eight_two_pmf",
-          "OpenLivingInquiry.Transfer.MathlibBridge.eight_four_two_pmf_map_comp",
-          "OpenLivingInquiry.Transfer.MathlibBridge.eight_identity_two_pmf_counterexample"
-        ],
-        "path": "OpenLivingInquiry/Transfer/MathlibStochastic.lean"
-      },
-      "scope": "finite_stochastic_model_transfer",
-      "sources": [
-        {
-          "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
-        }
+      "used_by": [
+        "PSR-030.1"
       ],
-      "supersedes": "PSR-029.1",
-      "status": "formally_proved",
-      "ref": "PSR-029.2",
-      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -143,11 +95,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-029.html",
-    "identifier": "PSR-029.2",
-    "name": "PSR-029 v2",
-    "text": "The exact rational Markov chains of this facet coincide with the row-stochastic matrices, probability mass functions and Markov kernels of Lean's mathematics library (Mathlib). The translations lose nothing, evolution is vector-matrix multiplication and preserves total probability, and the lumpability condition of PSR-019 is equivalent to its statements in those three languages. The eight-to-four, four-to-two and eight-to-two reductions hold there too, and the wrong reduction fails.",
-    "abstract": "Interoperability, not new mathematics. It lets the certificates above be read in Mathlib's standard probability language.",
-    "version": "2",
+    "identifier": "PSR-029.1",
+    "name": "PSR-029 v1",
+    "text": "The Lean theorems of the model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' hold under the model's stated assumptions.",
+    "abstract": "Mathematical interoperability and exact positive/negative regression certificates; not a new stochastic-kernel theory.",
+    "version": "1",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

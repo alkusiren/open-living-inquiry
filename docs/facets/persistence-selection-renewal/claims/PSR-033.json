@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-033",
-    "version": 2,
+    "version": 1,
     "class": "formal_theorem",
-    "statement": "Suppose a share a of projects has succeeded by a deadline and the rest are unresolved. The eventual success rate is then known only to lie between a and 1, and the same early record is consistent with extension being a loss or a gain. If extending an unresolved project costs c, with success worth 1, then extending each with probability 1 − c minimizes the worst-case regret, which is c(1 − c)(1 − a). No other extension rate does better against every possible late outcome.",
-    "summary": "Minimax regret applied to a stylized deadline decision, solved exactly. Stored derivations (PSR-031) can change which projects get credit before the deadline.",
+    "statement": "The Lean theorems of the model 'Sharp deadline identification and minimax regret of extending unresolved projects' hold under the model's stated assumptions.",
+    "summary": "Exact stylized identification, minimax-regret and resource-normalized ranking inequalities, plus application of verified generative memory. No empirical, universal policy, or novelty claim.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Dynamics.TemporalSelection.eventual_identified_interval",
@@ -23,16 +23,12 @@
       "path": "OpenLivingInquiry/Dynamics/TemporalSelection.lean"
     },
     "scope": "temporal_selection_under_partial_identification",
-    "sources": [
-      {
-        "title": "Savage, L. J. (1951). The theory of statistical decision. Journal of the American Statistical Association 46, 55–67",
-        "doi": "10.2307/2280094"
-      }
-    ],
-    "supersedes": "PSR-033.1",
     "status": "formally_proved",
-    "ref": "PSR-033.2",
+    "ref": "PSR-033.1",
     "needs_review": false,
+    "used_by": [
+      "PSR-034.1"
+    ],
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -62,47 +58,12 @@
         "path": "OpenLivingInquiry/Dynamics/TemporalSelection.lean"
       },
       "scope": "temporal_selection_under_partial_identification",
-      "status": "superseded",
+      "status": "formally_proved",
       "ref": "PSR-033.1",
       "needs_review": false,
-      "facets": [
-        "persistence-selection-renewal"
-      ]
-    },
-    {
-      "id": "PSR-033",
-      "version": 2,
-      "class": "formal_theorem",
-      "statement": "Suppose a share a of projects has succeeded by a deadline and the rest are unresolved. The eventual success rate is then known only to lie between a and 1, and the same early record is consistent with extension being a loss or a gain. If extending an unresolved project costs c, with success worth 1, then extending each with probability 1 − c minimizes the worst-case regret, which is c(1 − c)(1 − a). No other extension rate does better against every possible late outcome.",
-      "summary": "Minimax regret applied to a stylized deadline decision, solved exactly. Stored derivations (PSR-031) can change which projects get credit before the deadline.",
-      "evidence": {
-        "theorems": [
-          "OpenLivingInquiry.Dynamics.TemporalSelection.eventual_identified_interval",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.same_early_opposite_gain",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.regret_no_late",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.regret_all_late",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.regret_le_worst",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.worst_attained",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.minimax_lower",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.worst_at_optimum",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.temporal_minimax",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.throughput_threshold",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.throughput_fixture",
-          "OpenLivingInquiry.Dynamics.TemporalSelection.memory_changes_deadline_credit"
-        ],
-        "path": "OpenLivingInquiry/Dynamics/TemporalSelection.lean"
-      },
-      "scope": "temporal_selection_under_partial_identification",
-      "sources": [
-        {
-          "title": "Savage, L. J. (1951). The theory of statistical decision. Journal of the American Statistical Association 46, 55–67",
-          "doi": "10.2307/2280094"
-        }
+      "used_by": [
+        "PSR-034.1"
       ],
-      "supersedes": "PSR-033.1",
-      "status": "formally_proved",
-      "ref": "PSR-033.2",
-      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -112,11 +73,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-033.html",
-    "identifier": "PSR-033.2",
-    "name": "PSR-033 v2",
-    "text": "Suppose a share a of projects has succeeded by a deadline and the rest are unresolved. The eventual success rate is then known only to lie between a and 1, and the same early record is consistent with extension being a loss or a gain. If extending an unresolved project costs c, with success worth 1, then extending each with probability 1 − c minimizes the worst-case regret, which is c(1 − c)(1 − a). No other extension rate does better against every possible late outcome.",
-    "abstract": "Minimax regret applied to a stylized deadline decision, solved exactly. Stored derivations (PSR-031) can change which projects get credit before the deadline.",
-    "version": "2",
+    "identifier": "PSR-033.1",
+    "name": "PSR-033 v1",
+    "text": "The Lean theorems of the model 'Sharp deadline identification and minimax regret of extending unresolved projects' hold under the model's stated assumptions.",
+    "abstract": "Exact stylized identification, minimax-regret and resource-normalized ranking inequalities, plus application of verified generative memory. No empirical, universal policy, or novelty claim.",
+    "version": "1",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

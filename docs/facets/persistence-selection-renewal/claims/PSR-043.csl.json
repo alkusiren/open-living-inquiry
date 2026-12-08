@@ -1,7 +1,7 @@
 {
-  "id": "PSR-043.2",
+  "id": "PSR-043.1",
   "type": "article",
-  "title": "PSR-043 v2: In a finite production model whose recipes add a missing mechanism once all of the recipe's inputs are present and consume nothing, full restoration from an availability state is possible exactly when no blocked set lies wholly among the missing mechanisms, where a blocked set is a nonempty set every recipe for whose members needs a member of the set. Every loss of at most k mechanisms is repairable within L serial steps exactly when L is at least min(k, |M|) and every blocked set has more than k members, and the pairwise dependency graph does not determine this.",
+  "title": "PSR-043 v1: The Lean theorems of the model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' hold under the model's stated assumptions.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24947748",
+  "DOI": "10.5281/zenodo.24947749",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-043.html",
   "note": "Status: formally_proved"
 }

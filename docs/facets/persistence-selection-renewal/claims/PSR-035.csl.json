@@ -1,7 +1,7 @@
 {
-  "id": "PSR-035.2",
+  "id": "PSR-035.1",
   "type": "article",
-  "title": "PSR-035 v2: For any transition relation and any independently specified target set F, the states from which no finite admissible path reaches F form the largest forward-invariant set disjoint from F. Enlarging F or the relation can only shrink this set of irreversible loss. Adding a shortcut that the relation already implies leaves it unchanged when time is unbounded, but can strictly shrink it under a deadline.",
+  "title": "PSR-035 v1: The Lean theorems of the model 'Organizational ruin as irreversible loss of target recoverability' hold under the model's stated assumptions.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24947748",
+  "DOI": "10.5281/zenodo.24947749",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-035.html",
   "note": "Status: formally_proved"
 }

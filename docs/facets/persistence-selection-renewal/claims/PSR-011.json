@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-011",
-    "version": 2,
+    "version": 1,
     "class": "formal_theorem",
-    "statement": "For a distribution putting weight 1/2 on m + δ and 1/2 on m − δ, the Jensen gap of the payoff a·x², the mean payoff minus the payoff at the mean, is exactly a·δ². It is positive when a > 0 and δ ≠ 0, negative when a < 0 and δ ≠ 0, and zero when δ = 0.",
-    "summary": "Base case. The simplest exact instance of Jensen's inequality, used again in PSR-039.",
+    "statement": "The Lean theorems of the model 'Exact Jensen gap for symmetric two-point quadratic payoffs' hold under the model's stated assumptions.",
+    "summary": "exact finite-distribution algebraic Jensen gap and sign",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Transfer.twoPointGap_formula",
@@ -16,16 +16,12 @@
       "path": "OpenLivingInquiry/Transfer/FiniteJensen.lean"
     },
     "scope": "expectation_convexity",
-    "sources": [
-      {
-        "title": "Jensen, J. L. W. V. (1906). Sur les fonctions convexes et les inégalités entre les valeurs moyennes. Acta Mathematica 30, 175–193",
-        "doi": "10.1007/BF02418571"
-      }
-    ],
-    "supersedes": "PSR-011.1",
     "status": "formally_proved",
-    "ref": "PSR-011.2",
+    "ref": "PSR-011.1",
     "needs_review": false,
+    "used_by": [
+      "PSR-012.1"
+    ],
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -48,40 +44,12 @@
         "path": "OpenLivingInquiry/Transfer/FiniteJensen.lean"
       },
       "scope": "expectation_convexity",
-      "status": "superseded",
+      "status": "formally_proved",
       "ref": "PSR-011.1",
       "needs_review": false,
-      "facets": [
-        "persistence-selection-renewal"
-      ]
-    },
-    {
-      "id": "PSR-011",
-      "version": 2,
-      "class": "formal_theorem",
-      "statement": "For a distribution putting weight 1/2 on m + δ and 1/2 on m − δ, the Jensen gap of the payoff a·x², the mean payoff minus the payoff at the mean, is exactly a·δ². It is positive when a > 0 and δ ≠ 0, negative when a < 0 and δ ≠ 0, and zero when δ = 0.",
-      "summary": "Base case. The simplest exact instance of Jensen's inequality, used again in PSR-039.",
-      "evidence": {
-        "theorems": [
-          "OpenLivingInquiry.Transfer.twoPointGap_formula",
-          "OpenLivingInquiry.Transfer.twoPointGap_nonneg",
-          "OpenLivingInquiry.Transfer.twoPointGap_nonpos",
-          "OpenLivingInquiry.Transfer.twoPointGap_pos",
-          "OpenLivingInquiry.Transfer.twoPointGap_zero"
-        ],
-        "path": "OpenLivingInquiry/Transfer/FiniteJensen.lean"
-      },
-      "scope": "expectation_convexity",
-      "sources": [
-        {
-          "title": "Jensen, J. L. W. V. (1906). Sur les fonctions convexes et les inégalités entre les valeurs moyennes. Acta Mathematica 30, 175–193",
-          "doi": "10.1007/BF02418571"
-        }
+      "used_by": [
+        "PSR-012.1"
       ],
-      "supersedes": "PSR-011.1",
-      "status": "formally_proved",
-      "ref": "PSR-011.2",
-      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -91,11 +59,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-011.html",
-    "identifier": "PSR-011.2",
-    "name": "PSR-011 v2",
-    "text": "For a distribution putting weight 1/2 on m + δ and 1/2 on m − δ, the Jensen gap of the payoff a·x², the mean payoff minus the payoff at the mean, is exactly a·δ². It is positive when a > 0 and δ ≠ 0, negative when a < 0 and δ ≠ 0, and zero when δ = 0.",
-    "abstract": "Base case. The simplest exact instance of Jensen's inequality, used again in PSR-039.",
-    "version": "2",
+    "identifier": "PSR-011.1",
+    "name": "PSR-011 v1",
+    "text": "The Lean theorems of the model 'Exact Jensen gap for symmetric two-point quadratic payoffs' hold under the model's stated assumptions.",
+    "abstract": "exact finite-distribution algebraic Jensen gap and sign",
+    "version": "1",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",
