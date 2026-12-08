@@ -1,7 +1,7 @@
 {
-  "id": "PSR-033.1",
+  "id": "PSR-033.2",
   "type": "article",
-  "title": "PSR-033 v1: The Lean theorems of the model 'Sharp deadline identification and minimax regret of extending unresolved projects' hold under the model's stated assumptions.",
+  "title": "PSR-033 v2: Suppose a share a of projects has succeeded by a deadline and the rest are unresolved. The eventual success rate is then known only to lie between a and 1, and the same early record is consistent with extension being a loss or a gain. If extending an unresolved project costs c, with success worth 1, then extending each with probability 1 − c minimizes the worst-case regret, which is c(1 − c)(1 − a). No other extension rate does better against every possible late outcome.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24947749",
+  "DOI": "10.5281/zenodo.24964294",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-033.html",
   "note": "Status: formally_proved"
 }

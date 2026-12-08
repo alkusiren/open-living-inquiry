@@ -4,7 +4,7 @@
     "version": 1,
     "class": "model_interpretation",
     "statement": "The model 'Fixed weighted evaluation and conflicting objectives' is an adequate description of its target domain (multiobjective_decision).",
-    "status": "open_question",
+    "status": "withdrawn",
     "assumptions": [],
     "depends_on": [
       "PSR-007.1"
@@ -15,6 +15,7 @@
         "doi": "10.1073/pnas.2221180120"
       }
     ],
+    "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
     "ref": "PSR-008.1",
     "needs_review": false,
     "facets": [
@@ -27,7 +28,7 @@
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Fixed weighted evaluation and conflicting objectives' is an adequate description of its target domain (multiobjective_decision).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-007.1"
@@ -38,6 +39,7 @@
           "doi": "10.1073/pnas.2221180120"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-008.1",
       "needs_review": false,
       "facets": [
@@ -53,7 +55,7 @@
     "name": "PSR-008 v1",
     "text": "The model 'Fixed weighted evaluation and conflicting objectives' is an adequate description of its target domain (multiobjective_decision).",
     "version": "1",
-    "creativeWorkStatus": "open_question",
+    "creativeWorkStatus": "withdrawn",
     "isPartOf": {
       "@type": "CreativeWorkSeries",
       "name": "Models of persistence, selection and renewal",

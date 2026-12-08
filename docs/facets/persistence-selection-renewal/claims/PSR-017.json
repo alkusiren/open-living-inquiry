@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-017",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Exact additive-model refutation using a two-factor institutional contrast' hold under the model's stated assumptions.",
-    "summary": "standard exact rational interaction contrast only; no economic causal claim",
+    "statement": "For the four outcomes of a two-by-two design, the interaction contrast p11 − p10 − p01 + p00 is zero whenever the two factors act additively. A nonzero contrast therefore rules out every additive model, and each p11 splits exactly into p00, the two single-factor differences and the contrast.",
+    "summary": "Base case. The standard difference-in-differences identity, with a synthetic example where the contrast is 2/5. It says nothing about which real factors interact.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Institutions.zero_contrast_of_additive",
@@ -15,12 +15,10 @@
       "path": "OpenLivingInquiry/Institutions/Complementarity.lean"
     },
     "scope": "institutional_complementarity",
+    "supersedes": "PSR-017.1",
     "status": "formally_proved",
-    "ref": "PSR-017.1",
+    "ref": "PSR-017.2",
     "needs_review": false,
-    "used_by": [
-      "PSR-018.1"
-    ],
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -42,12 +40,36 @@
         "path": "OpenLivingInquiry/Institutions/Complementarity.lean"
       },
       "scope": "institutional_complementarity",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-017.1",
       "needs_review": false,
       "used_by": [
         "PSR-018.1"
       ],
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-017",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "For the four outcomes of a two-by-two design, the interaction contrast p11 − p10 − p01 + p00 is zero whenever the two factors act additively. A nonzero contrast therefore rules out every additive model, and each p11 splits exactly into p00, the two single-factor differences and the contrast.",
+      "summary": "Base case. The standard difference-in-differences identity, with a synthetic example where the contrast is 2/5. It says nothing about which real factors interact.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Institutions.zero_contrast_of_additive",
+          "OpenLivingInquiry.Institutions.nonzero_contrast_rules_out_additive",
+          "OpenLivingInquiry.Institutions.full_value_decomposition",
+          "OpenLivingInquiry.Institutions.synthetic_positive_contrast"
+        ],
+        "path": "OpenLivingInquiry/Institutions/Complementarity.lean"
+      },
+      "scope": "institutional_complementarity",
+      "supersedes": "PSR-017.1",
+      "status": "formally_proved",
+      "ref": "PSR-017.2",
+      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -57,11 +79,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-017.html",
-    "identifier": "PSR-017.1",
-    "name": "PSR-017 v1",
-    "text": "The Lean theorems of the model 'Exact additive-model refutation using a two-factor institutional contrast' hold under the model's stated assumptions.",
-    "abstract": "standard exact rational interaction contrast only; no economic causal claim",
-    "version": "1",
+    "identifier": "PSR-017.2",
+    "name": "PSR-017 v2",
+    "text": "For the four outcomes of a two-by-two design, the interaction contrast p11 − p10 − p01 + p00 is zero whenever the two factors act additively. A nonzero contrast therefore rules out every additive model, and each p11 splits exactly into p00, the two single-factor differences and the contrast.",
+    "abstract": "Base case. The standard difference-in-differences identity, with a synthetic example where the contrast is 2/5. It says nothing about which real factors interact.",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

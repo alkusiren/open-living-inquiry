@@ -20,7 +20,7 @@
         "path": "OpenLivingInquiry/Dynamics/Population.lean"
       },
       "scope": "ecology",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-001.1",
       "needs_review": false,
       "used_by": [
@@ -31,16 +31,41 @@
       ]
     },
     {
+      "id": "PSR-001",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "In a population of size N that changes each step by (b − d)·N, with a constant birth rate b and loss rate d, the population cannot grow when b ≤ d and strictly shrinks when b < d and N > 0. The change scales in proportion to N.",
+      "summary": "Base case. An elementary fact, kept as the simplest of the persistence models. The model has no density dependence, migration or spatial structure.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.netGrowth_nonpos",
+          "OpenLivingInquiry.Dynamics.netGrowth_neg",
+          "OpenLivingInquiry.Dynamics.linearStep_lt",
+          "OpenLivingInquiry.Dynamics.netGrowth_scale"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/Population.lean"
+      },
+      "scope": "ecology",
+      "supersedes": "PSR-001.1",
+      "status": "formally_proved",
+      "ref": "PSR-001.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-002",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Constant per-capita net growth' is an adequate description of its target domain (ecology).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-001.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-002.1",
       "needs_review": false,
       "facets": [
@@ -70,7 +95,7 @@
         "path": "OpenLivingInquiry/Genetics/WrightFisherTwo.lean"
       },
       "scope": "population_genetics",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-003.1",
       "needs_review": false,
       "used_by": [
@@ -81,16 +106,54 @@
       ]
     },
     {
+      "id": "PSR-003",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "In the neutral Wright–Fisher model with two gene copies and no mutation, a population with one copy of an allele moves to zero, one or two copies with probabilities 1/4, 1/2 and 1/4. The expected count stays at one, with variance 1/2. The only fixation probability from one copy that is consistent with the dynamics is 1/2, and the probability of still having one copy halves every generation.",
+      "summary": "Base case. Textbook population genetics, checked in exact rational arithmetic.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Genetics.step_zero",
+          "OpenLivingInquiry.Genetics.step_two",
+          "OpenLivingInquiry.Genetics.atOne_probability_zero",
+          "OpenLivingInquiry.Genetics.atOne_probability_one",
+          "OpenLivingInquiry.Genetics.atOne_probability_two",
+          "OpenLivingInquiry.Genetics.atOne_one",
+          "OpenLivingInquiry.Genetics.allele_count_martingale_one",
+          "OpenLivingInquiry.Genetics.allele_count_variance_one",
+          "OpenLivingInquiry.Genetics.harmonic_fixation_value",
+          "OpenLivingInquiry.Genetics.survival_initial",
+          "OpenLivingInquiry.Genetics.survival_successor"
+        ],
+        "path": "OpenLivingInquiry/Genetics/WrightFisherTwo.lean"
+      },
+      "scope": "population_genetics",
+      "sources": [
+        {
+          "title": "Ewens, W. J. (2004). Mathematical Population Genetics I: Theoretical Introduction. 2nd ed. Springer",
+          "doi": "10.1007/978-0-387-21822-9"
+        }
+      ],
+      "supersedes": "PSR-003.1",
+      "status": "formally_proved",
+      "ref": "PSR-003.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-004",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Neutral Wright–Fisher, two gene copies' is an adequate description of its target domain (population_genetics).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-003.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-004.1",
       "needs_review": false,
       "facets": [
@@ -114,7 +177,7 @@
         "path": "OpenLivingInquiry/Genetics/WrightFisherEvolution.lean"
       },
       "scope": "population_genetics",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-005.1",
       "needs_review": false,
       "used_by": [
@@ -125,16 +188,48 @@
       ]
     },
     {
+      "id": "PSR-005",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "In the same two-copy model, started with one copy, the probability of still having one copy after n generations is (1/2)^n. Loss and fixation are equally likely, each with probability (1 − (1/2)^n)/2, and the probabilities always sum to one.",
+      "summary": "Base case. Exact distributions at every finite time. The limit (eventual fixation with probability 1/2) is not part of this claim.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Genetics.forward_total",
+          "OpenLivingInquiry.Genetics.after_total",
+          "OpenLivingInquiry.Genetics.after_polymorphic",
+          "OpenLivingInquiry.Genetics.after_symmetric",
+          "OpenLivingInquiry.Genetics.after_fixed"
+        ],
+        "path": "OpenLivingInquiry/Genetics/WrightFisherEvolution.lean"
+      },
+      "scope": "population_genetics",
+      "sources": [
+        {
+          "title": "Ewens, W. J. (2004). Mathematical Population Genetics I: Theoretical Introduction. 2nd ed. Springer",
+          "doi": "10.1007/978-0-387-21822-9"
+        }
+      ],
+      "supersedes": "PSR-005.1",
+      "status": "formally_proved",
+      "ref": "PSR-005.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-006",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Finite-time evolution of the two-copy model' is an adequate description of its target domain (population_genetics).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-005.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-006.1",
       "needs_review": false,
       "facets": [
@@ -158,7 +253,7 @@
         "path": "OpenLivingInquiry/Agency/MultipleObjectives.lean"
       },
       "scope": "multiobjective_decision",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-007.1",
       "needs_review": false,
       "used_by": [
@@ -169,11 +264,36 @@
       ]
     },
     {
+      "id": "PSR-007",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "For a fixed probability distribution over finitely many states, the expected value of the sum of two rewards is the sum of their expected values. This does not carry over to choice: in a two-action example with opposed objectives, the best attainable total is 1, while choosing the best action for each objective separately and adding gives 2.",
+      "summary": "Base case. Linearity of expectation, with the smallest example of why optimizing each objective apart overstates what one action can achieve.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Agency.weightedValue_add",
+          "OpenLivingInquiry.Agency.opposed_objectives",
+          "OpenLivingInquiry.Agency.separate_optima_sum",
+          "OpenLivingInquiry.Agency.joint_optimum",
+          "OpenLivingInquiry.Agency.optimizing_before_aggregation_fails"
+        ],
+        "path": "OpenLivingInquiry/Agency/MultipleObjectives.lean"
+      },
+      "scope": "multiobjective_decision",
+      "supersedes": "PSR-007.1",
+      "status": "formally_proved",
+      "ref": "PSR-007.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-008",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Fixed weighted evaluation and conflicting objectives' is an adequate description of its target domain (multiobjective_decision).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-007.1"
@@ -184,6 +304,7 @@
           "doi": "10.1073/pnas.2221180120"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-008.1",
       "needs_review": false,
       "facets": [
@@ -205,7 +326,7 @@
         "path": "OpenLivingInquiry/Transfer/Deterministic.lean"
       },
       "scope": "scientific_model_transfer",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-009.1",
       "needs_review": false,
       "used_by": [
@@ -216,16 +337,40 @@
       ]
     },
     {
+      "id": "PSR-009",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "If a map between the states of two discrete-time systems commutes with their transition functions, it carries every trajectory of the first system onto the trajectory of the second system from the image state. Any property that the second system's transition preserves then holds along the image of every trajectory of the first system that starts with it.",
+      "summary": "The standard notion of a morphism between dynamical systems. The model-transfer results in this facet are built on it.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.trajectory_transport",
+          "OpenLivingInquiry.Transfer.invariant_pullback",
+          "OpenLivingInquiry.Transfer.doubling_transport"
+        ],
+        "path": "OpenLivingInquiry/Transfer/Deterministic.lean"
+      },
+      "scope": "scientific_model_transfer",
+      "supersedes": "PSR-009.1",
+      "status": "formally_proved",
+      "ref": "PSR-009.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-010",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Transition-preserving maps between discrete-time dynamical systems' is an adequate description of its target domain (scientific_model_transfer).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-009.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-010.1",
       "needs_review": false,
       "facets": [
@@ -249,7 +394,7 @@
         "path": "OpenLivingInquiry/Transfer/FiniteJensen.lean"
       },
       "scope": "expectation_convexity",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-011.1",
       "needs_review": false,
       "used_by": [
@@ -260,16 +405,48 @@
       ]
     },
     {
+      "id": "PSR-011",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "For a distribution putting weight 1/2 on m + δ and 1/2 on m − δ, the Jensen gap of the payoff a·x², the mean payoff minus the payoff at the mean, is exactly a·δ². It is positive when a > 0 and δ ≠ 0, negative when a < 0 and δ ≠ 0, and zero when δ = 0.",
+      "summary": "Base case. The simplest exact instance of Jensen's inequality, used again in PSR-039.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.twoPointGap_formula",
+          "OpenLivingInquiry.Transfer.twoPointGap_nonneg",
+          "OpenLivingInquiry.Transfer.twoPointGap_nonpos",
+          "OpenLivingInquiry.Transfer.twoPointGap_pos",
+          "OpenLivingInquiry.Transfer.twoPointGap_zero"
+        ],
+        "path": "OpenLivingInquiry/Transfer/FiniteJensen.lean"
+      },
+      "scope": "expectation_convexity",
+      "sources": [
+        {
+          "title": "Jensen, J. L. W. V. (1906). Sur les fonctions convexes et les inégalités entre les valeurs moyennes. Acta Mathematica 30, 175–193",
+          "doi": "10.1007/BF02418571"
+        }
+      ],
+      "supersedes": "PSR-011.1",
+      "status": "formally_proved",
+      "ref": "PSR-011.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-012",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Exact Jensen gap for symmetric two-point quadratic payoffs' is an adequate description of its target domain (expectation_convexity).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-011.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-012.1",
       "needs_review": false,
       "facets": [
@@ -294,7 +471,7 @@
         "path": "OpenLivingInquiry/Risk/Adaptation.lean"
       },
       "scope": "adaptive_risk",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-013.1",
       "needs_review": false,
       "used_by": [
@@ -305,16 +482,49 @@
       ]
     },
     {
+      "id": "PSR-013",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "For the dose response x(2 − x), every dose strictly between 0 and 2 helps, every dose above 2 harms, and no dose gives more than 1. A system can therefore survive a dose, such as 3, and come out weaker. When capacity is multiplied by a factor each period, capacity zero stays zero whatever the factor: ruin cannot be undone.",
+      "summary": "A deliberately simple counterexample to the idea that any stress one survives makes one stronger. The response curve is chosen, not fitted to data.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Risk.hormeticResponse_pos",
+          "OpenLivingInquiry.Risk.hormeticResponse_neg",
+          "OpenLivingInquiry.Risk.surviving_need_not_strengthen",
+          "OpenLivingInquiry.Risk.hormeticResponse_le_one",
+          "OpenLivingInquiry.Risk.ruin_absorbing",
+          "OpenLivingInquiry.Risk.positive_factor_no_recovery"
+        ],
+        "path": "OpenLivingInquiry/Risk/Adaptation.lean"
+      },
+      "scope": "adaptive_risk",
+      "sources": [
+        {
+          "title": "Calabrese, E. J. and Baldwin, L. A. (2003). Hormesis: the dose-response revolution. Annual Review of Pharmacology and Toxicology 43, 175–197",
+          "doi": "10.1146/annurev.pharmtox.43.100901.140223"
+        }
+      ],
+      "supersedes": "PSR-013.1",
+      "status": "formally_proved",
+      "ref": "PSR-013.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-014",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Stylized nonmonotone dose response and absorbing ruin' is an adequate description of its target domain (adaptive_risk).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-013.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-014.1",
       "needs_review": false,
       "facets": [
@@ -337,7 +547,7 @@
         "path": "OpenLivingInquiry/Transfer/ModeDecomposition.lean"
       },
       "scope": "model_transfer_and_linear_modes",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-015.1",
       "needs_review": false,
       "used_by": [
@@ -348,16 +558,41 @@
       ]
     },
     {
+      "id": "PSR-015",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "In the linear system (x, y) ↦ (a·x + b·y, b·x + a·y), the sum x + y evolves on its own with gain a + b, and the difference x − y with gain a − b, for any number of steps. With a = 3/4 and b = 1/2, the sum grows by a factor of 5/4 each step while the difference shrinks by a factor of 1/4.",
+      "summary": "Base case. Two coupled units split into a common mode and a difference mode, written as morphisms of the kind in PSR-009.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.symmetric_mode_trajectory",
+          "OpenLivingInquiry.Transfer.antisymmetric_mode_trajectory",
+          "OpenLivingInquiry.Transfer.candidate_symmetric_gain",
+          "OpenLivingInquiry.Transfer.candidate_antisymmetric_gain"
+        ],
+        "path": "OpenLivingInquiry/Transfer/ModeDecomposition.lean"
+      },
+      "scope": "model_transfer_and_linear_modes",
+      "supersedes": "PSR-015.1",
+      "status": "formally_proved",
+      "ref": "PSR-015.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-016",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' is an adequate description of its target domain (model_transfer_and_linear_modes).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-015.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-016.1",
       "needs_review": false,
       "facets": [
@@ -380,7 +615,7 @@
         "path": "OpenLivingInquiry/Institutions/Complementarity.lean"
       },
       "scope": "institutional_complementarity",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-017.1",
       "needs_review": false,
       "used_by": [
@@ -391,16 +626,41 @@
       ]
     },
     {
+      "id": "PSR-017",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "For the four outcomes of a two-by-two design, the interaction contrast p11 − p10 − p01 + p00 is zero whenever the two factors act additively. A nonzero contrast therefore rules out every additive model, and each p11 splits exactly into p00, the two single-factor differences and the contrast.",
+      "summary": "Base case. The standard difference-in-differences identity, with a synthetic example where the contrast is 2/5. It says nothing about which real factors interact.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Institutions.zero_contrast_of_additive",
+          "OpenLivingInquiry.Institutions.nonzero_contrast_rules_out_additive",
+          "OpenLivingInquiry.Institutions.full_value_decomposition",
+          "OpenLivingInquiry.Institutions.synthetic_positive_contrast"
+        ],
+        "path": "OpenLivingInquiry/Institutions/Complementarity.lean"
+      },
+      "scope": "institutional_complementarity",
+      "supersedes": "PSR-017.1",
+      "status": "formally_proved",
+      "ref": "PSR-017.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-018",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Exact additive-model refutation using a two-factor institutional contrast' is an adequate description of its target domain (institutional_complementarity).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-017.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-018.1",
       "needs_review": false,
       "facets": [
@@ -423,7 +683,7 @@
         "path": "OpenLivingInquiry/Transfer/FiniteStochastic.lean"
       },
       "scope": "finite_stochastic_model_transfer",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-019.1",
       "needs_review": false,
       "used_by": [
@@ -434,16 +694,46 @@
       ]
     },
     {
+      "id": "PSR-019",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Let a map send the states of one finite Markov chain onto the states of another. Suppose that, for every state x and every target state b, the probability of moving from x into the states mapped to b equals the second chain's probability of moving from the image of x to b. Then the image of the first chain's distribution at any time equals the second chain's distribution at that time, started from the image.",
+      "summary": "Lumpability of Markov chains in the sense of Kemeny and Snell, in exact rational arithmetic. The tool used to check that a smaller model reproduces a larger one exactly.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.row_stochastic_trajectory_transport",
+          "OpenLivingInquiry.Transfer.finite_stochastic_trajectory_transport",
+          "OpenLivingInquiry.Transfer.pushforward_id",
+          "OpenLivingInquiry.Transfer.finite_stochastic_identity_transport"
+        ],
+        "path": "OpenLivingInquiry/Transfer/FiniteStochastic.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "sources": [
+        {
+          "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
+        }
+      ],
+      "supersedes": "PSR-019.1",
+      "status": "formally_proved",
+      "ref": "PSR-019.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-020",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Finite Markov-kernel lumpability and exact rational distribution transport' is an adequate description of its target domain (finite_stochastic_model_transfer).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-019.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-020.1",
       "needs_review": false,
       "facets": [
@@ -464,7 +754,7 @@
         "path": "OpenLivingInquiry/Transfer/FiniteStochasticCertificate.lean"
       },
       "scope": "finite_stochastic_model_transfer",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-021.1",
       "needs_review": false,
       "used_by": [
@@ -475,16 +765,44 @@
       ]
     },
     {
+      "id": "PSR-021",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "For a specific four-state Markov chain, merging its states into two gives a lumpable reduction: the two-state chain reproduces the merged distribution of the four-state chain at every time. A second, wrongly specified two-state chain fails the condition, and Lean names the entry where it fails.",
+      "summary": "A certificate generated by a script from the registry. It shows the method end to end, including the rejection of a wrong reduction.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.Certificate.valid_four_to_two",
+          "OpenLivingInquiry.Transfer.Certificate.invalid_macro_counterexample"
+        ],
+        "path": "OpenLivingInquiry/Transfer/FiniteStochasticCertificate.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "sources": [
+        {
+          "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
+        }
+      ],
+      "supersedes": "PSR-021.1",
+      "status": "formally_proved",
+      "ref": "PSR-021.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-022",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Generated 4-state to 2-state Markov lumpability certificate and invalid comparator' is an adequate description of its target domain (finite_stochastic_model_transfer).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-021.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-022.1",
       "needs_review": false,
       "facets": [
@@ -506,7 +824,7 @@
         "path": "OpenLivingInquiry/Transfer/StochasticComposition.lean"
       },
       "scope": "finite_stochastic_model_transfer",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-023.1",
       "needs_review": false,
       "used_by": [
@@ -517,16 +835,45 @@
       ]
     },
     {
+      "id": "PSR-023",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "If one map carries a first finite Markov chain onto a second in the sense of PSR-019, and another map carries the second onto a third, the composite map carries the first chain onto the third, for every starting distribution and every number of steps, with no new proof about the dynamics.",
+      "summary": "Base case. Reductions compose, so a chain of verified reductions needs no fresh proof.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.finite_stochastic_composed_transport",
+          "OpenLivingInquiry.Transfer.row_stochastic_composed_transport",
+          "OpenLivingInquiry.Transfer.pushforward_comp"
+        ],
+        "path": "OpenLivingInquiry/Transfer/StochasticComposition.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "sources": [
+        {
+          "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
+        }
+      ],
+      "supersedes": "PSR-023.1",
+      "status": "formally_proved",
+      "ref": "PSR-023.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-024",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Compositional distribution transport for two verified Markov model morphisms' is an adequate description of its target domain (finite_stochastic_model_transfer).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-023.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-024.1",
       "needs_review": false,
       "facets": [
@@ -552,7 +899,7 @@
         "path": "OpenLivingInquiry/Transfer/FiniteStochasticCases.lean"
       },
       "scope": "finite_stochastic_model_transfer",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-025.1",
       "needs_review": false,
       "used_by": [
@@ -563,16 +910,49 @@
       ]
     },
     {
+      "id": "PSR-025",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Of seven generated cases of finite Markov chains with rational weights, five reductions are lumpable and reproduce the reduced dynamics exactly at every time, including a reduction from eight states to four and one from eight states to two. The two wrongly specified reductions are rejected.",
+      "summary": "The registry-to-proof pipeline of PSR-021 run on several cases. The Lean file is generated; Lean, not the generating script, decides each case.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.Cases.Case0.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case1.counterexample",
+          "OpenLivingInquiry.Transfer.Cases.Case2.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case3.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case4.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case5.transport",
+          "OpenLivingInquiry.Transfer.Cases.Case6.counterexample"
+        ],
+        "path": "OpenLivingInquiry/Transfer/FiniteStochasticCases.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "sources": [
+        {
+          "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
+        }
+      ],
+      "supersedes": "PSR-025.1",
+      "status": "formally_proved",
+      "ref": "PSR-025.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-026",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Generated rational Markov certificates including the nontrivial eight-to-two quotient' is an adequate description of its target domain (finite_stochastic_model_transfer).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-025.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-026.1",
       "needs_review": false,
       "facets": [
@@ -596,7 +976,7 @@
         "path": "OpenLivingInquiry/Transfer/EightFourTwo.lean"
       },
       "scope": "finite_stochastic_model_transfer",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-027.1",
       "needs_review": false,
       "used_by": [
@@ -607,16 +987,47 @@
       ]
     },
     {
+      "id": "PSR-027",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "For an eight-state Markov chain made of two separate copies of a four-state chain, reducing directly to two states and reducing first to four and then to two give the same map and the same distributions at every time. Each route is proved separately, and the two are shown to agree.",
+      "summary": "Two independent proofs of one reduction, as a check that the composition result PSR-023 and the direct certificate PSR-025 do not disagree.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.eight_four_two_state_map",
+          "OpenLivingInquiry.Transfer.eight_four_two_pushforward_agreement",
+          "OpenLivingInquiry.Transfer.eight_four_two_composed_map",
+          "OpenLivingInquiry.Transfer.eight_four_two_transport_by_composition",
+          "OpenLivingInquiry.Transfer.eight_four_two_transport_direct"
+        ],
+        "path": "OpenLivingInquiry/Transfer/EightFourTwo.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "sources": [
+        {
+          "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
+        }
+      ],
+      "supersedes": "PSR-027.1",
+      "status": "formally_proved",
+      "ref": "PSR-027.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-028",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Certified nontrivial 8→4→2 Markov model transfer and independent direct check' is an adequate description of its target domain (finite_stochastic_model_transfer).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-027.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-028.1",
       "needs_review": false,
       "facets": [
@@ -658,7 +1069,7 @@
         "path": "OpenLivingInquiry/Transfer/MathlibStochastic.lean"
       },
       "scope": "finite_stochastic_model_transfer",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-029.1",
       "needs_review": false,
       "used_by": [
@@ -669,16 +1080,65 @@
       ]
     },
     {
+      "id": "PSR-029",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "The exact rational Markov chains of this facet coincide with the row-stochastic matrices, probability mass functions and Markov kernels of Lean's mathematics library (Mathlib). The translations lose nothing, evolution is vector-matrix multiplication and preserves total probability, and the lumpability condition of PSR-019 is equivalent to its statements in those three languages. The eight-to-four, four-to-two and eight-to-two reductions hold there too, and the wrong reduction fails.",
+      "summary": "Interoperability, not new mathematics. It lets the certificates above be read in Mathlib's standard probability language.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.MathlibBridge.from_to_rowMatrix",
+          "OpenLivingInquiry.Transfer.MathlibBridge.to_from_rowMatrix",
+          "OpenLivingInquiry.Transfer.MathlibBridge.evolve_eq_vecMul",
+          "OpenLivingInquiry.Transfer.MathlibBridge.evolve_nonnegative",
+          "OpenLivingInquiry.Transfer.MathlibBridge.evolve_normalized",
+          "OpenLivingInquiry.Transfer.MathlibBridge.compose_weight",
+          "OpenLivingInquiry.Transfer.MathlibBridge.evolve_compose",
+          "OpenLivingInquiry.Transfer.MathlibBridge.embed_sum",
+          "OpenLivingInquiry.Transfer.MathlibBridge.embed_eq_iff",
+          "OpenLivingInquiry.Transfer.MathlibBridge.embed_mul",
+          "OpenLivingInquiry.Transfer.MathlibBridge.rowPMF_apply",
+          "OpenLivingInquiry.Transfer.MathlibBridge.rowPMF_map_apply",
+          "OpenLivingInquiry.Transfer.MathlibBridge.row_lumpability_iff_pmf",
+          "OpenLivingInquiry.Transfer.MathlibBridge.rowPMF_compose",
+          "OpenLivingInquiry.Transfer.MathlibBridge.kernel_singleton",
+          "OpenLivingInquiry.Transfer.MathlibBridge.row_lumpability_iff_kernel",
+          "OpenLivingInquiry.Transfer.MathlibBridge.certified_kernel_commute",
+          "OpenLivingInquiry.Transfer.MathlibBridge.kernel_compose",
+          "OpenLivingInquiry.Transfer.MathlibBridge.eight_four_pmf",
+          "OpenLivingInquiry.Transfer.MathlibBridge.four_two_pmf",
+          "OpenLivingInquiry.Transfer.MathlibBridge.eight_two_pmf",
+          "OpenLivingInquiry.Transfer.MathlibBridge.eight_four_two_pmf_map_comp",
+          "OpenLivingInquiry.Transfer.MathlibBridge.eight_identity_two_pmf_counterexample"
+        ],
+        "path": "OpenLivingInquiry/Transfer/MathlibStochastic.lean"
+      },
+      "scope": "finite_stochastic_model_transfer",
+      "sources": [
+        {
+          "title": "Kemeny, J. G. and Snell, J. L. (1960). Finite Markov Chains. Van Nostrand"
+        }
+      ],
+      "supersedes": "PSR-029.1",
+      "status": "formally_proved",
+      "ref": "PSR-029.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-030",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' is an adequate description of its target domain (finite_stochastic_model_transfer).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-029.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-030.1",
       "needs_review": false,
       "facets": [
@@ -713,7 +1173,7 @@
         "path": "OpenLivingInquiry/Dynamics/GenerativeMemory.lean"
       },
       "scope": "resource_bounded_derivability",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-031.1",
       "needs_review": false,
       "used_by": [
@@ -724,16 +1184,53 @@
       ]
     },
     {
+      "id": "PSR-031",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Adding a stored shortcut from u to v to a set of rules, where v was already derivable from u, does not change what can eventually be reached. Under a fixed limit on the number of rule applications it can only enlarge what is reachable, and sometimes strictly: in the chain 0 → 1 → 2 → …, a shortcut from 0 to k (k ≥ 2) makes k + 1 reachable in two steps, while without it two steps reach only 0, 1 and 2.",
+      "summary": "Caching a derived result is familiar from computing. This states it as an exact theorem about reachability: conservative without a budget, strictly useful with one. PSR-033 and PSR-035 use it.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.clock_forget",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.clock_exists",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.unbounded_iff_some_budget",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.budget_rule_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.budget_amount_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.cached_extends",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.cached_conservative",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.cached_budget_subset",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.clock_potential_bound",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.budget_potential_bound",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.chain_clock",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.chain_derived",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.chain_budget_iff",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.cached_downstream_two",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.strict_budget_expansion",
+          "OpenLivingInquiry.Dynamics.GenerativeMemory.generative_memory_witness"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/GenerativeMemory.lean"
+      },
+      "scope": "resource_bounded_derivability",
+      "supersedes": "PSR-031.1",
+      "status": "formally_proved",
+      "ref": "PSR-031.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-032",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Conservative cached derivations can strictly enlarge bounded reachability' is an adequate description of its target domain (resource_bounded_derivability).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-031.1"
       ],
       "sources": [],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-032.1",
       "needs_review": false,
       "facets": [
@@ -764,7 +1261,7 @@
         "path": "OpenLivingInquiry/Dynamics/TemporalSelection.lean"
       },
       "scope": "temporal_selection_under_partial_identification",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-033.1",
       "needs_review": false,
       "used_by": [
@@ -775,11 +1272,49 @@
       ]
     },
     {
+      "id": "PSR-033",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Suppose a share a of projects has succeeded by a deadline and the rest are unresolved. The eventual success rate is then known only to lie between a and 1, and the same early record is consistent with extension being a loss or a gain. If extending an unresolved project costs c, with success worth 1, then extending each with probability 1 − c minimizes the worst-case regret, which is c(1 − c)(1 − a). No other extension rate does better against every possible late outcome.",
+      "summary": "Minimax regret applied to a stylized deadline decision, solved exactly. Stored derivations (PSR-031) can change which projects get credit before the deadline.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.TemporalSelection.eventual_identified_interval",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.same_early_opposite_gain",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.regret_no_late",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.regret_all_late",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.regret_le_worst",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.worst_attained",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.minimax_lower",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.worst_at_optimum",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.temporal_minimax",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.throughput_threshold",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.throughput_fixture",
+          "OpenLivingInquiry.Dynamics.TemporalSelection.memory_changes_deadline_credit"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/TemporalSelection.lean"
+      },
+      "scope": "temporal_selection_under_partial_identification",
+      "sources": [
+        {
+          "title": "Savage, L. J. (1951). The theory of statistical decision. Journal of the American Statistical Association 46, 55–67",
+          "doi": "10.2307/2280094"
+        }
+      ],
+      "supersedes": "PSR-033.1",
+      "status": "formally_proved",
+      "ref": "PSR-033.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-034",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Sharp deadline identification and minimax regret of extending unresolved projects' is an adequate description of its target domain (temporal_selection_under_partial_identification).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-033.1"
@@ -798,6 +1333,7 @@
           "doi": "10.1145/3097983.3098066"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-034.1",
       "needs_review": false,
       "facets": [
@@ -837,7 +1373,7 @@
         "path": "OpenLivingInquiry/Dynamics/OrganizationalRuin.lean"
       },
       "scope": "organizational_identity_and_ruin",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-035.1",
       "needs_review": false,
       "used_by": [
@@ -848,11 +1384,62 @@
       ]
     },
     {
+      "id": "PSR-035",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "For any transition relation and any independently specified target set F, the states from which no finite admissible path reaches F form the largest forward-invariant set disjoint from F. Enlarging F or the relation can only shrink this set of irreversible loss. Adding a shortcut that the relation already implies leaves it unchanged when time is unbounded, but can strictly shrink it under a deadline.",
+      "summary": "Exact model-relative reachable-target complement, absorption and greatest invariant subset, monotonicity and a resource-bounded conservative-memory witness; synthetic token/type distinction. Not a proof of Spinoza's ontology, general biological death criterion, or empirical claim.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.form_subset_recoverable",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_not_form",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.state_classification",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_absorbing_path",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_forward_invariant",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.invariant_path",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.invariant_exclusion_subset_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_greatest",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_antitone_target",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_antitone_relation",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.conservative_cache_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.deadline_recoverable_iff",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.deadline_ruin_absorbing",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.larger_deadline_shrinks_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.cache_shrinks_deadline_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.memory_changes_deadline_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.dormant_is_interruption",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.lost_lineage_invariant",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.lost_lineage_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.lost_token_but_recoverable_type",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.rebuilt_type_not_token"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/OrganizationalRuin.lean"
+      },
+      "scope": "organizational_identity_and_ruin",
+      "supersedes": "PSR-035.1",
+      "sources": [
+        {
+          "title": "Aubin, Bayen and Saint-Pierre (2011), Viability Theory",
+          "doi": "10.1007/978-3-642-16684-6"
+        },
+        {
+          "title": "Montévil and Mossio (2020), The Identity of Organisms in Scientific Practice",
+          "doi": "10.3389/fphys.2020.00611"
+        }
+      ],
+      "status": "formally_proved",
+      "ref": "PSR-035.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-036",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Organizational ruin as irreversible loss of target recoverability' is an adequate description of its target domain (organizational_identity_and_ruin).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-035.1"
@@ -871,6 +1458,7 @@
           "doi": "10.3389/fphys.2020.00611"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-036.1",
       "needs_review": false,
       "facets": [
@@ -915,7 +1503,7 @@
         "path": "OpenLivingInquiry/Dynamics/InformedViability.lean"
       },
       "scope": "information_dependent_robust_viability",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-037.1",
       "needs_review": false,
       "used_by": [
@@ -926,11 +1514,63 @@
       ]
     },
     {
+      "id": "PSR-037",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "In a controlled system where a disturbance acts after each decision and the controller sees some signal of it, the set of states that can be kept in a target set F forever, and the set from which a return to F can be guaranteed, both grow when the signal becomes more informative, although the physically possible transitions do not change. The first is contained in F, F in the second, and the second in the set from which F can be reached at all. In a four-state example, seeing the disturbance turns an empty set of keepable states into a nonempty one.",
+      "summary": "Viability kernels and capture basins under partial observation, built on Mathlib's fixed points. The result separates what is physically possible from what can be guaranteed with the information at hand.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.InformedViability.policyPre_mono",
+          "OpenLivingInquiry.Dynamics.InformedViability.policyPre_iff_classes",
+          "OpenLivingInquiry.Dynamics.InformedViability.pre_refinement",
+          "OpenLivingInquiry.Dynamics.InformedViability.return_iff",
+          "OpenLivingInquiry.Dynamics.InformedViability.keep_iff",
+          "OpenLivingInquiry.Dynamics.InformedViability.form_subset_return",
+          "OpenLivingInquiry.Dynamics.InformedViability.keep_subset_form",
+          "OpenLivingInquiry.Dynamics.InformedViability.keep_greatest",
+          "OpenLivingInquiry.Dynamics.InformedViability.kernel_feedback",
+          "OpenLivingInquiry.Dynamics.InformedViability.return_subset_possible",
+          "OpenLivingInquiry.Dynamics.InformedViability.persistence_sandwich",
+          "OpenLivingInquiry.Dynamics.InformedViability.outside_return_avoidance",
+          "OpenLivingInquiry.Dynamics.InformedViability.return_refinement",
+          "OpenLivingInquiry.Dynamics.InformedViability.keep_refinement",
+          "OpenLivingInquiry.Dynamics.InformedViability.return_target_mono",
+          "OpenLivingInquiry.Dynamics.InformedViability.persistent_recovery_subset",
+          "OpenLivingInquiry.Dynamics.InformedViability.hidden_can_fail",
+          "OpenLivingInquiry.Dynamics.InformedViability.hidden_return_exact",
+          "OpenLivingInquiry.Dynamics.InformedViability.hidden_keep_empty",
+          "OpenLivingInquiry.Dynamics.InformedViability.visible_keep_exact",
+          "OpenLivingInquiry.Dynamics.InformedViability.impaired_possible",
+          "OpenLivingInquiry.Dynamics.InformedViability.impaired_hidden_not_guaranteed",
+          "OpenLivingInquiry.Dynamics.InformedViability.impaired_visible_persistent_recovery",
+          "OpenLivingInquiry.Dynamics.InformedViability.failed_strict_ruin",
+          "OpenLivingInquiry.Dynamics.InformedViability.terminal_current_form_but_next_ruin",
+          "OpenLivingInquiry.Dynamics.InformedViability.information_changes_persistence"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/InformedViability.lean"
+      },
+      "scope": "information_dependent_robust_viability",
+      "sources": [
+        {
+          "title": "Aubin, J.-P., Bayen, A. M. and Saint-Pierre, P. (2011). Viability Theory: New Directions. Springer",
+          "doi": "10.1007/978-3-642-16684-6"
+        }
+      ],
+      "supersedes": "PSR-037.1",
+      "status": "formally_proved",
+      "ref": "PSR-037.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-038",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' is an adequate description of its target domain (information_dependent_robust_viability).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-037.1"
@@ -949,6 +1589,7 @@
           "doi": "10.1007/s10107-023-02049-w"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-038.1",
       "needs_review": false,
       "facets": [
@@ -1010,7 +1651,7 @@
         "path": "OpenLivingInquiry/Dynamics/ProtectedAdaptation.lean"
       },
       "scope": "resource_bounded_adaptive_capacity",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-039.1",
       "needs_review": false,
       "used_by": [
@@ -1021,11 +1662,160 @@
       ]
     },
     {
+      "id": "PSR-039",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Let capacity keep a fraction r each period and gain b·x² from a dose x. Spreading the dose symmetrically around its mean raises next capacity by b·δ², as Jensen's inequality predicts. Yet alternating rest with a double dose leaves a low point above the steady level only when r > 1/3. In a finite example with shocks, two periodic schedules with the same total dose both keep the system safe, while constant dosing and no dosing both end in ruin. If the order of rest and dose within each two-period block is random, exactly n + 1 of the 2^n block orders survive n blocks.",
+      "summary": "The gain from varied stress predicted by convexity does not settle whether a system persists. Timing and order decide it. Extends PSR-011 and PSR-013.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.next_capacity_gap",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.cycle_balance",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.cycle_mean_double",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.cycle_floor_gain_iff",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.steady_floor_threshold",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.positive_gap_but_decline",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.dose_zero",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.dose_two",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.shock_five",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.shock_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.dose_square_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.late_rest",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.late_pulse",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.late_cycle_kernel",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.early_pulse",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.early_rest",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.early_cycle_kernel",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.both_periodic_orders_safe_at_start",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.none_is_ruin",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.run_none",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.constant_dose_failure",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.no_dose_failure",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.high_bounded",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.step_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.run_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.rest_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.below_shock_fails",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.two_rests_failure",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_cost",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.paired_none",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.paired_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.bad_pair",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.count_none",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.survival_count_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.survival_fraction_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.high_survival_fraction_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_late_high",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_early_live",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_late_from_early_fails",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_count_none",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_count_early",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_count_high",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.exact_block_survival_fraction"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/ProtectedAdaptation.lean"
+      },
+      "scope": "resource_bounded_adaptive_capacity",
+      "sources": [
+        {
+          "title": "Jensen, J. L. W. V. (1906). Sur les fonctions convexes et les inégalités entre les valeurs moyennes. Acta Mathematica 30, 175–193",
+          "doi": "10.1007/BF02418571"
+        },
+        {
+          "title": "Aubin, J.-P., Bayen, A. M. and Saint-Pierre, P. (2011). Viability Theory: New Directions. Springer",
+          "doi": "10.1007/978-3-642-16684-6"
+        }
+      ],
+      "supersedes": "PSR-039.1",
+      "status": "superseded",
+      "ref": "PSR-039.2",
+      "needs_review": false,
+      "used_by": [
+        "PSR-050.1"
+      ],
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-039",
+      "version": 3,
+      "class": "formal_theorem",
+      "statement": "Let capacity keep a fraction r of itself each period, 0 < r < 1, and gain b·x² from a dose x. Spreading the dose symmetrically around its mean raises next capacity by b·δ², as Jensen's inequality predicts. Yet alternating rest with a double dose leaves a low point above the steady level only when r > 1/3. In a finite example with r = 1/2, doses 0, 3 or 6, a dose stock of six refilled every second period, shocks of at most 5, and ruin whenever a dose or a shock exceeds current capacity: from capacity 12, both two-period schedules, rest then dose 6 and dose 6 then rest, stay safe against every sequence of allowed shocks. If the largest shock, 5, arrives every period, constant dosing at 3 is ruined within five periods and no dosing within three; and if the order within each two-period block is chosen afresh, exactly n + 1 of the 2^n orders survive n blocks.",
+      "summary": "The gain from varied stress predicted by convexity does not settle whether a system persists. Timing and order decide it. The finite example's failures and the n + 1 count hold under the largest shock every period; the periodic schedules are safe against all shocks. Extends PSR-011 and PSR-013; PSR-050 generalizes the threshold to longer periods.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.next_capacity_gap",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.cycle_balance",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.cycle_mean_double",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.cycle_floor_gain_iff",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.steady_floor_threshold",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.positive_gap_but_decline",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.dose_zero",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.dose_two",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.shock_five",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.shock_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.dose_square_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.late_rest",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.late_pulse",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.late_cycle_kernel",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.early_pulse",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.early_rest",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.early_cycle_kernel",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.both_periodic_orders_safe_at_start",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.none_is_ruin",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.run_none",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.constant_dose_failure",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.no_dose_failure",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.high_bounded",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.step_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.run_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.rest_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.below_shock_fails",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.two_rests_failure",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_cost",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.paired_none",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.paired_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.bad_pair",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.count_none",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.survival_count_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.survival_fraction_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.high_survival_fraction_bound",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_late_high",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_early_live",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_late_from_early_fails",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_count_none",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_count_early",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.block_count_high",
+          "OpenLivingInquiry.Dynamics.ProtectedAdaptation.exact_block_survival_fraction"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/ProtectedAdaptation.lean"
+      },
+      "scope": "resource_bounded_adaptive_capacity",
+      "sources": [
+        {
+          "title": "Jensen, J. L. W. V. (1906). Sur les fonctions convexes et les inégalités entre les valeurs moyennes. Acta Mathematica 30, 175–193",
+          "doi": "10.1007/BF02418571"
+        },
+        {
+          "title": "Aubin, J.-P., Bayen, A. M. and Saint-Pierre, P. (2011). Viability Theory: New Directions. Springer",
+          "doi": "10.1007/978-3-642-16684-6"
+        }
+      ],
+      "supersedes": "PSR-039.2",
+      "status": "formally_proved",
+      "ref": "PSR-039.3",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-040",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' is an adequate description of its target domain (resource_bounded_adaptive_capacity).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-039.1"
@@ -1044,6 +1834,7 @@
           "doi": "10.1007/978-3-642-16684-6"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-040.1",
       "needs_review": false,
       "facets": [
@@ -1077,7 +1868,7 @@
         "path": "OpenLivingInquiry/Dynamics/RenewalViability.lean"
       },
       "scope": "bounded_recurrent_viability",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-041.1",
       "needs_review": false,
       "used_by": [
@@ -1088,11 +1879,52 @@
       ]
     },
     {
+      "id": "PSR-041",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Require a controlled system to stay in a set F and to visit a readiness set G at least once every L steps. The states from which this can be guaranteed lie inside the ordinary viability kernel of F, the set grows with L and with better information, and on every guaranteed path each window of L steps contains a visit to G. A region the system cannot leave and that misses G rules renewal out entirely. In a two-mode example, a state can be in G and stay safe forever, yet never return to G: being ready now is not the same as being able to become ready again.",
+      "summary": "Bounded recurrence reduced to safety by adding a clock, with the gap between current and renewable readiness shown by example. Builds on PSR-037.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.RenewalViability.ageStep_fst",
+          "OpenLivingInquiry.Dynamics.RenewalViability.ageStep_hit",
+          "OpenLivingInquiry.Dynamics.RenewalViability.ageStep_miss",
+          "OpenLivingInquiry.Dynamics.RenewalViability.recurrent_bounds",
+          "OpenLivingInquiry.Dynamics.RenewalViability.recurrent_implies_keep",
+          "OpenLivingInquiry.Dynamics.RenewalViability.gap_mono",
+          "OpenLivingInquiry.Dynamics.RenewalViability.recurrent_refinement",
+          "OpenLivingInquiry.Dynamics.RenewalViability.age_after_misses",
+          "OpenLivingInquiry.Dynamics.RenewalViability.every_window_hits",
+          "OpenLivingInquiry.Dynamics.RenewalViability.trapped_no_recurrence",
+          "OpenLivingInquiry.Dynamics.RenewalViability.passive_all_safe",
+          "OpenLivingInquiry.Dynamics.RenewalViability.dull_cannot_renew",
+          "OpenLivingInquiry.Dynamics.RenewalViability.ready_but_renewal_lost",
+          "OpenLivingInquiry.Dynamics.RenewalViability.AdaptationBridge.protected_cycle_recurrent",
+          "OpenLivingInquiry.Dynamics.RenewalViability.AdaptationBridge.protected_high_recurrent"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/RenewalViability.lean"
+      },
+      "scope": "bounded_recurrent_viability",
+      "sources": [
+        {
+          "title": "Aubin, J.-P., Bayen, A. M. and Saint-Pierre, P. (2011). Viability Theory: New Directions. Springer",
+          "doi": "10.1007/978-3-642-16684-6"
+        }
+      ],
+      "supersedes": "PSR-041.1",
+      "status": "formally_proved",
+      "ref": "PSR-041.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-042",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Safe bounded recurrence and the separation of current readiness from renewable readiness' is an adequate description of its target domain (bounded_recurrent_viability).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-041.1"
@@ -1107,6 +1939,7 @@
           "doi": "10.1007/978-3-642-16684-6"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-042.1",
       "needs_review": false,
       "facets": [
@@ -1144,7 +1977,7 @@
         "path": "OpenLivingInquiry/Dynamics/MechanismRegeneration.lean"
       },
       "scope": "mechanism_regeneration_and_blocking_sets",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-043.1",
       "needs_review": false,
       "used_by": [
@@ -1155,11 +1988,71 @@
       ]
     },
     {
+      "id": "PSR-043",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "In a finite production model whose recipes add a missing mechanism once all of the recipe's inputs are present and consume nothing, full restoration from an availability state is possible exactly when no blocked set lies wholly among the missing mechanisms, where a blocked set is a nonempty set every recipe for whose members needs a member of the set. Every loss of at most k mechanisms is repairable within L serial steps exactly when L is at least min(k, |M|) and every blocked set has more than k members, and the pairwise dependency graph does not determine this.",
+      "summary": "Exact full-restoration criterion in a finite nonconsuming production model, target-relative ruin equivalence, exact serial-step count and robust fault-budget criterion, with a counterexample to pairwise graph sufficiency. Not full Petri-net, RAF, endogenous rule evolution, or empirical self-renewal theory.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.blocked_invariant",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.blocked_no_path",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.next_production",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.full_recovery_of_no_blocked",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.full_recovery_iff",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.ruin_iff_blocked",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.production_card",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.repair_clock_card",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.repair_budget_iff",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.complement_complement",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.complement_card",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.robust_iff",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.same_pairwise_dependencies",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.or_blocked_iff",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.or_robust_two",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.and_two_blocked",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.and_robust_one",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.and_not_robust_two",
+          "OpenLivingInquiry.Dynamics.MechanismRegeneration.graph_does_not_determine_regeneration"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/MechanismRegeneration.lean"
+      },
+      "scope": "mechanism_regeneration_and_blocking_sets",
+      "supersedes": "PSR-043.1",
+      "sources": [
+        {
+          "title": "Hou, Y. and Barkaoui, K. (2017). Deadlock analysis and control based on Petri nets: a siphon approach review. Advances in Mechanical Engineering 9",
+          "doi": "10.1177/1687814017693542"
+        },
+        {
+          "title": "Angeli, De Leenheer and Sontag (2007), A Petri net approach to the study of persistence in chemical reaction networks",
+          "doi": "10.1016/j.mbs.2007.07.003"
+        },
+        {
+          "title": "Van Gelder, Ross and Schlipf (1991), The well-founded semantics for general logic programs (unfounded sets)",
+          "doi": "10.1145/116825.116838"
+        },
+        {
+          "title": "Hordijk and Steel (2004), Detecting autocatalytic, self-sustaining sets in chemical reaction systems",
+          "doi": "10.1016/j.jtbi.2003.11.020"
+        }
+      ],
+      "status": "formally_proved",
+      "ref": "PSR-043.2",
+      "needs_review": false,
+      "used_by": [
+        "PSR-049.1"
+      ],
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-044",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Exact regeneration failure and finite serial repair budget for conjunctive prerequisites' is an adequate description of its target domain (mechanism_regeneration_and_blocking_sets).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-043.1"
@@ -1174,10 +2067,11 @@
           "doi": "10.1186/s13322-014-0006-2"
         },
         {
-          "title": "Deadlock analysis and control based on Petri nets: A siphon approach review",
+          "title": "Hou, Y. and Barkaoui, K. (2017). Deadlock analysis and control based on Petri nets: a siphon approach review. Advances in Mechanical Engineering 9",
           "doi": "10.1177/1687814017693542"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-044.1",
       "needs_review": false,
       "facets": [
@@ -1205,7 +2099,7 @@
         "path": "OpenLivingInquiry/Dynamics/GenerativeRenewal.lean"
       },
       "scope": "joint_generative_renewal",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-045.1",
       "needs_review": false,
       "used_by": [
@@ -1216,11 +2110,50 @@
       ]
     },
     {
+      "id": "PSR-045",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Given several kinds of request, each with its own monotone rule for which states can answer it, there is a largest region inside F from which every request can be answered by a response that ends in the same region. It lies inside the region that would serve each request alone, can be found by repeated checking as a greatest fixed point, and for a single kind of request is the ordinary viability kernel of PSR-037.",
+      "summary": "A thin layer over the Knaster–Tarski fixed-point theorem in Mathlib, joining several viability requirements into one.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_iff",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_greatest",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_subset_form",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.single_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.kernel_subset_single",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.recheck_eq",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.within_mono",
+          "OpenLivingInquiry.Dynamics.GenerativeRenewal.keep_eq_kernel"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/GenerativeRenewal.lean"
+      },
+      "scope": "joint_generative_renewal",
+      "sources": [
+        {
+          "title": "Tarski, A. (1955). A lattice-theoretical fixpoint theorem and its applications. Pacific Journal of Mathematics 5, 285–309",
+          "doi": "10.2140/pjm.1955.5.285"
+        },
+        {
+          "title": "Aubin, J.-P., Bayen, A. M. and Saint-Pierre, P. (2011). Viability Theory: New Directions. Springer",
+          "doi": "10.1007/978-3-642-16684-6"
+        }
+      ],
+      "supersedes": "PSR-045.1",
+      "status": "formally_proved",
+      "ref": "PSR-045.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-046",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Joint repeated feasibility of independently specified generative responses' is an adequate description of its target domain (joint_generative_renewal).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-045.1"
@@ -1239,6 +2172,7 @@
           "doi": "10.1007/s00191-023-00838-2"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-046.1",
       "needs_review": false,
       "facets": [
@@ -1264,7 +2198,7 @@
         "path": "OpenLivingInquiry/Dynamics/ResourceRenewal.lean"
       },
       "scope": "consumptive_resource_renewal",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-047.1",
       "needs_review": false,
       "used_by": [
@@ -1275,11 +2209,44 @@
       ]
     },
     {
+      "id": "PSR-047",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Treat a fixed sequence of resource-using steps, with natural-number stocks as in a Petri net, as one macro with a minimal input and a net output. Composing macros is associative and exact: the composite runs from a stock exactly when the steps run in sequence. For a set of macros that must all stay repeatable forever, the stocks that allow it are exactly those that cover every macro's input when no macro uses more of any resource than it returns, and there are none if some macro does.",
+      "summary": "Resource semantics for fixed firing sequences, with a closed form for when several of them can all be renewed. Not a general Petri-net library.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.fires_comp",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.fires_at_need",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.profile_ext",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.compose_assoc",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.collapse_exact",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.nondepleting_joint_kernel",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.depleting_joint_kernel"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/ResourceRenewal.lean"
+      },
+      "scope": "consumptive_resource_renewal",
+      "sources": [
+        {
+          "title": "Murata, T. (1989). Petri nets: properties, analysis and applications. Proceedings of the IEEE 77, 541–580",
+          "doi": "10.1109/5.24143"
+        }
+      ],
+      "supersedes": "PSR-047.1",
+      "status": "formally_proved",
+      "ref": "PSR-047.2",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
       "id": "PSR-048",
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' is an adequate description of its target domain (consumptive_resource_renewal).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-047.1"
@@ -1298,7 +2265,162 @@
           "doi": "10.7554/eLife.70918"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-048.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-049",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "In the production model of PSR-043, suppose every mechanism has one gate: it needs all of its dependencies (AND) or any one of them (OR). Then a set is blocked exactly when each AND member has a dependency inside it and each OR member has all its dependencies inside it, so the dependency graph together with the gate labels determines every fault budget. When one mechanism may have several alternative recipes that each need several inputs, the smallest blocked set can be made to have exactly one more member than the smallest hitting set of any given family of sets. Rules that act only while available, and that rules can produce, reduce exactly to fixed recipes on the enlarged item set.",
+      "summary": "Locates where the dependency graph suffices for regeneration and where it does not. With the NP-hardness of hitting set (Karp 1972), computing the fault budget of a general network is coNP-complete; that step is argued on paper, not in Lean. In a pure AND network the fault budget is the shortest dependency cycle minus one, proved in Lean. In a pure OR network it is the smallest set of everything one mechanism depends on, directly or indirectly, minus one, also proved in Lean. Both are checked exhaustively on all graphs with up to four mechanisms.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.RegenerationGates.gate_dependency",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.gate_blocked_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.and_blocked_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.or_blocked_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.gate_blocked_determined",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.gate_robust_determined",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.and_cycle_blocked",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.hs_blocked_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.hs_fault_budget_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.hs_robust_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.rules_as_items",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.rule_recovery_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.self_only_rule_blocked",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.fin_succ_val",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.cycle_blocked",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.blocked_has_cycle",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.cycle_card_le",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.and_robust_iff_cycles",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.mem_reach",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.reach_blocked",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.reach_subset",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.or_robust_iff_reach",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.minimal_blocked_connected"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/RegenerationGates.lean"
+      },
+      "scope": "mechanism_regeneration_and_blocking_sets",
+      "depends_on": [
+        "PSR-043.2"
+      ],
+      "sources": [
+        {
+          "title": "Karp, R. M. (1972). Reducibility among combinatorial problems. In Complexity of Computer Computations, 85–103",
+          "doi": "10.1007/978-1-4684-2001-2_9"
+        },
+        {
+          "title": "Tanimoto, S., Yamauchi, M. and Watanabe, T. (1996). Finding minimal siphons in general Petri nets. IEICE Transactions on Fundamentals E79-A(11), 1817–1824"
+        },
+        {
+          "title": "Acuña, V. et al. (2012). Algorithms and complexity of enumerating minimal precursor sets in genome-wide metabolic networks. Bioinformatics 28(19), 2474–2483",
+          "doi": "10.1093/bioinformatics/bts423"
+        },
+        {
+          "title": "Handorf, T., Ebenhöh, O. and Heinrich, R. (2005). Expanding metabolic networks: scopes of compounds, robustness, and evolution. Journal of Molecular Evolution 61(4), 498–512",
+          "doi": "10.1007/s00239-005-0027-1"
+        }
+      ],
+      "status": "formally_proved",
+      "ref": "PSR-049.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-050",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "Let capacity keep a fraction r of itself each period, 0 < r < 1, and gain b·x² from a dose x. Replace a constant dose m by rest for p − 1 periods and a dose p·m. Over the steady cycle, mean capacity is exactly p times the constant-dose level. The low point of the cycle lies above that level exactly when 1 + r + … + r^(p−1) < p²·r^(p−1), which for p = 2 is r > 1/3. If a period of p + 1 raises the low point, so does p (p ≥ 2), and for every r < 1 all long enough periods lower it.",
+      "summary": "For a fixed total dose, lengthening the rest raises average capacity and, past a period set by retention alone, lowers its minimum. Generalizes the p = 2 threshold of PSR-039. The average gain is a discrete instance of the gain of entrainment (Massas and Margaliot 2026); the threshold on the minimum is what this adds. Elementary algebra.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.PulsePeriod.gsum_pos",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.one_sub_pow_eq",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.one_sub_pow_pos",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.steady_fixed",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.cycle_closes",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.cycle_mean",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.trough_eq",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.floor_gain_iff",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.period_two",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.period_one",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.key_bound",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.gain_of_large_r",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.gain_mono",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.fail_persists",
+          "OpenLivingInquiry.Dynamics.PulsePeriod.eventually_no_gain"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/PulsePeriod.lean"
+      },
+      "scope": "protected_adaptation_period_threshold",
+      "depends_on": [
+        "PSR-039.2"
+      ],
+      "sources": [
+        {
+          "title": "Jensen, J. L. W. V. (1906). Sur les fonctions convexes et les inégalités entre les valeurs moyennes. Acta Mathematica 30, 175–193",
+          "doi": "10.1007/BF02418571"
+        },
+        {
+          "title": "Massas, R. and Margaliot, M. (2026). On the gain of entrainment in stable linear control systems with a nonlinear output. arXiv:2606.23149"
+        },
+        {
+          "title": "Sontag, E. D. (2024). A concept of antifragility for dynamical systems. arXiv:2410.17953"
+        }
+      ],
+      "status": "formally_proved",
+      "ref": "PSR-050.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-051",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "In the neutral Wright–Fisher model with N ≥ 1 gene copies and no mutation, starting from i copies with 0 ≤ i ≤ N, the probability of still being polymorphic after t generations is at most (1 − N^(−N))^t and tends to zero, the probability of fixation after t generations tends to i/N, and the probability of loss tends to 1 − i/N.",
+      "summary": "A textbook theorem of population genetics, now machine-checked for every N. The proof uses the conserved mean allele count and a crude geometric bound on the polymorphic probability; it states limits of t-step probabilities, not events on path space.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.P_eq_eval",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.P_sum",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.P_mean",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.P_nonneg",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.P_zero",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.P_full",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.P_loss_lower",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.dist_nonneg",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.dist_total",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.dist_mean",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.Ioo_subset_range",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.poly_step",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.poly_le",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.poly_tendsto_zero",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.split_sum",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.fixed_bounds",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.fixation_tendsto",
+          "OpenLivingInquiry.Genetics.WrightFisherFixation.loss_tendsto"
+        ],
+        "path": "OpenLivingInquiry/Genetics/WrightFisherFixation.lean"
+      },
+      "scope": "population_genetics_drift",
+      "sources": [
+        {
+          "title": "Ewens, W. J. (2004). Mathematical Population Genetics I: Theoretical Introduction. Springer",
+          "doi": "10.1007/978-0-387-21822-9"
+        }
+      ],
+      "status": "formally_proved",
+      "ref": "PSR-051.1",
       "needs_review": false,
       "facets": [
         "persistence-selection-renewal"

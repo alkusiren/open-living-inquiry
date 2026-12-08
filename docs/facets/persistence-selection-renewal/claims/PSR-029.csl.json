@@ -1,7 +1,7 @@
 {
-  "id": "PSR-029.1",
+  "id": "PSR-029.2",
   "type": "article",
-  "title": "PSR-029 v1: The Lean theorems of the model 'Exact rational certificate interpretation in Mathlib matrix, PMF and Kernel APIs' hold under the model's stated assumptions.",
+  "title": "PSR-029 v2: The exact rational Markov chains of this facet coincide with the row-stochastic matrices, probability mass functions and Markov kernels of Lean's mathematics library (Mathlib). The translations lose nothing, evolution is vector-matrix multiplication and preserves total probability, and the lumpability condition of PSR-019 is equivalent to its statements in those three languages. The eight-to-four, four-to-two and eight-to-two reductions hold there too, and the wrong reduction fails.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24947749",
+  "DOI": "10.5281/zenodo.24964294",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-029.html",
   "note": "Status: formally_proved"
 }

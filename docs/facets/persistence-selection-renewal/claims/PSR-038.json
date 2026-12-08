@@ -4,7 +4,7 @@
     "version": 1,
     "class": "model_interpretation",
     "statement": "The model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' is an adequate description of its target domain (information_dependent_robust_viability).",
-    "status": "open_question",
+    "status": "withdrawn",
     "assumptions": [],
     "depends_on": [
       "PSR-037.1"
@@ -23,6 +23,7 @@
         "doi": "10.1007/s10107-023-02049-w"
       }
     ],
+    "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
     "ref": "PSR-038.1",
     "needs_review": false,
     "facets": [
@@ -35,7 +36,7 @@
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' is an adequate description of its target domain (information_dependent_robust_viability).",
-      "status": "open_question",
+      "status": "withdrawn",
       "assumptions": [],
       "depends_on": [
         "PSR-037.1"
@@ -54,6 +55,7 @@
           "doi": "10.1007/s10107-023-02049-w"
         }
       ],
+      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-038.1",
       "needs_review": false,
       "facets": [
@@ -69,7 +71,7 @@
     "name": "PSR-038 v1",
     "text": "The model 'Information refinement enlarges controlled invariant and reachability sets without changing physical possibilities' is an adequate description of its target domain (information_dependent_robust_viability).",
     "version": "1",
-    "creativeWorkStatus": "open_question",
+    "creativeWorkStatus": "withdrawn",
     "isPartOf": {
       "@type": "CreativeWorkSeries",
       "name": "Models of persistence, selection and renewal",

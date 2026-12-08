@@ -1,7 +1,7 @@
 {
-  "id": "PSR-025.1",
+  "id": "PSR-025.2",
   "type": "article",
-  "title": "PSR-025 v1: The Lean theorems of the model 'Generated rational Markov certificates including the nontrivial eight-to-two quotient' hold under the model's stated assumptions.",
+  "title": "PSR-025 v2: Of seven generated cases of finite Markov chains with rational weights, five reductions are lumpable and reproduce the reduced dynamics exactly at every time, including a reduction from eight states to four and one from eight states to two. The two wrongly specified reductions are rejected.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24947749",
+  "DOI": "10.5281/zenodo.24964294",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-025.html",
   "note": "Status: formally_proved"
 }

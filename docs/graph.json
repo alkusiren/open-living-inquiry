@@ -193,127 +193,29 @@
     {
       "id": "PSR-048",
       "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-049",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-050",
+      "facet_home": "persistence-selection-renewal"
+    },
+    {
+      "id": "PSR-051",
+      "facet_home": "persistence-selection-renewal"
     }
   ],
   "edges": [
     {
-      "from": "PSR-002",
-      "to": "PSR-001",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-004",
-      "to": "PSR-003",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-006",
-      "to": "PSR-005",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-008",
-      "to": "PSR-007",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-010",
-      "to": "PSR-009",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-012",
-      "to": "PSR-011",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-014",
-      "to": "PSR-013",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-016",
-      "to": "PSR-015",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-018",
-      "to": "PSR-017",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-020",
-      "to": "PSR-019",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-022",
-      "to": "PSR-021",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-024",
-      "to": "PSR-023",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-026",
-      "to": "PSR-025",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-028",
-      "to": "PSR-027",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-030",
-      "to": "PSR-029",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-032",
-      "to": "PSR-031",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-034",
-      "to": "PSR-033",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-036",
-      "to": "PSR-035",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-038",
-      "to": "PSR-037",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-040",
-      "to": "PSR-039",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-042",
-      "to": "PSR-041",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-044",
+      "from": "PSR-049",
       "to": "PSR-043",
       "type": "depends_on"
     },
     {
-      "from": "PSR-046",
-      "to": "PSR-045",
-      "type": "depends_on"
-    },
-    {
-      "from": "PSR-048",
-      "to": "PSR-047",
+      "from": "PSR-050",
+      "to": "PSR-039",
       "type": "depends_on"
     }
   ]

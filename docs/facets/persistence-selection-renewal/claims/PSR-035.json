@@ -1,9 +1,9 @@
 {
   "latest": {
     "id": "PSR-035",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Organizational ruin as irreversible loss of target recoverability' hold under the model's stated assumptions.",
+    "statement": "For any transition relation and any independently specified target set F, the states from which no finite admissible path reaches F form the largest forward-invariant set disjoint from F. Enlarging F or the relation can only shrink this set of irreversible loss. Adding a shortcut that the relation already implies leaves it unchanged when time is unbounded, but can strictly shrink it under a deadline.",
     "summary": "Exact model-relative reachable-target complement, absorption and greatest invariant subset, monotonicity and a resource-bounded conservative-memory witness; synthetic token/type distinction. Not a proof of Spinoza's ontology, general biological death criterion, or empirical claim.",
     "evidence": {
       "theorems": [
@@ -32,12 +32,20 @@
       "path": "OpenLivingInquiry/Dynamics/OrganizationalRuin.lean"
     },
     "scope": "organizational_identity_and_ruin",
-    "status": "formally_proved",
-    "ref": "PSR-035.1",
-    "needs_review": false,
-    "used_by": [
-      "PSR-036.1"
+    "supersedes": "PSR-035.1",
+    "sources": [
+      {
+        "title": "Aubin, Bayen and Saint-Pierre (2011), Viability Theory",
+        "doi": "10.1007/978-3-642-16684-6"
+      },
+      {
+        "title": "Montévil and Mossio (2020), The Identity of Organisms in Scientific Practice",
+        "doi": "10.3389/fphys.2020.00611"
+      }
     ],
+    "status": "formally_proved",
+    "ref": "PSR-035.2",
+    "needs_review": false,
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -76,12 +84,63 @@
         "path": "OpenLivingInquiry/Dynamics/OrganizationalRuin.lean"
       },
       "scope": "organizational_identity_and_ruin",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-035.1",
       "needs_review": false,
       "used_by": [
         "PSR-036.1"
       ],
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-035",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "For any transition relation and any independently specified target set F, the states from which no finite admissible path reaches F form the largest forward-invariant set disjoint from F. Enlarging F or the relation can only shrink this set of irreversible loss. Adding a shortcut that the relation already implies leaves it unchanged when time is unbounded, but can strictly shrink it under a deadline.",
+      "summary": "Exact model-relative reachable-target complement, absorption and greatest invariant subset, monotonicity and a resource-bounded conservative-memory witness; synthetic token/type distinction. Not a proof of Spinoza's ontology, general biological death criterion, or empirical claim.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.form_subset_recoverable",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_not_form",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.state_classification",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_absorbing_path",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_forward_invariant",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.invariant_path",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.invariant_exclusion_subset_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_greatest",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_antitone_target",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.ruin_antitone_relation",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.conservative_cache_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.deadline_recoverable_iff",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.deadline_ruin_absorbing",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.larger_deadline_shrinks_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.cache_shrinks_deadline_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.memory_changes_deadline_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.dormant_is_interruption",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.lost_lineage_invariant",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.lost_lineage_ruin",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.lost_token_but_recoverable_type",
+          "OpenLivingInquiry.Dynamics.OrganizationalRuin.rebuilt_type_not_token"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/OrganizationalRuin.lean"
+      },
+      "scope": "organizational_identity_and_ruin",
+      "supersedes": "PSR-035.1",
+      "sources": [
+        {
+          "title": "Aubin, Bayen and Saint-Pierre (2011), Viability Theory",
+          "doi": "10.1007/978-3-642-16684-6"
+        },
+        {
+          "title": "Montévil and Mossio (2020), The Identity of Organisms in Scientific Practice",
+          "doi": "10.3389/fphys.2020.00611"
+        }
+      ],
+      "status": "formally_proved",
+      "ref": "PSR-035.2",
+      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -91,11 +150,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-035.html",
-    "identifier": "PSR-035.1",
-    "name": "PSR-035 v1",
-    "text": "The Lean theorems of the model 'Organizational ruin as irreversible loss of target recoverability' hold under the model's stated assumptions.",
+    "identifier": "PSR-035.2",
+    "name": "PSR-035 v2",
+    "text": "For any transition relation and any independently specified target set F, the states from which no finite admissible path reaches F form the largest forward-invariant set disjoint from F. Enlarging F or the relation can only shrink this set of irreversible loss. Adding a shortcut that the relation already implies leaves it unchanged when time is unbounded, but can strictly shrink it under a deadline.",
     "abstract": "Exact model-relative reachable-target complement, absorption and greatest invariant subset, monotonicity and a resource-bounded conservative-memory witness; synthetic token/type distinction. Not a proof of Spinoza's ontology, general biological death criterion, or empirical claim.",
-    "version": "1",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

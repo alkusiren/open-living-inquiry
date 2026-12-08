@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-015",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' hold under the model's stated assumptions.",
-    "summary": "algebraic semiconjugacy and finite-time modal transfer, not proof of a scientific generator",
+    "statement": "In the linear system (x, y) ↦ (a·x + b·y, b·x + a·y), the sum x + y evolves on its own with gain a + b, and the difference x − y with gain a − b, for any number of steps. With a = 3/4 and b = 1/2, the sum grows by a factor of 5/4 each step while the difference shrinks by a factor of 1/4.",
+    "summary": "Base case. Two coupled units split into a common mode and a difference mode, written as morphisms of the kind in PSR-009.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Transfer.symmetric_mode_trajectory",
@@ -15,12 +15,10 @@
       "path": "OpenLivingInquiry/Transfer/ModeDecomposition.lean"
     },
     "scope": "model_transfer_and_linear_modes",
+    "supersedes": "PSR-015.1",
     "status": "formally_proved",
-    "ref": "PSR-015.1",
+    "ref": "PSR-015.2",
     "needs_review": false,
-    "used_by": [
-      "PSR-016.1"
-    ],
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -42,12 +40,36 @@
         "path": "OpenLivingInquiry/Transfer/ModeDecomposition.lean"
       },
       "scope": "model_transfer_and_linear_modes",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-015.1",
       "needs_review": false,
       "used_by": [
         "PSR-016.1"
       ],
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-015",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "In the linear system (x, y) ↦ (a·x + b·y, b·x + a·y), the sum x + y evolves on its own with gain a + b, and the difference x − y with gain a − b, for any number of steps. With a = 3/4 and b = 1/2, the sum grows by a factor of 5/4 each step while the difference shrinks by a factor of 1/4.",
+      "summary": "Base case. Two coupled units split into a common mode and a difference mode, written as morphisms of the kind in PSR-009.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Transfer.symmetric_mode_trajectory",
+          "OpenLivingInquiry.Transfer.antisymmetric_mode_trajectory",
+          "OpenLivingInquiry.Transfer.candidate_symmetric_gain",
+          "OpenLivingInquiry.Transfer.candidate_antisymmetric_gain"
+        ],
+        "path": "OpenLivingInquiry/Transfer/ModeDecomposition.lean"
+      },
+      "scope": "model_transfer_and_linear_modes",
+      "supersedes": "PSR-015.1",
+      "status": "formally_proved",
+      "ref": "PSR-015.2",
+      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -57,11 +79,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-015.html",
-    "identifier": "PSR-015.1",
-    "name": "PSR-015 v1",
-    "text": "The Lean theorems of the model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' hold under the model's stated assumptions.",
-    "abstract": "algebraic semiconjugacy and finite-time modal transfer, not proof of a scientific generator",
-    "version": "1",
+    "identifier": "PSR-015.2",
+    "name": "PSR-015 v2",
+    "text": "In the linear system (x, y) ↦ (a·x + b·y, b·x + a·y), the sum x + y evolves on its own with gain a + b, and the difference x − y with gain a − b, for any number of steps. With a = 3/4 and b = 1/2, the sum grows by a factor of 5/4 each step while the difference shrinks by a factor of 1/4.",
+    "abstract": "Base case. Two coupled units split into a common mode and a difference mode, written as morphisms of the kind in PSR-009.",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

@@ -1,0 +1,161 @@
+{
+  "latest": {
+    "id": "PSR-049",
+    "version": 1,
+    "class": "formal_theorem",
+    "statement": "In the production model of PSR-043, suppose every mechanism has one gate: it needs all of its dependencies (AND) or any one of them (OR). Then a set is blocked exactly when each AND member has a dependency inside it and each OR member has all its dependencies inside it, so the dependency graph together with the gate labels determines every fault budget. When one mechanism may have several alternative recipes that each need several inputs, the smallest blocked set can be made to have exactly one more member than the smallest hitting set of any given family of sets. Rules that act only while available, and that rules can produce, reduce exactly to fixed recipes on the enlarged item set.",
+    "summary": "Locates where the dependency graph suffices for regeneration and where it does not. With the NP-hardness of hitting set (Karp 1972), computing the fault budget of a general network is coNP-complete; that step is argued on paper, not in Lean. In a pure AND network the fault budget is the shortest dependency cycle minus one, proved in Lean. In a pure OR network it is the smallest set of everything one mechanism depends on, directly or indirectly, minus one, also proved in Lean. Both are checked exhaustively on all graphs with up to four mechanisms.",
+    "evidence": {
+      "theorems": [
+        "OpenLivingInquiry.Dynamics.RegenerationGates.gate_dependency",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.gate_blocked_iff",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.and_blocked_iff",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.or_blocked_iff",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.gate_blocked_determined",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.gate_robust_determined",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.and_cycle_blocked",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.hs_blocked_iff",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.hs_fault_budget_iff",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.hs_robust_iff",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.rules_as_items",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.rule_recovery_iff",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.self_only_rule_blocked",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.fin_succ_val",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.cycle_blocked",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.blocked_has_cycle",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.cycle_card_le",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.and_robust_iff_cycles",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.mem_reach",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.reach_blocked",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.reach_subset",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.or_robust_iff_reach",
+        "OpenLivingInquiry.Dynamics.RegenerationGates.minimal_blocked_connected"
+      ],
+      "path": "OpenLivingInquiry/Dynamics/RegenerationGates.lean"
+    },
+    "scope": "mechanism_regeneration_and_blocking_sets",
+    "depends_on": [
+      "PSR-043.2"
+    ],
+    "sources": [
+      {
+        "title": "Karp, R. M. (1972). Reducibility among combinatorial problems. In Complexity of Computer Computations, 85–103",
+        "doi": "10.1007/978-1-4684-2001-2_9"
+      },
+      {
+        "title": "Tanimoto, S., Yamauchi, M. and Watanabe, T. (1996). Finding minimal siphons in general Petri nets. IEICE Transactions on Fundamentals E79-A(11), 1817–1824"
+      },
+      {
+        "title": "Acuña, V. et al. (2012). Algorithms and complexity of enumerating minimal precursor sets in genome-wide metabolic networks. Bioinformatics 28(19), 2474–2483",
+        "doi": "10.1093/bioinformatics/bts423"
+      },
+      {
+        "title": "Handorf, T., Ebenhöh, O. and Heinrich, R. (2005). Expanding metabolic networks: scopes of compounds, robustness, and evolution. Journal of Molecular Evolution 61(4), 498–512",
+        "doi": "10.1007/s00239-005-0027-1"
+      }
+    ],
+    "status": "formally_proved",
+    "ref": "PSR-049.1",
+    "needs_review": false,
+    "facets": [
+      "persistence-selection-renewal"
+    ]
+  },
+  "versions": [
+    {
+      "id": "PSR-049",
+      "version": 1,
+      "class": "formal_theorem",
+      "statement": "In the production model of PSR-043, suppose every mechanism has one gate: it needs all of its dependencies (AND) or any one of them (OR). Then a set is blocked exactly when each AND member has a dependency inside it and each OR member has all its dependencies inside it, so the dependency graph together with the gate labels determines every fault budget. When one mechanism may have several alternative recipes that each need several inputs, the smallest blocked set can be made to have exactly one more member than the smallest hitting set of any given family of sets. Rules that act only while available, and that rules can produce, reduce exactly to fixed recipes on the enlarged item set.",
+      "summary": "Locates where the dependency graph suffices for regeneration and where it does not. With the NP-hardness of hitting set (Karp 1972), computing the fault budget of a general network is coNP-complete; that step is argued on paper, not in Lean. In a pure AND network the fault budget is the shortest dependency cycle minus one, proved in Lean. In a pure OR network it is the smallest set of everything one mechanism depends on, directly or indirectly, minus one, also proved in Lean. Both are checked exhaustively on all graphs with up to four mechanisms.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.RegenerationGates.gate_dependency",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.gate_blocked_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.and_blocked_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.or_blocked_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.gate_blocked_determined",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.gate_robust_determined",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.and_cycle_blocked",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.hs_blocked_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.hs_fault_budget_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.hs_robust_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.rules_as_items",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.rule_recovery_iff",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.self_only_rule_blocked",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.fin_succ_val",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.cycle_blocked",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.blocked_has_cycle",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.cycle_card_le",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.and_robust_iff_cycles",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.mem_reach",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.reach_blocked",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.reach_subset",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.or_robust_iff_reach",
+          "OpenLivingInquiry.Dynamics.RegenerationGates.minimal_blocked_connected"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/RegenerationGates.lean"
+      },
+      "scope": "mechanism_regeneration_and_blocking_sets",
+      "depends_on": [
+        "PSR-043.2"
+      ],
+      "sources": [
+        {
+          "title": "Karp, R. M. (1972). Reducibility among combinatorial problems. In Complexity of Computer Computations, 85–103",
+          "doi": "10.1007/978-1-4684-2001-2_9"
+        },
+        {
+          "title": "Tanimoto, S., Yamauchi, M. and Watanabe, T. (1996). Finding minimal siphons in general Petri nets. IEICE Transactions on Fundamentals E79-A(11), 1817–1824"
+        },
+        {
+          "title": "Acuña, V. et al. (2012). Algorithms and complexity of enumerating minimal precursor sets in genome-wide metabolic networks. Bioinformatics 28(19), 2474–2483",
+          "doi": "10.1093/bioinformatics/bts423"
+        },
+        {
+          "title": "Handorf, T., Ebenhöh, O. and Heinrich, R. (2005). Expanding metabolic networks: scopes of compounds, robustness, and evolution. Journal of Molecular Evolution 61(4), 498–512",
+          "doi": "10.1007/s00239-005-0027-1"
+        }
+      ],
+      "status": "formally_proved",
+      "ref": "PSR-049.1",
+      "needs_review": false,
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    }
+  ],
+  "jsonld": {
+    "@context": "https://schema.org",
+    "@type": "Claim",
+    "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-049.html",
+    "identifier": "PSR-049.1",
+    "name": "PSR-049 v1",
+    "text": "In the production model of PSR-043, suppose every mechanism has one gate: it needs all of its dependencies (AND) or any one of them (OR). Then a set is blocked exactly when each AND member has a dependency inside it and each OR member has all its dependencies inside it, so the dependency graph together with the gate labels determines every fault budget. When one mechanism may have several alternative recipes that each need several inputs, the smallest blocked set can be made to have exactly one more member than the smallest hitting set of any given family of sets. Rules that act only while available, and that rules can produce, reduce exactly to fixed recipes on the enlarged item set.",
+    "abstract": "Locates where the dependency graph suffices for regeneration and where it does not. With the NP-hardness of hitting set (Karp 1972), computing the fault budget of a general network is coNP-complete; that step is argued on paper, not in Lean. In a pure AND network the fault budget is the shortest dependency cycle minus one, proved in Lean. In a pure OR network it is the smallest set of everything one mechanism depends on, directly or indirectly, minus one, also proved in Lean. Both are checked exhaustively on all graphs with up to four mechanisms.",
+    "version": "1",
+    "creativeWorkStatus": "formally_proved",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Models of persistence, selection and renewal",
+      "identifier": "10.5281/zenodo.24947748",
+      "url": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal",
+      "isPartOf": {
+        "@type": "Collection",
+        "name": "Open Living Inquiry",
+        "url": "https://inquiry.alkusiren.com/"
+      }
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Sirén, Alku",
+        "identifier": "https://orcid.org/0009-0002-0909-7681"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": [
+      "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-043.html"
+    ]
+  }
+}

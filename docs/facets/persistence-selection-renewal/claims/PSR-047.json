@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-047",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' hold under the model's stated assumptions.",
-    "summary": "Exact Petri-style resource composition and closed-form common renewal kernel for mandatory fixed macros. The yeast screen tests an observational affine proxy, not the resource mechanism; no empirical validation or new general Petri-net theory.",
+    "statement": "Treat a fixed sequence of resource-using steps, with natural-number stocks as in a Petri net, as one macro with a minimal input and a net output. Composing macros is associative and exact: the composite runs from a stock exactly when the steps run in sequence. For a set of macros that must all stay repeatable forever, the stocks that allow it are exactly those that cover every macro's input when no macro uses more of any resource than it returns, and there are none if some macro does.",
+    "summary": "Resource semantics for fixed firing sequences, with a closed form for when several of them can all be renewed. Not a general Petri-net library.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Dynamics.ResourceRenewal.fires_comp",
@@ -18,12 +18,16 @@
       "path": "OpenLivingInquiry/Dynamics/ResourceRenewal.lean"
     },
     "scope": "consumptive_resource_renewal",
-    "status": "formally_proved",
-    "ref": "PSR-047.1",
-    "needs_review": false,
-    "used_by": [
-      "PSR-048.1"
+    "sources": [
+      {
+        "title": "Murata, T. (1989). Petri nets: properties, analysis and applications. Proceedings of the IEEE 77, 541–580",
+        "doi": "10.1109/5.24143"
+      }
     ],
+    "supersedes": "PSR-047.1",
+    "status": "formally_proved",
+    "ref": "PSR-047.2",
+    "needs_review": false,
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -48,12 +52,45 @@
         "path": "OpenLivingInquiry/Dynamics/ResourceRenewal.lean"
       },
       "scope": "consumptive_resource_renewal",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-047.1",
       "needs_review": false,
       "used_by": [
         "PSR-048.1"
       ],
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-047",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Treat a fixed sequence of resource-using steps, with natural-number stocks as in a Petri net, as one macro with a minimal input and a net output. Composing macros is associative and exact: the composite runs from a stock exactly when the steps run in sequence. For a set of macros that must all stay repeatable forever, the stocks that allow it are exactly those that cover every macro's input when no macro uses more of any resource than it returns, and there are none if some macro does.",
+      "summary": "Resource semantics for fixed firing sequences, with a closed form for when several of them can all be renewed. Not a general Petri-net library.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.fires_comp",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.fires_at_need",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.profile_ext",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.compose_assoc",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.collapse_exact",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.nondepleting_joint_kernel",
+          "OpenLivingInquiry.Dynamics.ResourceRenewal.depleting_joint_kernel"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/ResourceRenewal.lean"
+      },
+      "scope": "consumptive_resource_renewal",
+      "sources": [
+        {
+          "title": "Murata, T. (1989). Petri nets: properties, analysis and applications. Proceedings of the IEEE 77, 541–580",
+          "doi": "10.1109/5.24143"
+        }
+      ],
+      "supersedes": "PSR-047.1",
+      "status": "formally_proved",
+      "ref": "PSR-047.2",
+      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -63,11 +100,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-047.html",
-    "identifier": "PSR-047.1",
-    "name": "PSR-047 v1",
-    "text": "The Lean theorems of the model 'Exact resource semantics of sequential composition and fixed-macro joint renewal' hold under the model's stated assumptions.",
-    "abstract": "Exact Petri-style resource composition and closed-form common renewal kernel for mandatory fixed macros. The yeast screen tests an observational affine proxy, not the resource mechanism; no empirical validation or new general Petri-net theory.",
-    "version": "1",
+    "identifier": "PSR-047.2",
+    "name": "PSR-047 v2",
+    "text": "Treat a fixed sequence of resource-using steps, with natural-number stocks as in a Petri net, as one macro with a minimal input and a net output. Composing macros is associative and exact: the composite runs from a stock exactly when the steps run in sequence. For a set of macros that must all stay repeatable forever, the stocks that allow it are exactly those that cover every macro's input when no macro uses more of any resource than it returns, and there are none if some macro does.",
+    "abstract": "Resource semantics for fixed firing sequences, with a closed form for when several of them can all be renewed. Not a general Petri-net library.",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

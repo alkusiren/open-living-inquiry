@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-041",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Safe bounded recurrence and the separation of current readiness from renewable readiness' hold under the model's stated assumptions.",
-    "summary": "A clock reduction of bounded recurrence to robust safety; projection, gap monotonicity, observation refinement, window guarantee, trap exclusion, and two exact examples. Not a complete theory of self-renewing organization or a new mathematical priority claim.",
+    "statement": "Require a controlled system to stay in a set F and to visit a readiness set G at least once every L steps. The states from which this can be guaranteed lie inside the ordinary viability kernel of F, the set grows with L and with better information, and on every guaranteed path each window of L steps contains a visit to G. A region the system cannot leave and that misses G rules renewal out entirely. In a two-mode example, a state can be in G and stay safe forever, yet never return to G: being ready now is not the same as being able to become ready again.",
+    "summary": "Bounded recurrence reduced to safety by adding a clock, with the gap between current and renewable readiness shown by example. Builds on PSR-037.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Dynamics.RenewalViability.ageStep_fst",
@@ -26,12 +26,16 @@
       "path": "OpenLivingInquiry/Dynamics/RenewalViability.lean"
     },
     "scope": "bounded_recurrent_viability",
-    "status": "formally_proved",
-    "ref": "PSR-041.1",
-    "needs_review": false,
-    "used_by": [
-      "PSR-042.1"
+    "sources": [
+      {
+        "title": "Aubin, J.-P., Bayen, A. M. and Saint-Pierre, P. (2011). Viability Theory: New Directions. Springer",
+        "doi": "10.1007/978-3-642-16684-6"
+      }
     ],
+    "supersedes": "PSR-041.1",
+    "status": "formally_proved",
+    "ref": "PSR-041.2",
+    "needs_review": false,
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -64,12 +68,53 @@
         "path": "OpenLivingInquiry/Dynamics/RenewalViability.lean"
       },
       "scope": "bounded_recurrent_viability",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-041.1",
       "needs_review": false,
       "used_by": [
         "PSR-042.1"
       ],
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-041",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "Require a controlled system to stay in a set F and to visit a readiness set G at least once every L steps. The states from which this can be guaranteed lie inside the ordinary viability kernel of F, the set grows with L and with better information, and on every guaranteed path each window of L steps contains a visit to G. A region the system cannot leave and that misses G rules renewal out entirely. In a two-mode example, a state can be in G and stay safe forever, yet never return to G: being ready now is not the same as being able to become ready again.",
+      "summary": "Bounded recurrence reduced to safety by adding a clock, with the gap between current and renewable readiness shown by example. Builds on PSR-037.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Dynamics.RenewalViability.ageStep_fst",
+          "OpenLivingInquiry.Dynamics.RenewalViability.ageStep_hit",
+          "OpenLivingInquiry.Dynamics.RenewalViability.ageStep_miss",
+          "OpenLivingInquiry.Dynamics.RenewalViability.recurrent_bounds",
+          "OpenLivingInquiry.Dynamics.RenewalViability.recurrent_implies_keep",
+          "OpenLivingInquiry.Dynamics.RenewalViability.gap_mono",
+          "OpenLivingInquiry.Dynamics.RenewalViability.recurrent_refinement",
+          "OpenLivingInquiry.Dynamics.RenewalViability.age_after_misses",
+          "OpenLivingInquiry.Dynamics.RenewalViability.every_window_hits",
+          "OpenLivingInquiry.Dynamics.RenewalViability.trapped_no_recurrence",
+          "OpenLivingInquiry.Dynamics.RenewalViability.passive_all_safe",
+          "OpenLivingInquiry.Dynamics.RenewalViability.dull_cannot_renew",
+          "OpenLivingInquiry.Dynamics.RenewalViability.ready_but_renewal_lost",
+          "OpenLivingInquiry.Dynamics.RenewalViability.AdaptationBridge.protected_cycle_recurrent",
+          "OpenLivingInquiry.Dynamics.RenewalViability.AdaptationBridge.protected_high_recurrent"
+        ],
+        "path": "OpenLivingInquiry/Dynamics/RenewalViability.lean"
+      },
+      "scope": "bounded_recurrent_viability",
+      "sources": [
+        {
+          "title": "Aubin, J.-P., Bayen, A. M. and Saint-Pierre, P. (2011). Viability Theory: New Directions. Springer",
+          "doi": "10.1007/978-3-642-16684-6"
+        }
+      ],
+      "supersedes": "PSR-041.1",
+      "status": "formally_proved",
+      "ref": "PSR-041.2",
+      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -79,11 +124,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-041.html",
-    "identifier": "PSR-041.1",
-    "name": "PSR-041 v1",
-    "text": "The Lean theorems of the model 'Safe bounded recurrence and the separation of current readiness from renewable readiness' hold under the model's stated assumptions.",
-    "abstract": "A clock reduction of bounded recurrence to robust safety; projection, gap monotonicity, observation refinement, window guarantee, trap exclusion, and two exact examples. Not a complete theory of self-renewing organization or a new mathematical priority claim.",
-    "version": "1",
+    "identifier": "PSR-041.2",
+    "name": "PSR-041 v2",
+    "text": "Require a controlled system to stay in a set F and to visit a readiness set G at least once every L steps. The states from which this can be guaranteed lie inside the ordinary viability kernel of F, the set grows with L and with better information, and on every guaranteed path each window of L steps contains a visit to G. A region the system cannot leave and that misses G rules renewal out entirely. In a two-mode example, a state can be in G and stay safe forever, yet never return to G: being ready now is not the same as being able to become ready again.",
+    "abstract": "Bounded recurrence reduced to safety by adding a clock, with the gap between current and renewable readiness shown by example. Builds on PSR-037.",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",

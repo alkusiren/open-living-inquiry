@@ -1,0 +1,21 @@
+{
+  "id": "PSR-051.1",
+  "type": "article",
+  "title": "PSR-051 v1: In the neutral Wright–Fisher model with N ≥ 1 gene copies and no mutation, starting from i copies with 0 ≤ i ≤ N, the probability of still being polymorphic after t generations is at most (1 − N^(−N))^t and tends to zero, the probability of fixation after t generations tends to i/N, and the probability of loss tends to 1 − i/N.",
+  "container-title": "Models of persistence, selection and renewal",
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "author": [
+    {
+      "literal": "Sirén, Alku"
+    }
+  ],
+  "DOI": "10.5281/zenodo.24964294",
+  "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-051.html",
+  "note": "Status: formally_proved"
+}

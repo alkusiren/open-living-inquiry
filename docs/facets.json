@@ -5,7 +5,7 @@
     {
       "id": "persistence-selection-renewal",
       "title": "Persistence, selection and renewal",
-      "description": "Machine-verified models of persistence, selection and renewal, and their scientific interpretation.",
+      "description": "Small mathematical models of when a system persists, recovers after loss, or is selected, with proofs checked in Lean. Several results restate known mathematics, such as viability kernels and lumpable Markov chains, in a form a machine can check. What the models mean outside mathematics is not yet claimed.",
       "home": "persistence-selection-renewal"
     }
   ]

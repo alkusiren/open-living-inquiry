@@ -4,268 +4,413 @@
   "title": "Models of persistence, selection and renewal",
   "version": "2026-12-08",
   "date": "2026-12-08",
-  "source_commit": "825d524c0cea12a949ae485f277f324372a809b1",
-  "formal_report_commit": "825d524c0cea12a949ae485f277f324372a809b1",
+  "source_commit": "21b9921f6df52b97639f2c62e95223082e93689d",
+  "formal_report_commit": "21b9921f6df52b97639f2c62e95223082e93689d",
   "claims": [
     {
       "ref": "PSR-001.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-001.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-002.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-003.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-003.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-004.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-005.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-005.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-006.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-007.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-007.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-008.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-009.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-009.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-010.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-011.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-011.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-012.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-013.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-013.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-014.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-015.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-015.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-016.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-017.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-017.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-018.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-019.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-019.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-020.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-021.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-021.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-022.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-023.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-023.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-024.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-025.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-025.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-026.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-027.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-027.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-028.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-029.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-029.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-030.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-031.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-031.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-032.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-033.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-033.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-034.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-035.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-035.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-036.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-037.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-037.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-038.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-039.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-039.2",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-039.3",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-040.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-041.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-041.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-042.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-043.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-043.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-044.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-045.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-045.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-046.1",
-      "status": "open_question",
+      "status": "withdrawn",
       "needs_review": false
     },
     {
       "ref": "PSR-047.1",
+      "status": "superseded",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-047.2",
       "status": "formally_proved",
       "needs_review": false
     },
     {
       "ref": "PSR-048.1",
-      "status": "open_question",
+      "status": "withdrawn",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-049.1",
+      "status": "formally_proved",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-050.1",
+      "status": "formally_proved",
+      "needs_review": false
+    },
+    {
+      "ref": "PSR-051.1",
+      "status": "formally_proved",
       "needs_review": false
     }
   ],
   "files": {
-    "METHOD.md": "5e2644808948a712d1a9fe8e9b69b6cb870d3433a3816c2190726cfa194450a2",
-    "claims.json": "d8308828d0734833e94aa83b068bc33a2062f9dee58f045955ff462eab0f8d8a",
-    "facets.json": "e2a07e424daf343f4a1bf14798551c16b35beb5283404bc92b100bba822eed77",
+    "METHOD.md": "c79080642dd9eba80dfa4305aecdf70eb1fca6c6926796d4da36ac41930fc205",
+    "claims.json": "b646b7c544753b456f1084a02b8139e4827f6a6721cd592322b3089a588209fe",
+    "facets.json": "7bd2b1d844e08e7e7373301e60fa9f6e93dbe3c8829865fa1d43f3061a8070aa",
+    "files/CHECKING.md": "152b828d2073be939c4108b4f5a6449589377d8ac42a79e3f19a9b4c80a0a784",
     "files/LICENSE-CODE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-    "files/LICENSES.md": "b279f34b862c22c69115b181ce3c407036e7eb34497c0840c7a7f0a3a8f43f8e",
+    "files/LICENSES.md": "972df201b7f6a895d0d5ee1612010551ae15e3fb152d0aad0a025e16daaad02d",
     "files/OpenLivingInquiry/Agency/MultipleObjectives.lean": "c582c2ff4974b882b6120b2ea6dd46360b29d3ddbddcf2fc76e213e7cebb1a6f",
     "files/OpenLivingInquiry/Dynamics/GenerativeMemory.lean": "5766a4f018165e53b8a8cd70f14e5321ab05f96e1f5f467ac50c3f33b95355c8",
     "files/OpenLivingInquiry/Dynamics/GenerativeRenewal.lean": "c5702d3587348c133271175c8ba1c08673bc59c0903643f9f4d5e9fb9299e9df",
+    "files/OpenLivingInquiry/Dynamics/InformationSynergy.lean": "9326bfae5cf22dbb3ee49a98972a9e0e4ed732e7fc7dc4eab861ff66a8e8b4be",
     "files/OpenLivingInquiry/Dynamics/InformedViability.lean": "486e5f5059afca42924e0ee004ca739bfcba4e8eecca5e7b690359f4c5423b66",
     "files/OpenLivingInquiry/Dynamics/MechanismRegeneration.lean": "529ab837bc5973377a1f72f4c650a0c2c62219d976fdea53afbde28ddf5dcc95",
     "files/OpenLivingInquiry/Dynamics/OrganizationalRuin.lean": "eaf78b26465a58340799ea25f1179cfd9f3e70e37e6cad9cc661a54d78cc1fea",
     "files/OpenLivingInquiry/Dynamics/Population.lean": "43814ef5d9e6030bc3fcd3775ab5ef4b0448d3216b54a0322204ea6766e687e8",
     "files/OpenLivingInquiry/Dynamics/ProtectedAdaptation.lean": "9519e504648f0f5629d424e8682bea33499c98122cdd3d6cbba787fdb341e591",
+    "files/OpenLivingInquiry/Dynamics/PulsePeriod.lean": "6c063bd049686a13fcb4c936c7d76b9a173db8210212cfb7a967d81eba16d2de",
+    "files/OpenLivingInquiry/Dynamics/RegenerationGates.lean": "91d227d69c00945f2ec0ebbe1a1c4ed44bca16b1a1f96a038f07296b3f303705",
     "files/OpenLivingInquiry/Dynamics/RenewalViability.lean": "df5d594befd925578fd06ea425b3293f7579c3ff01d75678c3d7f857da55e5fc",
     "files/OpenLivingInquiry/Dynamics/ResourceRenewal.lean": "d007dc38f6006408b960a3bfe0c101b49b1e8699330069f9eb6c129991f56908",
     "files/OpenLivingInquiry/Dynamics/TemporalSelection.lean": "7f9c4057ce094c457fee6279d03d69bce8a8eb1a6bddf3216befe23b882ee3ed",
     "files/OpenLivingInquiry/Genetics/WrightFisherEvolution.lean": "36fecb61bb6039557be1629a539889198b1798ed8538e389bf01e5d547bb6f2f",
+    "files/OpenLivingInquiry/Genetics/WrightFisherFixation.lean": "ccc808b5fc735ee7e0f5999961387e095e29db18a231fa51c05ceaf440d2092a",
     "files/OpenLivingInquiry/Genetics/WrightFisherTwo.lean": "038cf3bdabf3eac5a3011057ff751913451f0e35cbf1e72f4e7f92b45339a209",
     "files/OpenLivingInquiry/Institutions/Complementarity.lean": "c9278a20a06c7d5f575d155b4ae2618aff740f8c2ca790cf71ac26dc20090f6a",
     "files/OpenLivingInquiry/Risk/Adaptation.lean": "9e2f312f90649cc1c2f5a2a399e426c4b47860ec5ccb186d434d12c4ec99edce",
@@ -278,24 +423,64 @@
     "files/OpenLivingInquiry/Transfer/MathlibStochastic.lean": "0054904dc6cab63abb35837b5f240232267a775c6eafcab6fa800b613037b11a",
     "files/OpenLivingInquiry/Transfer/ModeDecomposition.lean": "8b5cd4d40eda36f0f74910096eb53890e6de81623b74017e40d328a812be4880",
     "files/OpenLivingInquiry/Transfer/StochasticComposition.lean": "731ee50197174f0d2ccc32722fc6437ab27b0650808d47c49874a8f06e521e22",
-    "files/OpenLivingInquiry.lean": "745c7b502a32c02c5aacdd86d7b439d177fa6792ab2b0816b2e6674a15b01a3b",
+    "files/OpenLivingInquiry.lean": "8520d19ff3fa2c74e0e1e0802385f8e4ab868e055a9aa1fea15fc7903abbe512",
     "files/evidence/claims.md": "9f29d9f30466ed260058cfb4e06840e9bcbbdcdc977bba05dd917e1da2fc8ac8",
     "files/evidence/wright_fisher_two.md": "93303b224f23808c28fc00e069f3064941e4074cc09354b0c84bf68a488e578c",
     "files/lakefile.toml": "ee282bbdb604ccc25a296a6ebfc69606ba4539eb319d05760298613a0829faa0",
     "files/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "files/research/abductive-theorem-transfer.md": "55626a86d52b196b5d25d4acf98dd572047fc8457966ebe69804cf034adde487",
+    "files/research/access-results.json": "cf490ece72af9121db8b34240a72e753f9586a697c2f51ad930d50bbf97c360d",
+    "files/research/access_audit.mjs": "e8d4b529fbe5e1bb270eaee1a4cd1b14b71b1d8a8d0fae3490a3d30cc45d6a74",
     "files/research/discriminating-experiments.md": "86c5aac357bb081467f85b25d3980629bf9fadb0abc8d5d407471dc91b409135",
     "files/research/ecological-evidence-gate.md": "4c5a71597c69bf1ac0690bf266950b24503d536bf23ab239a0a21f8d634a701f",
     "files/research/epistemic-standards.md": "18f72ac6bfa24ba789eeecec4a977ea64f09e6d7a74aca8a865d9c6588f81389",
+    "files/research/formation-arcade-results.json": "5fd602d473b184a1b1a35750ed2b365f9867000ed23227228ccaa4c7979330a1",
+    "files/research/formation-frontier-results.json": "fadf685a4aef4dc6bea18e30eb23edef288c4b0afa5584a475d7eaa0e78788f6",
+    "files/research/formation-frontier.md": "d7274f432fbbe68b41467a39250ea7d45ed8924d992b3fb14a08332ca335bd48",
+    "files/research/formation-graph-results.json": "e130aea1e4d3756de459dc5c5c4d8e0f41e37a85d2da5cc3fc03f5f9a157dec5",
+    "files/research/formation-rates-and-risk-sets.md": "d50d8f8524e536ebd87c0c91b86b7d6a475d119361683d8d01da31c01dfd2f59",
+    "files/research/formation_arcade.mjs": "f6cbcc23ab8284d7e02c715bad924d7b853f659a1391c95339f48259067ecae2",
+    "files/research/formation_frontier.mjs": "cad3f9a6f8e43d53520a12063ae663f332e473546ed97c313a9f9d05257acf3e",
+    "files/research/formation_graph.mjs": "d295c55815b75efeb9dcbfd4833070a165524a545e3deaf5c03373f160cff1e6",
     "files/research/generative-memory.md": "87df5f16da44724249b41750d72ba2d77fb152e809f0bb356937b24aebb79a1b",
+    "files/research/generative-renewal-results.json": "e370e16e14291ecd9a10f85697ecd28407b2b1f604cc823efcc6e3d097eb36e1",
+    "files/research/generative-renewal.md": "d48a1d19801e66944f29fe53e48012b23b984addbd55b809a59fac5ced05b8e4",
+    "files/research/generative_renewal_probe.mjs": "da59664957bce42678c2733f45c05f0a3b521ea122f3612c98664f3dd8c62072",
+    "files/research/history-dependence-results.json": "e3d8b62a77fd1236e466f748d7df008ded046db79d8a5bea71076bac85ac1657",
+    "files/research/history-dependence-screen.md": "ba7a0e8b7d2d5bd05ae87feacbe288251f7ddd33a60845249ac147d8de235bd3",
+    "files/research/history_dependence_test.mjs": "2dc5518d5d40f95bbd1a991c2f2c3874615df95ff00f50c2467df292e0721e63",
+    "files/research/information-synergy.md": "bc549f8b6927ac3a1fbf7518418f47f6d40e570928943a38bacda423ad79a6fd",
     "files/research/informed-viability.md": "fb5c91fa2fa1eae848bece7c37f9a6d9d0a3c1f4e055c65ae71e07000014497a",
+    "files/research/interaction-concentration-ownership.md": "bb2a7dd9e5114f439ba605d0ba1e4982393384470509a664c616370c7c2d57b0",
+    "files/research/interaction-results.json": "60483926cce1de82cbb7bd7a0741872489cddb95707c498c976134cb2e095b6b",
+    "files/research/interaction_audit.mjs": "aad0a5347ee00d72f586188b7b0a6606932a6375a85486c45ffb30550084abb5",
+    "files/research/literature-map.md": "e9421c24e3df0b4b2e83c0d4367232bf09a7e75587eb88ab1bfef0bb06dd9d7f",
     "files/research/mathlib-stochastic-bridge.md": "032d603722b2bab0559215a3ed06d41fa039e5e21c322a1aa99057a55d49ed99",
     "files/research/mechanism-regeneration.md": "165bcbc78c7cf6f576e42de821762258bbafe633f99672e2d13066296454d43e",
+    "files/research/negative-memory-results.json": "4892ec15fc01f32ccf27caece5ea9d26a8cdb71f74cbf90d1bd7a48bd8432873",
+    "files/research/negative-memory.md": "d02f88aa58ef2f4e0cb16886042e41734fd5d40ec06c536dd4242dc3a34055ad",
+    "files/research/negative_memory.mjs": "deb40afaa4112999ddb35d7b519f39af4909a95147d20cde43a74013a8a3860d",
     "files/research/organizational-ruin.md": "035c29a96dfcd14a9bbd516eb5fa64c8f06b0ca7383277d30b553639b029aa92",
+    "files/research/persistent-access.md": "c76f0e28dec37277f08ec529736ecc18742ac3bbf2812e702fa17e368d2a2054",
     "files/research/protected-adaptation.md": "4eeaec45b798c797f8674821f03dd200fb8e0e5a971f20287d92e07864396b98",
+    "files/research/pulse-period.md": "1e42d9e1b5f6cb68f8adb737cacd576a36f0671777ab868a99a26fe82508cca1",
+    "files/research/recoverability-novelty.md": "e7b78bbb42c507be27c85ca3283d327a97a59299763c4016375267567cc1e28d",
+    "files/research/regeneration-gates-results.json": "4f5971a0132ff12e6fbaecd87cbe71665f21c0286dd265b9c3774edc4024694a",
+    "files/research/regeneration-gates.md": "0a35452b1efbcba99577fe8cc6b4fafc75ceac530c7f977811545dcfe509e7ef",
+    "files/research/regeneration_gates_check.py": "f3a5378ce562ad7a9ee3cbaab87eee4f83f3ef0c35580750f81b755676fe3956",
     "files/research/renewal-viability.md": "4b3c3b33c58d00947f4bf3b93cbc66998ea54d5ea26a47c8bd161a45169ea439",
+    "files/research/resource-probe-results.json": "5445e3540d6f2b444351d426d00719255ade963fdaa1f93538e550a137a0affe",
+    "files/research/resource-renewal.md": "5821d92c44b934d13bbd062b215dfc55fc0490d44910eed0ea9e8428329c6424",
+    "files/research/resource_probe.mjs": "84c03b50f4a1291bdf1ff06a095aa16ab06b80147c9b948a79c0138d28b9c5df",
+    "files/research/spatial-structure-results.json": "5042e12b9bf13967b69b8c6a7ac079eaabe5d229ae54bcd1e9c5e4422203e739",
+    "files/research/spatial-structure-screen.md": "2fa1cbd37e4c6daf524c75a8f71e88168c939147a26f2e36fd7c915a1ec9440f",
+    "files/research/spatial_structure_test.mjs": "2fafe915cfa674f284b437929e61ac8eb86e1209647bf4fbb018853bf03881ac",
     "files/research/temporal-selection.md": "f03e27dfe900f5e027671c752217acf3f494398f96d388024ae5dba555f29574",
-    "graph.json": "6b65817a5c769dfd2e412ec875c81877a5249b00a2f342cd36b15d33ab7e5219",
-    "inquiry.json": "099189492406db41b7066aab89541efc7acbcca6a88522a961af6c714d5f4c6a"
+    "files/research/wright-fisher-fixation.md": "46df790b557b4ed2f61a79b7a6fd0892e716fbd59a3018d31f192919eb8ac8ae",
+    "files/research/yeast-profile-results.json": "ea9107a4f55ab405578df908131b2da20ff9593667d2f71ad94b9b9217df3d58",
+    "files/research/yeast_profile_test.mjs": "3ec75aa70b55c9e0d9402b3e26f923dc893f05f8eb23c3fcbfea23cc0a2b55be",
+    "files/text/what-persists.md": "f3c7469f6c4cc8d0e93411a73a019411381ac13037272a4cdbd59264a0ae28f7",
+    "graph.json": "b5cb894cca7f83ba4e0438b531927c5a6f12124b21b1353ab554bc40e79c247a",
+    "inquiry.json": "c228c942ad20ac909b6504ac61da8982bc6524146127f2d81bd434ed913dc692"
   }
 }

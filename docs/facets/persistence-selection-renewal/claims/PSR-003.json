@@ -1,10 +1,10 @@
 {
   "latest": {
     "id": "PSR-003",
-    "version": 1,
+    "version": 2,
     "class": "formal_theorem",
-    "statement": "The Lean theorems of the model 'Neutral Wright–Fisher, two gene copies' hold under the model's stated assumptions.",
-    "summary": "finite-state illustrative genetic drift model",
+    "statement": "In the neutral Wright–Fisher model with two gene copies and no mutation, a population with one copy of an allele moves to zero, one or two copies with probabilities 1/4, 1/2 and 1/4. The expected count stays at one, with variance 1/2. The only fixation probability from one copy that is consistent with the dynamics is 1/2, and the probability of still having one copy halves every generation.",
+    "summary": "Base case. Textbook population genetics, checked in exact rational arithmetic.",
     "evidence": {
       "theorems": [
         "OpenLivingInquiry.Genetics.step_zero",
@@ -22,12 +22,16 @@
       "path": "OpenLivingInquiry/Genetics/WrightFisherTwo.lean"
     },
     "scope": "population_genetics",
-    "status": "formally_proved",
-    "ref": "PSR-003.1",
-    "needs_review": false,
-    "used_by": [
-      "PSR-004.1"
+    "sources": [
+      {
+        "title": "Ewens, W. J. (2004). Mathematical Population Genetics I: Theoretical Introduction. 2nd ed. Springer",
+        "doi": "10.1007/978-0-387-21822-9"
+      }
     ],
+    "supersedes": "PSR-003.1",
+    "status": "formally_proved",
+    "ref": "PSR-003.2",
+    "needs_review": false,
     "facets": [
       "persistence-selection-renewal"
     ]
@@ -56,12 +60,49 @@
         "path": "OpenLivingInquiry/Genetics/WrightFisherTwo.lean"
       },
       "scope": "population_genetics",
-      "status": "formally_proved",
+      "status": "superseded",
       "ref": "PSR-003.1",
       "needs_review": false,
       "used_by": [
         "PSR-004.1"
       ],
+      "facets": [
+        "persistence-selection-renewal"
+      ]
+    },
+    {
+      "id": "PSR-003",
+      "version": 2,
+      "class": "formal_theorem",
+      "statement": "In the neutral Wright–Fisher model with two gene copies and no mutation, a population with one copy of an allele moves to zero, one or two copies with probabilities 1/4, 1/2 and 1/4. The expected count stays at one, with variance 1/2. The only fixation probability from one copy that is consistent with the dynamics is 1/2, and the probability of still having one copy halves every generation.",
+      "summary": "Base case. Textbook population genetics, checked in exact rational arithmetic.",
+      "evidence": {
+        "theorems": [
+          "OpenLivingInquiry.Genetics.step_zero",
+          "OpenLivingInquiry.Genetics.step_two",
+          "OpenLivingInquiry.Genetics.atOne_probability_zero",
+          "OpenLivingInquiry.Genetics.atOne_probability_one",
+          "OpenLivingInquiry.Genetics.atOne_probability_two",
+          "OpenLivingInquiry.Genetics.atOne_one",
+          "OpenLivingInquiry.Genetics.allele_count_martingale_one",
+          "OpenLivingInquiry.Genetics.allele_count_variance_one",
+          "OpenLivingInquiry.Genetics.harmonic_fixation_value",
+          "OpenLivingInquiry.Genetics.survival_initial",
+          "OpenLivingInquiry.Genetics.survival_successor"
+        ],
+        "path": "OpenLivingInquiry/Genetics/WrightFisherTwo.lean"
+      },
+      "scope": "population_genetics",
+      "sources": [
+        {
+          "title": "Ewens, W. J. (2004). Mathematical Population Genetics I: Theoretical Introduction. 2nd ed. Springer",
+          "doi": "10.1007/978-0-387-21822-9"
+        }
+      ],
+      "supersedes": "PSR-003.1",
+      "status": "formally_proved",
+      "ref": "PSR-003.2",
+      "needs_review": false,
       "facets": [
         "persistence-selection-renewal"
       ]
@@ -71,11 +112,11 @@
     "@context": "https://schema.org",
     "@type": "Claim",
     "@id": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-003.html",
-    "identifier": "PSR-003.1",
-    "name": "PSR-003 v1",
-    "text": "The Lean theorems of the model 'Neutral Wright–Fisher, two gene copies' hold under the model's stated assumptions.",
-    "abstract": "finite-state illustrative genetic drift model",
-    "version": "1",
+    "identifier": "PSR-003.2",
+    "name": "PSR-003 v2",
+    "text": "In the neutral Wright–Fisher model with two gene copies and no mutation, a population with one copy of an allele moves to zero, one or two copies with probabilities 1/4, 1/2 and 1/4. The expected count stays at one, with variance 1/2. The only fixation probability from one copy that is consistent with the dynamics is 1/2, and the probability of still having one copy halves every generation.",
+    "abstract": "Base case. Textbook population genetics, checked in exact rational arithmetic.",
+    "version": "2",
     "creativeWorkStatus": "formally_proved",
     "isPartOf": {
       "@type": "CreativeWorkSeries",
