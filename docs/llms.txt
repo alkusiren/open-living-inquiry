@@ -19,3 +19,4 @@ The work goes on between releases. A release records a facet as it stood on a gi
 - Connections: https://inquiry.alkusiren.com/graph.json
 - Releases: https://inquiry.alkusiren.com/releases.html
 - Open problems: https://inquiry.alkusiren.com/problems.html
+- Changes to how the programme works: https://inquiry.alkusiren.com/changes.html
