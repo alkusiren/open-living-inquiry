@@ -1,7 +1,7 @@
 {
-  "id": "PSR-011.2",
+  "id": "PSR-011.1",
   "type": "article",
-  "title": "PSR-011 v2: For a distribution putting weight 1/2 on m + δ and 1/2 on m − δ, the Jensen gap of the payoff a·x², the mean payoff minus the payoff at the mean, is exactly a·δ². It is positive when a > 0 and δ ≠ 0, negative when a < 0 and δ ≠ 0, and zero when δ = 0.",
+  "title": "PSR-011 v1: The Lean theorems of the model 'Exact Jensen gap for symmetric two-point quadratic payoffs' hold under the model's stated assumptions.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24964294",
+  "DOI": "10.5281/zenodo.24947749",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-011.html",
   "note": "Status: formally_proved"
 }

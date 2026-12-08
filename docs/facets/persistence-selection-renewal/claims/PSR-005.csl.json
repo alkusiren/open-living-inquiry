@@ -1,7 +1,7 @@
 {
-  "id": "PSR-005.2",
+  "id": "PSR-005.1",
   "type": "article",
-  "title": "PSR-005 v2: In the same two-copy model, started with one copy, the probability of still having one copy after n generations is (1/2)^n. Loss and fixation are equally likely, each with probability (1 − (1/2)^n)/2, and the probabilities always sum to one.",
+  "title": "PSR-005 v1: The Lean theorems of the model 'Finite-time evolution of the two-copy model' hold under the model's stated assumptions.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24964294",
+  "DOI": "10.5281/zenodo.24947749",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-005.html",
   "note": "Status: formally_proved"
 }

@@ -10,7 +10,7 @@ The work goes on between releases. A release records a facet as it stood on a gi
 
 ## Facets
 
-- [Models of persistence, selection and renewal](https://inquiry.alkusiren.com/facets/persistence-selection-renewal/index.html): 27 claims. Full text: https://inquiry.alkusiren.com/facets/persistence-selection-renewal/llms-full.txt
+- [Models of persistence, selection and renewal](https://inquiry.alkusiren.com/facets/persistence-selection-renewal/index.html): 48 claims. Full text: https://inquiry.alkusiren.com/facets/persistence-selection-renewal/llms-full.txt
 
 ## Entry points
 

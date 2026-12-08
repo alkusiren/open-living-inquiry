@@ -3,7 +3,7 @@
   "nodes": [
     {
       "id": "PSR-001",
-      "ref": "PSR-001.2",
+      "ref": "PSR-001.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -19,7 +19,7 @@
     },
     {
       "id": "PSR-003",
-      "ref": "PSR-003.2",
+      "ref": "PSR-003.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -35,7 +35,7 @@
     },
     {
       "id": "PSR-005",
-      "ref": "PSR-005.2",
+      "ref": "PSR-005.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -51,7 +51,7 @@
     },
     {
       "id": "PSR-007",
-      "ref": "PSR-007.2",
+      "ref": "PSR-007.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -67,7 +67,7 @@
     },
     {
       "id": "PSR-009",
-      "ref": "PSR-009.2",
+      "ref": "PSR-009.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -83,7 +83,7 @@
     },
     {
       "id": "PSR-011",
-      "ref": "PSR-011.2",
+      "ref": "PSR-011.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -99,7 +99,7 @@
     },
     {
       "id": "PSR-013",
-      "ref": "PSR-013.2",
+      "ref": "PSR-013.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -115,7 +115,7 @@
     },
     {
       "id": "PSR-015",
-      "ref": "PSR-015.2",
+      "ref": "PSR-015.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -131,7 +131,7 @@
     },
     {
       "id": "PSR-017",
-      "ref": "PSR-017.2",
+      "ref": "PSR-017.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -147,7 +147,7 @@
     },
     {
       "id": "PSR-019",
-      "ref": "PSR-019.2",
+      "ref": "PSR-019.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -163,7 +163,7 @@
     },
     {
       "id": "PSR-021",
-      "ref": "PSR-021.2",
+      "ref": "PSR-021.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -179,7 +179,7 @@
     },
     {
       "id": "PSR-023",
-      "ref": "PSR-023.2",
+      "ref": "PSR-023.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -195,7 +195,7 @@
     },
     {
       "id": "PSR-025",
-      "ref": "PSR-025.2",
+      "ref": "PSR-025.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -211,7 +211,7 @@
     },
     {
       "id": "PSR-027",
-      "ref": "PSR-027.2",
+      "ref": "PSR-027.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -227,7 +227,7 @@
     },
     {
       "id": "PSR-029",
-      "ref": "PSR-029.2",
+      "ref": "PSR-029.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -243,7 +243,7 @@
     },
     {
       "id": "PSR-031",
-      "ref": "PSR-031.2",
+      "ref": "PSR-031.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -259,7 +259,7 @@
     },
     {
       "id": "PSR-033",
-      "ref": "PSR-033.2",
+      "ref": "PSR-033.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -275,7 +275,7 @@
     },
     {
       "id": "PSR-035",
-      "ref": "PSR-035.2",
+      "ref": "PSR-035.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -291,7 +291,7 @@
     },
     {
       "id": "PSR-037",
-      "ref": "PSR-037.2",
+      "ref": "PSR-037.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -307,7 +307,7 @@
     },
     {
       "id": "PSR-039",
-      "ref": "PSR-039.3",
+      "ref": "PSR-039.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -323,7 +323,7 @@
     },
     {
       "id": "PSR-041",
-      "ref": "PSR-041.2",
+      "ref": "PSR-041.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -339,7 +339,7 @@
     },
     {
       "id": "PSR-043",
-      "ref": "PSR-043.2",
+      "ref": "PSR-043.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -355,7 +355,7 @@
     },
     {
       "id": "PSR-045",
-      "ref": "PSR-045.2",
+      "ref": "PSR-045.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -371,7 +371,7 @@
     },
     {
       "id": "PSR-047",
-      "ref": "PSR-047.2",
+      "ref": "PSR-047.1",
       "facets": [
         "persistence-selection-renewal"
       ],
@@ -384,30 +384,6 @@
         "persistence-selection-renewal"
       ],
       "class": "model_interpretation"
-    },
-    {
-      "id": "PSR-049",
-      "ref": "PSR-049.1",
-      "facets": [
-        "persistence-selection-renewal"
-      ],
-      "class": "formal_theorem"
-    },
-    {
-      "id": "PSR-050",
-      "ref": "PSR-050.1",
-      "facets": [
-        "persistence-selection-renewal"
-      ],
-      "class": "formal_theorem"
-    },
-    {
-      "id": "PSR-051",
-      "ref": "PSR-051.1",
-      "facets": [
-        "persistence-selection-renewal"
-      ],
-      "class": "formal_theorem"
     }
   ],
   "edges": [
@@ -575,20 +551,6 @@
     {
       "from": "PSR-048",
       "to": "PSR-047",
-      "type": "depends_on",
-      "cross_facet": false,
-      "external": false
-    },
-    {
-      "from": "PSR-049",
-      "to": "PSR-043",
-      "type": "depends_on",
-      "cross_facet": false,
-      "external": false
-    },
-    {
-      "from": "PSR-050",
-      "to": "PSR-039",
       "type": "depends_on",
       "cross_facet": false,
       "external": false

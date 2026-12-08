@@ -1,7 +1,7 @@
 {
-  "id": "PSR-015.2",
+  "id": "PSR-015.1",
   "type": "article",
-  "title": "PSR-015 v2: In the linear system (x, y) ↦ (a·x + b·y, b·x + a·y), the sum x + y evolves on its own with gain a + b, and the difference x − y with gain a − b, for any number of steps. With a = 3/4 and b = 1/2, the sum grows by a factor of 5/4 each step while the difference shrinks by a factor of 1/4.",
+  "title": "PSR-015 v1: The Lean theorems of the model 'Two-coordinate coupling and exact symmetric/antisymmetric observable morphisms' hold under the model's stated assumptions.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24964294",
+  "DOI": "10.5281/zenodo.24947749",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-015.html",
   "note": "Status: formally_proved"
 }

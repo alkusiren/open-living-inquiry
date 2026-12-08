@@ -4,7 +4,7 @@
     "version": 1,
     "class": "model_interpretation",
     "statement": "The model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' is an adequate description of its target domain (resource_bounded_adaptive_capacity).",
-    "status": "withdrawn",
+    "status": "open_question",
     "assumptions": [],
     "depends_on": [
       "PSR-039.1"
@@ -23,7 +23,6 @@
         "doi": "10.1007/978-3-642-16684-6"
       }
     ],
-    "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
     "ref": "PSR-040.1",
     "needs_review": false,
     "facets": [
@@ -36,7 +35,7 @@
       "version": 1,
       "class": "model_interpretation",
       "statement": "The model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' is an adequate description of its target domain (resource_bounded_adaptive_capacity).",
-      "status": "withdrawn",
+      "status": "open_question",
       "assumptions": [],
       "depends_on": [
         "PSR-039.1"
@@ -55,7 +54,6 @@
           "doi": "10.1007/978-3-642-16684-6"
         }
       ],
-      "withdrawn_reason": "This claim said only that a model is an adequate description of its target domain. It named no test and nothing that would count against it, so it could not be checked. A reading of a model will be published as its own claim once it names what it applies to and how it would be tested.",
       "ref": "PSR-040.1",
       "needs_review": false,
       "facets": [
@@ -71,7 +69,7 @@
     "name": "PSR-040 v1",
     "text": "The model 'Quadratic renewal with decay, resource-limited periodic practice and ruin under randomized block order' is an adequate description of its target domain (resource_bounded_adaptive_capacity).",
     "version": "1",
-    "creativeWorkStatus": "withdrawn",
+    "creativeWorkStatus": "open_question",
     "isPartOf": {
       "@type": "CreativeWorkSeries",
       "name": "Models of persistence, selection and renewal",

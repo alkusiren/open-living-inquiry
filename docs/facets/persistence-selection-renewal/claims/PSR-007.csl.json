@@ -1,7 +1,7 @@
 {
-  "id": "PSR-007.2",
+  "id": "PSR-007.1",
   "type": "article",
-  "title": "PSR-007 v2: For a fixed probability distribution over finitely many states, the expected value of the sum of two rewards is the sum of their expected values. This does not carry over to choice: in a two-action example with opposed objectives, the best attainable total is 1, while choosing the best action for each objective separately and adding gives 2.",
+  "title": "PSR-007 v1: The Lean theorems of the model 'Fixed weighted evaluation and conflicting objectives' hold under the model's stated assumptions.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24964294",
+  "DOI": "10.5281/zenodo.24947749",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-007.html",
   "note": "Status: formally_proved"
 }

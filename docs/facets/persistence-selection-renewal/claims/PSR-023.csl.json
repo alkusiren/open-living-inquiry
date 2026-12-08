@@ -1,7 +1,7 @@
 {
-  "id": "PSR-023.2",
+  "id": "PSR-023.1",
   "type": "article",
-  "title": "PSR-023 v2: If one map carries a first finite Markov chain onto a second in the sense of PSR-019, and another map carries the second onto a third, the composite map carries the first chain onto the third, for every starting distribution and every number of steps, with no new proof about the dynamics.",
+  "title": "PSR-023 v1: The Lean theorems of the model 'Compositional distribution transport for two verified Markov model morphisms' hold under the model's stated assumptions.",
   "container-title": "Models of persistence, selection and renewal",
   "issued": {
     "date-parts": [
@@ -15,7 +15,7 @@
       "literal": "Sirén, Alku"
     }
   ],
-  "DOI": "10.5281/zenodo.24964294",
+  "DOI": "10.5281/zenodo.24947749",
   "URL": "https://inquiry.alkusiren.com/facets/persistence-selection-renewal/claims/PSR-023.html",
   "note": "Status: formally_proved"
 }
